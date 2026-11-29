@@ -1,15 +1,15 @@
 {
- "pulled": "2026-11-29T17:21Z",
+ "pulled": "2026-11-29T19:16Z",
  "season": 2026,
  "week": 12,
  "source": "ESPN scoreboard + summary scoringPlays",
  "games": {
-  "NO@CIN": "pre",
-  "NYG@IND": "pre",
-  "NYJ@MIA": "pre",
-  "ATL@MIN": "pre",
-  "TEN@JAX": "pre",
-  "BAL@HOU": "pre",
+  "NO@CIN": "in",
+  "NYG@IND": "in",
+  "NYJ@MIA": "in",
+  "ATL@MIN": "in",
+  "TEN@JAX": "in",
+  "BAL@HOU": "in",
   "NE@LAC": "pre",
   "WSH@ARI": "pre",
   "SEA@SF": "pre",
@@ -24,27 +24,27 @@
  "scores": {
   "NO@CIN": [
    0,
-   0
+   9
   ],
   "NYG@IND": [
-   0,
-   0
+   20,
+   13
   ],
   "NYJ@MIA": [
-   0,
+   3,
    0
   ],
   "ATL@MIN": [
-   0,
-   0
+   7,
+   14
   ],
   "TEN@JAX": [
-   0,
-   0
+   10,
+   21
   ],
   "BAL@HOU": [
-   0,
-   0
+   10,
+   6
   ],
   "NE@LAC": [
    0,
@@ -88,6 +88,102 @@
   ]
  },
  "plays": [
+  {
+   "game": "NO@CIN",
+   "q": 1,
+   "clock": "9:04",
+   "team": "CIN",
+   "player": "Joe Burrow",
+   "how": "rush"
+  },
+  {
+   "game": "NYG@IND",
+   "q": 1,
+   "clock": "11:59",
+   "team": "IND",
+   "player": "Jonathan Taylor",
+   "how": "rush"
+  },
+  {
+   "game": "NYG@IND",
+   "q": 2,
+   "clock": "14:15",
+   "team": "NYG",
+   "player": "Malachi Fields",
+   "how": "rec"
+  },
+  {
+   "game": "NYG@IND",
+   "q": 2,
+   "clock": "8:52",
+   "team": "NYG",
+   "player": "Xavier Gipson",
+   "how": "rush"
+  },
+  {
+   "game": "ATL@MIN",
+   "q": 1,
+   "clock": "14:48",
+   "team": "MIN",
+   "player": "Myles Price",
+   "how": "ret"
+  },
+  {
+   "game": "ATL@MIN",
+   "q": 1,
+   "clock": "4:47",
+   "team": "MIN",
+   "player": "T.J. Hockenson",
+   "how": "rec"
+  },
+  {
+   "game": "ATL@MIN",
+   "q": 2,
+   "clock": "13:36",
+   "team": "ATL",
+   "player": "Bijan Robinson",
+   "how": "rush"
+  },
+  {
+   "game": "TEN@JAX",
+   "q": 1,
+   "clock": "8:23",
+   "team": "TEN",
+   "player": "Cam Ward",
+   "how": "rush"
+  },
+  {
+   "game": "TEN@JAX",
+   "q": 1,
+   "clock": "4:03",
+   "team": "JAX",
+   "player": "Chris Rodriguez Jr.",
+   "how": "rush"
+  },
+  {
+   "game": "TEN@JAX",
+   "q": 2,
+   "clock": "13:52",
+   "team": "JAX",
+   "player": "Chris Rodriguez Jr.",
+   "how": "rush"
+  },
+  {
+   "game": "TEN@JAX",
+   "q": 2,
+   "clock": "7:52",
+   "team": "JAX",
+   "player": "Chris Rodriguez Jr.",
+   "how": "rush"
+  },
+  {
+   "game": "BAL@HOU",
+   "q": 1,
+   "clock": "6:58",
+   "team": "BAL",
+   "player": "Justice Hill",
+   "how": "rush"
+  },
   {
    "game": "GB@LAR",
    "q": 2,
