@@ -1,18 +1,18 @@
 {
- "pulled": "2026-11-29T19:16Z",
+ "pulled": "2026-11-29T23:21Z",
  "season": 2026,
  "week": 12,
  "source": "ESPN scoreboard + summary scoringPlays",
  "games": {
-  "NO@CIN": "in",
-  "NYG@IND": "in",
-  "NYJ@MIA": "in",
-  "ATL@MIN": "in",
-  "TEN@JAX": "in",
-  "BAL@HOU": "in",
-  "NE@LAC": "pre",
-  "WSH@ARI": "pre",
-  "SEA@SF": "pre",
+  "NE@LAC": "in",
+  "WSH@ARI": "in",
+  "SEA@SF": "in",
+  "NO@CIN": "post",
+  "NYG@IND": "post",
+  "NYJ@MIA": "post",
+  "ATL@MIN": "post",
+  "TEN@JAX": "post",
+  "BAL@HOU": "post",
   "LV@CLE": "pre",
   "GB@LAR": "post",
   "CHI@DET": "post",
@@ -22,41 +22,41 @@
   "CAR@TB": "pre"
  },
  "scores": {
-  "NO@CIN": [
-   0,
-   9
-  ],
-  "NYG@IND": [
-   20,
-   13
-  ],
-  "NYJ@MIA": [
-   3,
-   0
-  ],
-  "ATL@MIN": [
-   7,
-   14
-  ],
-  "TEN@JAX": [
-   10,
-   21
-  ],
-  "BAL@HOU": [
-   10,
-   6
-  ],
   "NE@LAC": [
-   0,
-   0
+   28,
+   10
   ],
   "WSH@ARI": [
-   0,
-   0
+   7,
+   7
   ],
   "SEA@SF": [
-   0,
-   0
+   17,
+   3
+  ],
+  "NO@CIN": [
+   9,
+   19
+  ],
+  "NYG@IND": [
+   34,
+   30
+  ],
+  "NYJ@MIA": [
+   23,
+   12
+  ],
+  "ATL@MIN": [
+   14,
+   28
+  ],
+  "TEN@JAX": [
+   20,
+   37
+  ],
+  "BAL@HOU": [
+   23,
+   26
   ],
   "LV@CLE": [
    0,
@@ -89,12 +89,100 @@
  },
  "plays": [
   {
+   "game": "NE@LAC",
+   "q": 1,
+   "clock": "3:23",
+   "team": "LAC",
+   "player": "Omarion Hampton",
+   "how": "rush"
+  },
+  {
+   "game": "NE@LAC",
+   "q": 2,
+   "clock": "14:56",
+   "team": "NE",
+   "player": "Rhamondre Stevenson",
+   "how": "rush"
+  },
+  {
+   "game": "NE@LAC",
+   "q": 2,
+   "clock": "12:30",
+   "team": "NE",
+   "player": "Rhamondre Stevenson",
+   "how": "rec"
+  },
+  {
+   "game": "NE@LAC",
+   "q": 2,
+   "clock": "1:46",
+   "team": "NE",
+   "player": "Mack Hollins",
+   "how": "rec"
+  },
+  {
+   "game": "NE@LAC",
+   "q": 3,
+   "clock": "12:28",
+   "team": "NE",
+   "player": "Rhamondre Stevenson",
+   "how": "rush"
+  },
+  {
+   "game": "WSH@ARI",
+   "q": 2,
+   "clock": "10:25",
+   "team": "WSH",
+   "player": "Jacory Croskey-Merritt",
+   "how": "rush"
+  },
+  {
+   "game": "WSH@ARI",
+   "q": 2,
+   "clock": "7:04",
+   "team": "ARI",
+   "player": "Tyler Allgeier",
+   "how": "rec"
+  },
+  {
+   "game": "SEA@SF",
+   "q": 2,
+   "clock": "13:11",
+   "team": "SEA",
+   "player": "Cooper Kupp",
+   "how": "rec"
+  },
+  {
+   "game": "SEA@SF",
+   "q": 2,
+   "clock": "4:22",
+   "team": "SEA",
+   "player": "Jaxon Smith-Njigba",
+   "how": "rec"
+  },
+  {
    "game": "NO@CIN",
    "q": 1,
    "clock": "9:04",
    "team": "CIN",
    "player": "Joe Burrow",
    "how": "rush"
+  },
+  {
+   "game": "NO@CIN",
+   "q": 4,
+   "clock": "7:58",
+   "team": "CIN",
+   "player": "Colbie Young",
+   "how": "rec"
+  },
+  {
+   "game": "NO@CIN",
+   "q": 4,
+   "clock": "0:45",
+   "team": "NO",
+   "player": "Devaughn Vele",
+   "how": "rec"
   },
   {
    "game": "NYG@IND",
@@ -121,6 +209,62 @@
    "how": "rush"
   },
   {
+   "game": "NYG@IND",
+   "q": 2,
+   "clock": "2:17",
+   "team": "IND",
+   "player": "Jonathan Taylor",
+   "how": "rush"
+  },
+  {
+   "game": "NYG@IND",
+   "q": 4,
+   "clock": "13:53",
+   "team": "IND",
+   "player": "Anthony Richardson Sr.",
+   "how": "rush"
+  },
+  {
+   "game": "NYG@IND",
+   "q": 4,
+   "clock": "10:02",
+   "team": "NYG",
+   "player": "Jameis Winston",
+   "how": "rush"
+  },
+  {
+   "game": "NYG@IND",
+   "q": 4,
+   "clock": "6:48",
+   "team": "NYG",
+   "player": "Xavier Gipson",
+   "how": "ret"
+  },
+  {
+   "game": "NYJ@MIA",
+   "q": 2,
+   "clock": "6:18",
+   "team": "NYJ",
+   "player": "Adonai Mitchell",
+   "how": "rec"
+  },
+  {
+   "game": "NYJ@MIA",
+   "q": 2,
+   "clock": "1:26",
+   "team": "NYJ",
+   "player": "Andrew Beck",
+   "how": "rush"
+  },
+  {
+   "game": "NYJ@MIA",
+   "q": 4,
+   "clock": "1:45",
+   "team": "MIA",
+   "player": "Greg Dulcich",
+   "how": "rec"
+  },
+  {
    "game": "ATL@MIN",
    "q": 1,
    "clock": "14:48",
@@ -142,6 +286,30 @@
    "clock": "13:36",
    "team": "ATL",
    "player": "Bijan Robinson",
+   "how": "rush"
+  },
+  {
+   "game": "ATL@MIN",
+   "q": 3,
+   "clock": "10:22",
+   "team": "ATL",
+   "player": "Michael Penix Jr.",
+   "how": "rush"
+  },
+  {
+   "game": "ATL@MIN",
+   "q": 4,
+   "clock": "10:24",
+   "team": "MIN",
+   "player": "Aaron Jones Sr.",
+   "how": "rush"
+  },
+  {
+   "game": "ATL@MIN",
+   "q": 4,
+   "clock": "8:52",
+   "team": "MIN",
+   "player": "Jordan Mason",
    "how": "rush"
   },
   {
@@ -177,12 +345,52 @@
    "how": "rush"
   },
   {
+   "game": "TEN@JAX",
+   "q": 2,
+   "clock": "1:56",
+   "team": "JAX",
+   "player": "Trevor Lawrence",
+   "how": "rush"
+  },
+  {
+   "game": "TEN@JAX",
+   "q": 3,
+   "clock": "7:56",
+   "team": "TEN",
+   "player": "Elic Ayomanor",
+   "how": "rec"
+  },
+  {
    "game": "BAL@HOU",
    "q": 1,
    "clock": "6:58",
    "team": "BAL",
    "player": "Justice Hill",
    "how": "rush"
+  },
+  {
+   "game": "BAL@HOU",
+   "q": 3,
+   "clock": "14:44",
+   "team": "BAL",
+   "player": "Zay Flowers",
+   "how": "rec"
+  },
+  {
+   "game": "BAL@HOU",
+   "q": 3,
+   "clock": "3:32",
+   "team": "HOU",
+   "player": "Dalton Schultz",
+   "how": "rec"
+  },
+  {
+   "game": "BAL@HOU",
+   "q": 4,
+   "clock": "3:00",
+   "team": "HOU",
+   "player": "Marvin Harrison Jr.",
+   "how": "rec"
   },
   {
    "game": "GB@LAR",
