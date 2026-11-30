@@ -1,5 +1,5 @@
 {
- "pulled": "2026-11-29T23:21Z",
+ "pulled": "2026-11-30T00:06Z",
  "season": 2026,
  "week": 12,
  "source": "ESPN scoreboard + summary scoringPlays",
@@ -23,16 +23,16 @@
  },
  "scores": {
   "NE@LAC": [
-   28,
+   35,
    10
   ],
   "WSH@ARI": [
-   7,
-   7
+   24,
+   10
   ],
   "SEA@SF": [
    17,
-   3
+   17
   ],
   "NO@CIN": [
    9,
@@ -129,6 +129,14 @@
    "how": "rush"
   },
   {
+   "game": "NE@LAC",
+   "q": 4,
+   "clock": "14:55",
+   "team": "NE",
+   "player": "Rhamondre Stevenson",
+   "how": "rush"
+  },
+  {
    "game": "WSH@ARI",
    "q": 2,
    "clock": "10:25",
@@ -145,6 +153,22 @@
    "how": "rec"
   },
   {
+   "game": "WSH@ARI",
+   "q": 4,
+   "clock": "7:26",
+   "team": "WSH",
+   "player": "Jacory Croskey-Merritt",
+   "how": "rush"
+  },
+  {
+   "game": "WSH@ARI",
+   "q": 4,
+   "clock": "7:15",
+   "team": "WSH",
+   "player": "Jordan Magee",
+   "how": "ret"
+  },
+  {
    "game": "SEA@SF",
    "q": 2,
    "clock": "13:11",
@@ -158,6 +182,22 @@
    "clock": "4:22",
    "team": "SEA",
    "player": "Jaxon Smith-Njigba",
+   "how": "rec"
+  },
+  {
+   "game": "SEA@SF",
+   "q": 3,
+   "clock": "0:54",
+   "team": "SF",
+   "player": "George Kittle",
+   "how": "rec"
+  },
+  {
+   "game": "SEA@SF",
+   "q": 4,
+   "clock": "11:59",
+   "team": "SF",
+   "player": "Christian McCaffrey",
    "how": "rec"
   },
   {
