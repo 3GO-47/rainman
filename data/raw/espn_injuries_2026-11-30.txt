@@ -1,7 +1,7 @@
 # I|team|player|pos|status|injury|return|date|fantasy|comment  (site.api.espn.com/apis/site/v2/sports/football/nfl/injuries; pulled 2026-11-30)
+I|ARI|Harrison Wallace III|WR|Questionable|Quadriceps|2026-12-06|2026-11-30|QUESTIONABLE|Wallace (quadriceps) is considered day-to-day, Tyler Drake of ArizonaSports.com reports.
 I|ARI|Bam Knight|RB|Doubtful|Back|2026-12-06|2026-11-30|DOUBTFUL|Cardinals coach Mike LaFleur said Knight (back) is unlikely to play next Sunday against the Eagles, Dani Sureck of the Cardinals' official site reports.
 I|ARI|Kedon Slovis|QB|Active|||2026-11-30||Cardinals coach Mike LaFleur said Monday that Slovis would start Sunday's game against the Eagles if Carson Beck (back) is unable to play, Josh Weinfuss of ESPN
-I|ARI|Harrison Wallace III|WR|Questionable|Quadriceps|2026-12-06|2026-11-30|QUESTIONABLE|questionable
 I|ARI|Jeremiyah Love|RB|Injured Reserve|Ankle|2026-12-06|2026-11-30|IR|Head coach Mike LaFleur said Monday that Love (ankle) is expected to return to practice Thursday, Josh Weinfuss of ESPN.com reports.
 I|ARI|Carson Beck|QB|Out|Back|2026-12-06|2026-11-30|QUESTIONABLE|Head coach Mike LaFleur said Monday that Beck (back) will start Sunday's game against the Eagles if the quarterback is healthy, Josh Weinfuss of ESPN.com report
 I|ARI|Jon Gaines II|G|Out|Ankle|2026-12-06|2026-11-30|QUESTIONABLE|out
@@ -175,7 +175,7 @@ I|CIN|Dylan Fairchild|G|Active|||2026-11-23||
 I|CIN|Oren Burks|LB|Injured Reserve|Groin|2026-12-20|2026-11-21|IR|The Bengals placed Burks (groin) on injured reserve Saturday.
 I|CIN|Joe Flacco|QB|Active|||2026-11-18||Flacco took the field for the Bengals' final possession of Sunday's 38-18 win over the Steelers, attempting no passes while handing off to running back Tahj Bro
 I|CLE|Shedeur Sanders|QB|Active|||2026-11-30||Head coach Todd Monken confirmed Monday that Sanders will take over as the Browns' starting quarterback after Deshaun Watson sustained a season-ending left knee
-I|CLE|Deshaun Watson|QB|Out|Knee|2027-02-15|2026-11-30|OUT|Watson will undergo season-ending surgery to repair a fractured left tibial plateau and lateral ligaments, Kelsey Russo of the Browns' official site reports.
+I|CLE|Deshaun Watson|QB|Out|Knee - ACL|2027-02-15|2026-11-30|OUT|Watson will undergo season-ending surgery to repair a fractured left tibial plateau and lateral ligaments, Kelsey Russo of the Browns' official site reports.
 I|CLE|Noah Igbinoghene|CB|Active|||2026-11-30||
 I|CLE|Jamree Kromah|DE|Active|||2026-11-30||
 I|CLE|Taylen Green|QB|Active|||2026-11-30||
@@ -349,7 +349,7 @@ I|IND|Bryce Boettcher|LB|Active|||2026-11-21||Boettcher recorded six tackles (th
 I|IND|Adetomiwa Adebawore|DT|Active|||2026-11-21||Adebawore finished Thursday's 26-3 loss to the Texans with seven tackles (four solo), including 1.0 sacks.
 I|IND|A.J. Haulcy|S|Active|||2026-11-21||Haulcy logged nine tackles (four solo) and an interception during the Colts' 26-3 loss to the Texans on Thursday.
 I|IND|CJ Allen|LB|Active|||2026-11-21||Allen posted 16 tackles (seven solo) during the Colts' 26-3 loss to the Texans on Thursday.
-I|JAX|Jarrian Jones|CB|Out|Knee|2027-02-15|2026-11-30|OUT|out
+I|JAX|Jarrian Jones|CB|Out|Knee|2027-02-15|2026-11-30|OUT|Jaguars coach Liam Coen said Monday that Jones (knee) will miss the remainder of the season, Mia O'Brien of 1010 XL 92.5 FM Jacksonville reports.
 I|JAX|Bhayshul Tuten|RB|Out|Ankle|2026-12-06|2026-11-30|QUESTIONABLE|out
 I|JAX|Parker Washington|WR|Out|Shoulder|2026-12-06|2026-11-30|QUESTIONABLE|out
 I|JAX|Albert Regis|DT|Active|||2026-11-30||
@@ -412,7 +412,7 @@ I|LV|Ian Thomas|TE|Questionable|Ankle|2026-12-13|2026-11-30|QUESTIONABLE|Thomas 
 I|LV|Jermod McCoy|CB|Questionable|Knee|2026-12-13|2026-11-30|QUESTIONABLE|McCoy (knee) is questionable to return to Sunday's game against the Browns.
 I|LV|JJ Pegues|DT|Out|Elbow|2026-12-13|2026-11-30|QUESTIONABLE|Pegues (elbow) is inactive for Sunday's game against Cleveland.
 I|LV|Patrick Johnson|DE|Active|||2026-11-30||Johnson (neck) is active for Sunday's game versus the Browns.
-I|LV|Jackson Powers-Johnson|G|Injured Reserve|Achilles|2027-01-03|2026-11-29|IR|The Raiders placed Powers-Johnson (Achilles) on injured reserve Saturday.
+I|LV|Jackson Powers-Johnson|G|Injured Reserve|Achilles|2027-02-15|2026-11-29|IR|The Raiders placed Powers-Johnson (Achilles) on injured reserve Saturday.
 I|LV|Tim Keenan III|DT|Injured Reserve|Knee|2027-01-03|2026-11-29|IR|The Raiders placed Keenan (knee) on injured reserve Saturday.
 I|LV|Carter Runyon|TE|Active|||2026-11-29||The Raiders signed Runyon from the practice squad Saturday.
 I|LV|Dareke Young|WR|Active|||2026-11-26||Young (stinger) was a full participant in Wednesday's practice, Ryan McFadden of ESPN.com reports.
@@ -424,6 +424,7 @@ I|LV|Bryce Cabeldue|G|Active|||2026-11-23||
 I|LV|Malik Benson|WR|Active|||2026-11-23||
 I|LV|Tristin McCollum|S|Active|||2026-11-23||
 I|LV|Jalen Nailor|WR|Active|||2026-11-23||Nailor caught one of five targets for 16 yards during Sunday's 38-24 loss to the Broncos.
+I|LAC|Kimani Vidal|RB|Doubtful|Knee|2026-12-06|2026-11-30|DOUBTFUL|Vidal is expected to be sidelined multiple weeks after suffering a sprained MCL in Sunday's loss to the Patriots, Adam Schefter of ESPN reports.
 I|LAC|Keaton Mitchell|RB|Out|Knee|2026-12-06|2026-11-30|QUESTIONABLE|out
 I|LAC|Daiyan Henley|LB|Out|Knee|2026-12-06|2026-11-30|QUESTIONABLE|out
 I|LAC|Justin Herbert|QB|Out|Concussion|2026-12-06|2026-11-30|QUESTIONABLE|out
@@ -432,7 +433,6 @@ I|LAC|Tre' Harris|WR|Active|||2026-11-30||Harris caught six of eight targets for
 I|LAC|DJ Uiagalelei|QB|Active|||2026-11-30||Uiagalelei completed 15 of 34 passes for 180 yards and an interception in Sunday's 35-10 loss to the Patriots. He also rushed five times for 25 yards and fumble
 I|LAC|Ladd McConkey|WR|Active|||2026-11-30||McConkey caught two of six targets for 38 yards in Sunday's 35-10 loss to the Patriots.
 I|LAC|Omarion Hampton|RB|Active|||2026-11-30||Hampton rushed 22 times for 100 yards and a touchdown while catching both of his targets for 19 yards in Sunday's 35-10 loss to the Patriots.
-I|LAC|Kimani Vidal|RB|Questionable|Knee|2026-12-06|2026-11-29|QUESTIONABLE|Vidal (knee) is questionable to return to Sunday's game against the Patriots.
 I|LAC|Derius Davis|WR|Questionable|Concussion|2026-12-06|2026-11-29|QUESTIONABLE|Davis (concussion) has been ruled out for the remainder of Sunday's game against the Patriots, Noah Furtado of The Athletic reports.
 I|LAC|Logan Taylor|G|Questionable|Concussion|2026-12-06|2026-11-29|QUESTIONABLE|Taylor (concussion) has been ruled out for the rest of Sunday's game against the Patriots, Noah Furtado of The Athletic reports.
 I|LAC|Travis Burke|OT|Active|||2026-11-29||Burke (head) has returned to Sunday's game against the Patriots, Noah Furtado of The Athletic reports.
@@ -699,7 +699,7 @@ I|SF|Sam Okuayinonu|DT|Injured Reserve|Foot|2026-12-17|2026-11-25|IR|Okuayinonu 
 I|SF|Nate Hobbs|CB|Active|||2026-11-25||The 49ers activated Hobbs (groin) from injured reserve Wednesday.
 I|SF|De'Zhaun Stribling|WR|Injured Reserve|Ankle|2026-12-13|2026-11-25|IR|San Francisco head coach Kyle Shanahan said Wednesday that Stribling (ankle) is likely at least "a couple weeks away" from returning to practice, Harrison Rich 
 I|SF|Brayden Willis|TE|Active|||2026-11-25||Willis went without a target while logging nine snaps on offense and 21 on special teams in Sunday's 35-10 win over the Vikings in Mexico City.
-I|SEA|Sam Darnold|QB|Active|||2026-11-30||Seahawks coach Mike Macdonald said Monday that "we're not gonna make that decision right now" when asked if Darnold will be benched, Andrew Destin of The Athlet
+I|SEA|Sam Darnold|QB|Active|||2026-11-30||Head coach Mike Macdonald said Monday that Darnold remains the Seahawks' starting quarterback, Curtis Crabtree of Fox 13 Seattle reports.
 I|SEA|Quenton Nelson|G|Out|Knee|2026-12-07|2026-11-30|QUESTIONABLE|out
 I|SEA|Jarran Reed|DT|Out|Toe|2026-12-07|2026-11-30|QUESTIONABLE|out
 I|SEA|Abraham Lucas|OT|Out|Ankle|2026-12-07|2026-11-30|QUESTIONABLE|out
