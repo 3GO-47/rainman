@@ -17,8 +17,8 @@ Teagan Quitoriano,Teagan Quitoriano,ARI,TE,TE4,TE2,1,,13,PHI,26.33,TE2 Recep=32;
 Tip Reiman,Tip Reiman,ARI,TE,TE5,,-1,,13,PHI,,
 Simi Fehoko,Simi Fehoko,ARI,WR,WR1,WR1,1,,13,PHI,18.83,WR1 Recep=22;WR1 RecY=23;WR1 TD=11.5
 Harrison Wallace III,Harrison Wallace III,ARI,WR,WR2,WR2,0,,13,PHI,12.83,WR2 Recep=7;WR2 RecY=5;WR2 TD=26.5
-Devin Duvernay,Devin Duvernay,ARI,WR,WR3,WR3,1,,13,PHI,5.83,WR3 Recep=3;WR3 RecY=2;WR3 TD=12.5
-Reggie Virgil,Reggie Virgil,ARI,WR,WR4+,WR4+,1,,13,PHI,8.67,WR4+ Recep=5;WR4+ RecY=9;WR4+ TD=12
+Reggie Virgil,Reggie Virgil,ARI,WR,WR3,WR3,1,,13,PHI,5.83,WR3 Recep=3;WR3 RecY=2;WR3 TD=12.5
+Ke'Shawn Williams,Ke'Shawn Williams,ARI,WR,WR4+,WR4+,1,,13,PHI,8.67,WR4+ Recep=5;WR4+ RecY=9;WR4+ TD=12
 Jalen Brooks,Jalen Brooks,ARI,WR,WR4+,WR4+,-1,,13,PHI,8.67,WR4+ Recep=5;WR4+ RecY=9;WR4+ TD=12
 Michael Wilson,Michael Wilson,ARI,WR,WR4+,WR4+,-1,,13,PHI,8.67,WR4+ Recep=5;WR4+ RecY=9;WR4+ TD=12
 Kendrick Bourne,Kendrick Bourne,ARI,WR,WR4+,WR4+,-1,,13,PHI,8.67,WR4+ Recep=5;WR4+ RecY=9;WR4+ TD=12
@@ -41,9 +41,9 @@ Chris Blair,Chris Blair,ATL,WR,WR4+,WR4+,1,,13,DET,23.17,WR4+ Recep=25;WR4+ RecY
 Beaux Collins,Beaux Collins,ATL,WR,WR4+,WR4+,1,,13,DET,23.17,WR4+ Recep=25;WR4+ RecY=24;WR4+ TD=20.5
 Jacoby Brissett,Jacoby Brissett,BAL,QB,QB1,QB,1,,13,BYE,,
 Joe Fagnano,Joe Fagnano,BAL,QB,QB2,QB,1,,13,BYE,,
-Lamar Jackson,Lamar Jackson,BAL,QB,QB3,QB,-1,,13,BYE,,
-Tyler Huntley,Tyler Huntley,BAL,QB,QB4,QB,-1,,13,BYE,,
-Skylar Thompson,Skylar Thompson,BAL,QB,QB5,,-1,,13,BYE,,
+Tyler Huntley,Tyler Huntley,BAL,QB,QB3,QB,1,,13,BYE,,
+Skylar Thompson,Skylar Thompson,BAL,QB,QB4,QB,1,,13,BYE,,
+Lamar Jackson,Lamar Jackson,BAL,QB,QB5,,-1,,13,BYE,,
 Derrick Henry,Derrick Henry,BAL,RB,RB1,RB1,1,,13,BYE,,
 Justice Hill,Justice Hill,BAL,RB,RB2,RB2,1,,13,BYE,,
 Rasheen Ali,Rasheen Ali,BAL,RB,RB3,RB2,1,,13,BYE,,
@@ -52,7 +52,7 @@ Mark Andrews,Mark Andrews,BAL,TE,TE1,TE1,1,,13,BYE,,
 Matthew Hibner,Matthew Hibner,BAL,TE,TE2,TE2,1,,13,BYE,,
 Josh Cuevas,Josh Cuevas,BAL,TE,TE3,TE2,1,,13,BYE,,
 Nick Vannett,Nick Vannett,BAL,TE,TE4,TE2,1,,13,BYE,,
-Durham Smythe,Durham Smythe,BAL,TE,TE5,,-1,,13,BYE,,
+Durham Smythe,Durham Smythe,BAL,TE,TE5,,1,,13,BYE,,
 Zay Flowers,Zay Flowers,BAL,WR,WR1,WR1,1,,13,BYE,,
 Rashod Bateman,Rashod Bateman,BAL,WR,WR2,WR2,1,,13,BYE,,
 Ja'Kobi Lane,Ja'Kobi Lane,BAL,WR,WR3,WR3,1,,13,BYE,,
@@ -144,6 +144,7 @@ Denzel Boston,Denzel Boston,CLE,WR,WR1,WR1,0,,13,CIN,26.17,WR1 Recep=28.5;WR1 Re
 KC Concepcion,KC Concepcion,CLE,WR,WR2,WR2,1,,13,CIN,28.5,WR2 Recep=28;WR2 RecY=31;WR2 TD=26.5
 Jerry Jeudy,Jerry Jeudy,CLE,WR,WR3,WR3,1,,13,CIN,4.33,WR3 Recep=7;WR3 RecY=4;WR3 TD=2
 Malachi Corley,Malachi Corley,CLE,WR,WR4+,WR4+,0,,13,CIN,13.67,WR4+ Recep=17;WR4+ RecY=13;WR4+ TD=11
+Dillon Bell,Dillon Bell,CLE,WR,WR4+,WR4+,1,,13,CIN,13.67,WR4+ Recep=17;WR4+ RecY=13;WR4+ TD=11
 Tylan Wallace,Tylan Wallace,CLE,WR,WR4+,WR4+,1,,13,CIN,13.67,WR4+ Recep=17;WR4+ RecY=13;WR4+ TD=11
 Isaiah Bond,Isaiah Bond,CLE,WR,WR4+,WR4+,1,,13,CIN,13.67,WR4+ Recep=17;WR4+ RecY=13;WR4+ TD=11
 Dak Prescott,Dak Prescott,DAL,QB,QB1,QB,1,,13,@SEA,27.7,QB PY=32;QB RY=21;QB P+R=32;P TD=30;QB TD=23.5
@@ -167,8 +168,8 @@ Bo Nix,Bo Nix,DEN,QB,QB1,QB,1,,13,MIA,20.9,QB PY=21;QB RY=31;QB P+R=24;P TD=8;QB
 Jarrett Stidham,Jarrett Stidham,DEN,QB,QB2,QB,1,,13,MIA,20.9,QB PY=21;QB RY=31;QB P+R=24;P TD=8;QB TD=20.5
 Sam Ehlinger,Sam Ehlinger,DEN,QB,QB3,QB,1,,13,MIA,20.9,QB PY=21;QB RY=31;QB P+R=24;P TD=8;QB TD=20.5
 Jonah Coleman,Jonah Coleman,DEN,RB,RB1,RB1,1,,13,MIA,11.9,RB1 RY=15;RB1 Recep=8.5;RB1 RecY=16;RB R+R=7;RB1 TD=13
-Tyler Badie,Tyler Badie,DEN,RB,RB2,RB2,1,,13,MIA,8.2,RB2+ RY=6;RB2 Recep=14;RB2 RecY=6;RB R+R=7;RB2 TD=8
-J.K. Dobbins,J.K. Dobbins,DEN,RB,RB3,RB2,-1,,13,MIA,8.2,RB2+ RY=6;RB2 Recep=14;RB2 RecY=6;RB R+R=7;RB2 TD=8
+J.K. Dobbins,J.K. Dobbins,DEN,RB,RB2,RB2,1,,13,MIA,8.2,RB2+ RY=6;RB2 Recep=14;RB2 RecY=6;RB R+R=7;RB2 TD=8
+Tyler Badie,Tyler Badie,DEN,RB,RB3,RB2,1,,13,MIA,8.2,RB2+ RY=6;RB2 Recep=14;RB2 RecY=6;RB R+R=7;RB2 TD=8
 RJ Harvey,RJ Harvey,DEN,RB,RB4,RB2,-1,,13,MIA,8.2,RB2+ RY=6;RB2 Recep=14;RB2 RecY=6;RB R+R=7;RB2 TD=8
 Adam Prentice,Adam Prentice,DEN,RB,FB1,RB2,1,,13,MIA,8.2,RB2+ RY=6;RB2 Recep=14;RB2 RecY=6;RB R+R=7;RB2 TD=8
 Evan Engram,Evan Engram,DEN,TE,TE1,TE1,1,,13,MIA,4.83,TE1 Recep=2;TE1 RecY=3;TE1 TD=9.5
@@ -246,16 +247,16 @@ Seth McGowan,Seth McGowan,IND,RB,RB3,RB2,-1,,13,BYE,,
 Tyler Warren,Tyler Warren,IND,TE,TE1,TE1,1,,13,BYE,,
 Drew Ogletree,Drew Ogletree,IND,TE,TE2,TE2,1,,13,BYE,,
 Pharaoh Brown,Pharaoh Brown,IND,TE,TE3,TE2,1,,13,BYE,,
-Will Mallory,Will Mallory,IND,TE,TE4,TE2,-1,,13,BYE,,
-Mo Alie-Cox,Mo Alie-Cox,IND,TE,TE5,,-1,,13,BYE,,
-Carson Towt,Carson Towt,IND,TE,TE6,,-1,,13,BYE,,
+Mo Alie-Cox,Mo Alie-Cox,IND,TE,TE4,TE2,1,,13,BYE,,
+Carson Towt,Carson Towt,IND,TE,TE5,,1,,13,BYE,,
+Will Mallory,Will Mallory,IND,TE,TE6,,-1,,13,BYE,,
 Laquon Treadwell,Laquon Treadwell,IND,WR,WR1,WR1,1,,13,BYE,,
 Anthony Gould,Anthony Gould,IND,WR,WR2,WR2,1,,13,BYE,,
 Deion Burks,Deion Burks,IND,WR,WR3,WR3,1,,13,BYE,,
 Ashton Dulin,Ashton Dulin,IND,WR,WR4+,WR4+,1,,13,BYE,,
 Alec Pierce,Alec Pierce,IND,WR,WR4+,WR4+,-1,,13,BYE,,
 Quez Watkins,Quez Watkins,IND,WR,WR4+,WR4+,1,,13,BYE,,
-D.J. Montgomery,D.J. Montgomery,IND,WR,WR4+,WR4+,-1,,13,BYE,,
+D.J. Montgomery,D.J. Montgomery,IND,WR,WR4+,WR4+,1,,13,BYE,,
 Nick Westbrook-Ikhine,Nick Westbrook-Ikhine,IND,WR,WR4+,WR4+,1,,13,BYE,,
 Trevor Lawrence,Trevor Lawrence,JAX,QB,QB1,QB,1,,13,@CHI,14.6,QB PY=11;QB RY=18;QB P+R=11;P TD=20;QB TD=13
 Quinn Ewers,Quinn Ewers,JAX,QB,QB2,QB,1,,13,@CHI,14.6,QB PY=11;QB RY=18;QB P+R=11;P TD=20;QB TD=13
@@ -409,9 +410,9 @@ Kyle Williams,Kyle Williams,NE,WR,WR3,WR3,1,,13,BUF,27.0,WR3 Recep=21;WR3 RecY=3
 Efton Chism III,Efton Chism III,NE,WR,WR4+,WR4+,1,,13,BUF,26.17,WR4+ Recep=31;WR4+ RecY=27;WR4+ TD=20.5
 Romeo Doubs,Romeo Doubs,NE,WR,WR4+,WR4+,-1,,13,BUF,26.17,WR4+ Recep=31;WR4+ RecY=27;WR4+ TD=20.5
 A.J. Brown,A.J. Brown,NE,WR,WR4+,WR4+,-1,,13,BUF,26.17,WR4+ Recep=31;WR4+ RecY=27;WR4+ TD=20.5
-Tyler Shough,Tyler Shough,NO,QB,QB1,QB,0,,13,GB,26.4,QB PY=22;QB RY=27;QB P+R=28;P TD=24;QB TD=31
-Spencer Rattler,Spencer Rattler,NO,QB,QB2,QB,1,,13,GB,26.4,QB PY=22;QB RY=27;QB P+R=28;P TD=24;QB TD=31
-Zach Wilson,Zach Wilson,NO,QB,QB3,QB,1,,13,GB,26.4,QB PY=22;QB RY=27;QB P+R=28;P TD=24;QB TD=31
+Spencer Rattler,Spencer Rattler,NO,QB,QB1,QB,1,,13,GB,26.4,QB PY=22;QB RY=27;QB P+R=28;P TD=24;QB TD=31
+Zach Wilson,Zach Wilson,NO,QB,QB2,QB,1,,13,GB,26.4,QB PY=22;QB RY=27;QB P+R=28;P TD=24;QB TD=31
+Tyler Shough,Tyler Shough,NO,QB,QB3,QB,-1,,13,GB,26.4,QB PY=22;QB RY=27;QB P+R=28;P TD=24;QB TD=31
 Travis Etienne Jr.,Travis Etienne Jr.,NO,RB,RB1,RB1,1,,13,GB,11.9,RB1 RY=16;RB1 Recep=8.5;RB1 RecY=10;RB R+R=12;RB1 TD=13
 Alvin Kamara,Alvin Kamara,NO,RB,RB2,RB2,1,,13,GB,11.0,RB2+ RY=10;RB2 Recep=13;RB2 RecY=17;RB R+R=12;RB2 TD=3
 Audric Estime,Audric Estime,NO,RB,RB3,RB2,1,,13,GB,11.0,RB2+ RY=10;RB2 Recep=13;RB2 RecY=17;RB R+R=12;RB2 TD=3
@@ -428,8 +429,9 @@ Bryce Lance,Bryce Lance,NO,WR,WR4+,WR4+,1,,13,GB,28.67,WR4+ Recep=27;WR4+ RecY=3
 Barion Brown,Barion Brown,NO,WR,WR4+,WR4+,1,,13,GB,28.67,WR4+ Recep=27;WR4+ RecY=32;WR4+ TD=27
 Mason Tipton,Mason Tipton,NO,WR,WR4+,WR4+,-1,,13,GB,28.67,WR4+ Recep=27;WR4+ RecY=32;WR4+ TD=27
 J.J. McCarthy,J.J. McCarthy,NYG,QB,QB1,QB,1,,13,SF,19.8,QB PY=18;QB RY=32;QB P+R=21;P TD=10;QB TD=18
-Jameis Winston,Jameis Winston,NYG,QB,QB2,QB,1,,13,SF,19.8,QB PY=18;QB RY=32;QB P+R=21;P TD=10;QB TD=18
-Jaxson Dart,Jaxson Dart,NYG,QB,QB3,QB,-1,,13,SF,19.8,QB PY=18;QB RY=32;QB P+R=21;P TD=10;QB TD=18
+Jameis Winston,Jameis Winston,NYG,QB,QB2,QB,0,,13,SF,19.8,QB PY=18;QB RY=32;QB P+R=21;P TD=10;QB TD=18
+Jake Haener,Jake Haener,NYG,QB,QB3,QB,1,,13,SF,19.8,QB PY=18;QB RY=32;QB P+R=21;P TD=10;QB TD=18
+Jaxson Dart,Jaxson Dart,NYG,QB,QB4,QB,-1,,13,SF,19.8,QB PY=18;QB RY=32;QB P+R=21;P TD=10;QB TD=18
 Cam Skattebo,Cam Skattebo,NYG,RB,RB1,RB1,0,,13,SF,16.4,RB1 RY=25;RB1 Recep=2;RB1 RecY=15;RB R+R=21;RB1 TD=19
 Devin Singletary,Devin Singletary,NYG,RB,RB2,RB2,1,,13,SF,16.0,RB2+ RY=23;RB2 Recep=1;RB2 RecY=5;RB R+R=21;RB2 TD=30
 Greg Desrosiers Jr.,Greg Desrosiers Jr.,NYG,RB,RB3,RB2,1,,13,SF,16.0,RB2+ RY=23;RB2 Recep=1;RB2 RecY=5;RB R+R=21;RB2 TD=30
@@ -453,7 +455,7 @@ Breece Hall,Breece Hall,NYJ,RB,RB1,RB1,1,,13,BYE,,
 Braelon Allen,Braelon Allen,NYJ,RB,RB2,RB2,1,,13,BYE,,
 Isaiah Davis,Isaiah Davis,NYJ,RB,RB3,RB2,1,,13,BYE,,
 Kene Nwangwu,Kene Nwangwu,NYJ,RB,RB4,RB2,1,,13,BYE,,
-Chip Trayanum,Chip Trayanum,NYJ,RB,RB5,,-1,,13,BYE,,
+Chip Trayanum,Chip Trayanum,NYJ,RB,RB5,,1,,13,BYE,,
 Mason Taylor,Mason Taylor,NYJ,TE,TE1,TE1,1,,13,BYE,,
 Kenyon Sadiq,Kenyon Sadiq,NYJ,TE,TE2,TE2,1,,13,BYE,,
 Jeremy Ruckert,Jeremy Ruckert,NYJ,TE,TE3,TE2,1,,13,BYE,,
@@ -463,7 +465,7 @@ Garrett Wilson,Garrett Wilson,NYJ,WR,WR1,WR1,1,,13,BYE,,
 Adonai Mitchell,Adonai Mitchell,NYJ,WR,WR2,WR2,1,,13,BYE,,
 Malik McClain,Malik McClain,NYJ,WR,WR3,WR3,1,,13,BYE,,
 Isaiah Williams,Isaiah Williams,NYJ,WR,WR4+,WR4+,1,,13,BYE,,
-Arian Smith,Arian Smith,NYJ,WR,WR4+,WR4+,-1,,13,BYE,,
+Arian Smith,Arian Smith,NYJ,WR,WR4+,WR4+,1,,13,BYE,,
 Tim Patrick,Tim Patrick,NYJ,WR,WR4+,WR4+,1,,13,BYE,,
 Omar Cooper Jr.,Omar Cooper Jr.,NYJ,WR,WR4+,WR4+,-1,,13,BYE,,
 Joe Milton III,Joe Milton III,PHI,QB,QB1,QB,1,,13,@ARI,13.4,QB PY=14;QB RY=26;QB P+R=15;P TD=4;QB TD=8
@@ -472,8 +474,7 @@ Cole Payton,Cole Payton,PHI,QB,QB3,QB,1,,13,@ARI,13.4,QB PY=14;QB RY=26;QB P+R=1
 Jalen Hurts,Jalen Hurts,PHI,QB,QB4,QB,-1,,13,@ARI,13.4,QB PY=14;QB RY=26;QB P+R=15;P TD=4;QB TD=8
 Saquon Barkley,Saquon Barkley,PHI,RB,RB1,RB1,0,,13,@ARI,11.4,RB1 RY=12;RB1 Recep=15;RB1 RecY=13;RB R+R=2;RB1 TD=15
 Will Shipley,Will Shipley,PHI,RB,RB2,RB2,1,,13,@ARI,9.8,RB2+ RY=2;RB2 Recep=28;RB2 RecY=10;RB R+R=2;RB2 TD=7
-Jaydon Blue,Jaydon Blue,PHI,RB,RB3,RB2,1,,13,@ARI,9.8,RB2+ RY=2;RB2 Recep=28;RB2 RecY=10;RB R+R=2;RB2 TD=7
-Tank Bigsby,Tank Bigsby,PHI,RB,RB4,RB2,-1,,13,@ARI,9.8,RB2+ RY=2;RB2 Recep=28;RB2 RecY=10;RB R+R=2;RB2 TD=7
+Tank Bigsby,Tank Bigsby,PHI,RB,RB3,RB2,-1,,13,@ARI,9.8,RB2+ RY=2;RB2 Recep=28;RB2 RecY=10;RB R+R=2;RB2 TD=7
 Dallas Goedert,Dallas Goedert,PHI,TE,TE1,TE1,0,,13,@ARI,7.33,TE1 Recep=9;TE1 RecY=11;TE1 TD=2
 Johnny Mundt,Johnny Mundt,PHI,TE,TE2,TE2,1,,13,@ARI,13.67,TE2 Recep=13;TE2 RecY=18;TE2 TD=10
 Zach Ertz,Zach Ertz,PHI,TE,TE3,TE2,1,,13,@ARI,13.67,TE2 Recep=13;TE2 RecY=18;TE2 TD=10
@@ -507,8 +508,8 @@ Max Hurleman,Max Hurleman,PIT,WR,WR4+,WR4+,1,,13,HOU,6.0,WR4+ Recep=6;WR4+ RecY=
 Cole Burgess,Cole Burgess,PIT,WR,WR4+,WR4+,-1,,13,HOU,6.0,WR4+ Recep=6;WR4+ RecY=7;WR4+ TD=5
 Kaden Wetjen,Kaden Wetjen,PIT,WR,WR4+,WR4+,1,,13,HOU,6.0,WR4+ Recep=6;WR4+ RecY=7;WR4+ TD=5
 Sam Darnold,Sam Darnold,SEA,QB,QB1,QB,1,,13,DAL,1.4,QB PY=1;QB RY=3;QB P+R=1;P TD=1;QB TD=1
-Drew Lock,Drew Lock,SEA,QB,QB2,QB,1,,13,DAL,1.4,QB PY=1;QB RY=3;QB P+R=1;P TD=1;QB TD=1
-Jalen Milroe,Jalen Milroe,SEA,QB,QB3,QB,1,,13,DAL,1.4,QB PY=1;QB RY=3;QB P+R=1;P TD=1;QB TD=1
+Jalen Milroe,Jalen Milroe,SEA,QB,QB2,QB,1,,13,DAL,1.4,QB PY=1;QB RY=3;QB P+R=1;P TD=1;QB TD=1
+Drew Lock,Drew Lock,SEA,QB,QB3,QB,-1,,13,DAL,1.4,QB PY=1;QB RY=3;QB P+R=1;P TD=1;QB TD=1
 Zach Charbonnet,Zach Charbonnet,SEA,RB,RB1,RB1,1,,13,DAL,12.4,RB1 RY=19;RB1 Recep=26;RB1 RecY=2;RB R+R=4;RB1 TD=11
 Jadarian Price,Jadarian Price,SEA,RB,RB2,RB2,1,,13,DAL,7.6,RB2+ RY=4;RB2 Recep=12;RB2 RecY=16;RB R+R=4;RB2 TD=2
 Emanuel Wilson,Emanuel Wilson,SEA,RB,RB3,RB2,1,,13,DAL,7.6,RB2+ RY=4;RB2 Recep=12;RB2 RecY=16;RB R+R=4;RB2 TD=2
@@ -553,8 +554,8 @@ Bucky Irving,Bucky Irving,TB,RB,RB1,RB1,1,,13,LAC,16.6,RB1 RY=10;RB1 Recep=19;RB
 Kenny Gainwell,Kenny Gainwell,TB,RB,RB2,RB2,0,,13,LAC,21.1,RB2+ RY=20;RB2 Recep=18.5;RB2 RecY=23;RB R+R=20;RB2 TD=24
 Sean Tucker,Sean Tucker,TB,RB,RB3,RB2,1,,13,LAC,21.1,RB2+ RY=20;RB2 Recep=18.5;RB2 RecY=23;RB R+R=20;RB2 TD=24
 Cade Otton,Cade Otton,TB,TE,TE1,TE1,1,,13,LAC,22.33,TE1 Recep=22;TE1 RecY=17;TE1 TD=28
-Payne Durham,Payne Durham,TB,TE,TE2,TE2,1,,13,LAC,19.67,TE2 Recep=16;TE2 RecY=11;TE2 TD=32
-Bauer Sharp,Bauer Sharp,TB,TE,TE3,TE2,1,,13,LAC,19.67,TE2 Recep=16;TE2 RecY=11;TE2 TD=32
+Bauer Sharp,Bauer Sharp,TB,TE,TE2,TE2,1,,13,LAC,19.67,TE2 Recep=16;TE2 RecY=11;TE2 TD=32
+Payne Durham,Payne Durham,TB,TE,TE3,TE2,1,,13,LAC,19.67,TE2 Recep=16;TE2 RecY=11;TE2 TD=32
 Ko Kieft,Ko Kieft,TB,TE,TE4,TE2,1,,13,LAC,19.67,TE2 Recep=16;TE2 RecY=11;TE2 TD=32
 Emeka Egbuka,Emeka Egbuka,TB,WR,WR1,WR1,1,,13,LAC,17.67,WR1 Recep=12;WR1 RecY=20;WR1 TD=21
 Chris Godwin Jr.,Chris Godwin Jr.,TB,WR,WR2,WR2,1,,13,LAC,29.33,WR2 Recep=32;WR2 RecY=32;WR2 TD=24
@@ -593,7 +594,7 @@ John Bates,John Bates,WAS,TE,TE3,TE2,1,,13,@TEN,18.0,TE2 Recep=22;TE2 RecY=27;TE
 Colson Yankoff,Colson Yankoff,WAS,TE,TE4,TE2,1,,13,@TEN,18.0,TE2 Recep=22;TE2 RecY=27;TE2 TD=5
 Stefon Diggs,Stefon Diggs,WAS,WR,WR1,WR1,1,,13,@TEN,2.0,WR1 Recep=1;WR1 RecY=1;WR1 TD=4
 Luke McCaffrey,Luke McCaffrey,WAS,WR,WR2,WR2,0,,13,@TEN,10.83,WR2 Recep=9.5;WR2 RecY=7;WR2 TD=16
-Treylon Burks,Treylon Burks,WAS,WR,WR3,WR3,1,,13,@TEN,18.0,WR3 Recep=12;WR3 RecY=13;WR3 TD=29
+Treylon Burks,Treylon Burks,WAS,WR,WR3,WR3,0,,13,@TEN,18.0,WR3 Recep=12;WR3 RecY=13;WR3 TD=29
 Van Jefferson,Van Jefferson,WAS,WR,WR4+,WR4+,1,,13,@TEN,3.33,WR4+ Recep=3;WR4+ RecY=4;WR4+ TD=3
 Terry McLaurin,Terry McLaurin,WAS,WR,WR4+,WR4+,-1,,13,@TEN,3.33,WR4+ Recep=3;WR4+ RecY=4;WR4+ TD=3
 Antonio Williams,Antonio Williams,WAS,WR,WR4+,WR4+,-1,,13,@TEN,3.33,WR4+ Recep=3;WR4+ RecY=4;WR4+ TD=3
