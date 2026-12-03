@@ -91,21 +91,32 @@ def main():
         O = pd.read_csv(f); O = O[O.market == 'anytime_td']
         for r in O.itertuples(): prices.setdefault(key(r.player), {})[r.book] = float(r.price)
     # exchanges: the YES ask is what a touchdown costs to buy — one-sided books count (there is no second side to de-vig), Kalshi ANYTD when it opens
-    import glob
-    for f in sorted(glob.glob('data/raw/markets/polymarket_td_*.txt'))[-1:]:
+    import glob, datetime as _dt
+    def fresh(f, days=3):
+        # only a pull from the last few days prices this week: the newest polymarket_td file was 2026-11-11 for three weeks
+        # (the feed stopped answering) and its old asks were shown as current prices
+        try: return (_dt.date.today() - _dt.date.fromisoformat(os.path.basename(f)[-14:-4])).days <= days
+        except ValueError: return False
+    for f in [f for f in sorted(glob.glob('data/raw/markets/polymarket_td_*.txt'))[-1:] if fresh(f)]:
         for line in open(f, encoding='utf-8'):
             x = line.rstrip('\n').split('|')
             if len(x) < 5 or x[0] != 'T': continue
             try: ask = float(x[4])
             except ValueError: continue
             if 0 < ask < 1: prices.setdefault(key(x[1]), {})['Polymarket'] = float(fair(ask))
-    for f in sorted(glob.glob('data/raw/markets/kalshi_*.txt'))[-1:]:
+    for f in [f for f in sorted(glob.glob('data/raw/markets/kalshi_*.txt'))[-1:] if fresh(f)]:
         for line in open(f, encoding='utf-8'):
             x = line.rstrip('\n').split('|')
             if len(x) < 10 or x[0] != 'K2' or 'ANYTD' not in x[1]: continue
             try: ask = float(x[9])
             except ValueError: continue
             if 0 < ask < 1: prices.setdefault(key(x[5] or x[4]), {})['Kalshi'] = float(fair(ask))
+    # Kalshi's anytime-TD markets from the player pull (kalshi_implied.csv, this week only): the YES ask is the price
+    if os.path.exists('data/processed/kalshi_implied.csv') and len(T):
+        KA = pd.read_csv('data/processed/kalshi_implied.csv', low_memory=False)
+        KA = KA[(KA.market == 'anytime_td') & (KA.week == int(T.week.max())) & KA.p_ask.notna()]
+        for r in KA.itertuples():
+            if 0 < float(r.p_ask) < 1: prices.setdefault(key(r.player), {}).setdefault('Kalshi', float(fair(float(r.p_ask))))
     rows = []
     for r in T.itertuples():
         p = float(r.p_yes); pr = prices.get(r.k, {}); bk, best = (max(pr.items(), key=lambda kv: kv[1]) if pr else (None, None))

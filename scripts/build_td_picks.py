@@ -333,6 +333,11 @@ oldm = {}
 if os.path.exists(P + 'bet_td.csv'):
     for r in csv.DictReader(open(P + 'bet_td.csv', encoding='utf-8')):
         if r.get('week') and int(r['week']) == target and r.get('p_model'): oldm[norm(r['player'])] = float(r['p_model'])
+        # no price on the arb board for him (it needs two venues): take the one posted price bet_td has for this week
+        if r.get('week') and int(r['week']) == target and r.get('price') and r.get('book') and norm(r['player']) not in price:
+            try:
+                am = float(r['price']); price[norm(r['player'])] = (am, 1 + am / 100 if am > 0 else 1 + 100 / -am, r['book'])
+            except ValueError: pass
 def fair(p): return int(round(-100 * p / (1 - p))) if p >= .5 else int(round(100 * (1 - p) / p))
 
 # ESPN's injury report (injuries_current.csv, refreshed every loop run) over the depth chart's flag: the more severe one wins.

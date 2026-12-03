@@ -71,9 +71,11 @@ def main():
         if r.returncode: print('!! fetch_odds_api failed — continuing with unpriced lines')
     run(['scripts/build_adjusted_dvp.py'])
     run(['scripts/build_prop_model.py'])
-    run(['scripts/build_bets.py'])
+    # Kalshi first: build_bets takes this week's Kalshi ladders as lines when no book has one. Built after it (as it was until
+    # 2026-12-03), the first refresh of a week read last week's file and priced nothing — Thursday's game had no lines.
     if glob.glob('data/raw/kalshi_*.txt'):
         run(['scripts/build_kalshi.py'])
+    run(['scripts/build_bets.py'])
     run(['scripts/build_dfs.py', '--week', str(week)])
     run(['scripts/build_picks.py', '--week', str(week)])
     run(['scripts/build_clv.py'])
