@@ -1,740 +1,81 @@
 {
- "pulled": "2026-12-01T05:21Z",
+ "pulled": "2026-12-03T23:22Z",
  "season": 2026,
- "week": 12,
+ "week": 13,
  "source": "ESPN scoreboard + summary scoringPlays",
  "games": {
-  "GB@LAR": "post",
-  "CHI@DET": "post",
-  "PHI@DAL": "post",
-  "KC@BUF": "post",
-  "DEN@PIT": "post",
-  "NO@CIN": "post",
-  "NYG@IND": "post",
-  "NYJ@MIA": "post",
-  "ATL@MIN": "post",
-  "TEN@JAX": "post",
-  "BAL@HOU": "post",
-  "NE@LAC": "post",
-  "WSH@ARI": "post",
-  "SEA@SF": "post",
-  "LV@CLE": "post",
-  "CAR@TB": "post"
+  "KC@LAR": "pre",
+  "DET@ATL": "pre",
+  "JAX@CHI": "pre",
+  "CIN@CLE": "pre",
+  "WSH@TEN": "pre",
+  "GB@NO": "pre",
+  "SF@NYG": "pre",
+  "LAC@TB": "pre",
+  "MIA@DEN": "pre",
+  "PHI@ARI": "pre",
+  "CAR@MIN": "pre",
+  "BUF@NE": "pre",
+  "HOU@PIT": "pre",
+  "DAL@SEA": "pre"
  },
  "scores": {
-  "GB@LAR": [
-   13,
-   26
+  "KC@LAR": [
+   0,
+   0
   ],
-  "CHI@DET": [
-   39,
-   35
+  "DET@ATL": [
+   0,
+   0
   ],
-  "PHI@DAL": [
-   39,
-   38
+  "JAX@CHI": [
+   0,
+   0
   ],
-  "KC@BUF": [
-   10,
-   13
+  "CIN@CLE": [
+   0,
+   0
   ],
-  "DEN@PIT": [
-   5,
-   27
+  "WSH@TEN": [
+   0,
+   0
   ],
-  "NO@CIN": [
-   9,
-   19
+  "GB@NO": [
+   0,
+   0
   ],
-  "NYG@IND": [
-   34,
-   30
+  "SF@NYG": [
+   0,
+   0
   ],
-  "NYJ@MIA": [
-   23,
-   12
+  "LAC@TB": [
+   0,
+   0
   ],
-  "ATL@MIN": [
-   14,
-   28
+  "MIA@DEN": [
+   0,
+   0
   ],
-  "TEN@JAX": [
-   20,
-   37
+  "PHI@ARI": [
+   0,
+   0
   ],
-  "BAL@HOU": [
-   23,
-   26
+  "CAR@MIN": [
+   0,
+   0
   ],
-  "NE@LAC": [
-   35,
-   10
+  "BUF@NE": [
+   0,
+   0
   ],
-  "WSH@ARI": [
-   27,
-   17
+  "HOU@PIT": [
+   0,
+   0
   ],
-  "SEA@SF": [
-   17,
-   20
-  ],
-  "LV@CLE": [
-   16,
-   13
-  ],
-  "CAR@TB": [
-   38,
-   20
+  "DAL@SEA": [
+   0,
+   0
   ]
  },
- "plays": [
-  {
-   "game": "GB@LAR",
-   "q": 2,
-   "clock": "11:29",
-   "team": "LAR",
-   "player": "Kyren Williams",
-   "how": "rush"
-  },
-  {
-   "game": "GB@LAR",
-   "q": 2,
-   "clock": "8:06",
-   "team": "GB",
-   "player": "Christian Watson",
-   "how": "rec"
-  },
-  {
-   "game": "GB@LAR",
-   "q": 3,
-   "clock": "6:58",
-   "team": "LAR",
-   "player": "Blake Corum",
-   "how": "rush"
-  },
-  {
-   "game": "CHI@DET",
-   "q": 2,
-   "clock": "12:51",
-   "team": "DET",
-   "player": "Jahmyr Gibbs",
-   "how": "rush"
-  },
-  {
-   "game": "CHI@DET",
-   "q": 2,
-   "clock": "4:07",
-   "team": "CHI",
-   "player": "Kyle Monangai",
-   "how": "rush"
-  },
-  {
-   "game": "CHI@DET",
-   "q": 2,
-   "clock": "0:06",
-   "team": "DET",
-   "player": "Sam LaPorta",
-   "how": "rec"
-  },
-  {
-   "game": "CHI@DET",
-   "q": 3,
-   "clock": "10:40",
-   "team": "CHI",
-   "player": "Kyle Monangai",
-   "how": "rush"
-  },
-  {
-   "game": "CHI@DET",
-   "q": 3,
-   "clock": "5:45",
-   "team": "DET",
-   "player": "Jahmyr Gibbs",
-   "how": "rush"
-  },
-  {
-   "game": "CHI@DET",
-   "q": 3,
-   "clock": "3:09",
-   "team": "CHI",
-   "player": "D'Andre Swift",
-   "how": "rush"
-  },
-  {
-   "game": "CHI@DET",
-   "q": 4,
-   "clock": "8:20",
-   "team": "DET",
-   "player": "Jahmyr Gibbs",
-   "how": "rush"
-  },
-  {
-   "game": "CHI@DET",
-   "q": 4,
-   "clock": "7:20",
-   "team": "CHI",
-   "player": "Rome Odunze",
-   "how": "rec"
-  },
-  {
-   "game": "CHI@DET",
-   "q": 4,
-   "clock": "0:03",
-   "team": "CHI",
-   "player": "Rome Odunze",
-   "how": "rec"
-  },
-  {
-   "game": "PHI@DAL",
-   "q": 1,
-   "clock": "8:50",
-   "team": "DAL",
-   "player": "Javonte Williams",
-   "how": "rush"
-  },
-  {
-   "game": "PHI@DAL",
-   "q": 1,
-   "clock": "0:36",
-   "team": "DAL",
-   "player": "KaVontae Turpin",
-   "how": "rec"
-  },
-  {
-   "game": "PHI@DAL",
-   "q": 2,
-   "clock": "5:09",
-   "team": "DAL",
-   "player": "Javonte Williams",
-   "how": "rush"
-  },
-  {
-   "game": "PHI@DAL",
-   "q": 2,
-   "clock": "4:06",
-   "team": "PHI",
-   "player": "DeVonta Smith",
-   "how": "rec"
-  },
-  {
-   "game": "PHI@DAL",
-   "q": 2,
-   "clock": "0:04",
-   "team": "DAL",
-   "player": "Javonte Williams",
-   "how": "rec"
-  },
-  {
-   "game": "PHI@DAL",
-   "q": 3,
-   "clock": "0:15",
-   "team": "PHI",
-   "player": "DeVonta Smith",
-   "how": "rec"
-  },
-  {
-   "game": "PHI@DAL",
-   "q": 4,
-   "clock": "13:46",
-   "team": "PHI",
-   "player": "Kenny Moore II 3 Yd return of blocked pu",
-   "how": "?"
-  },
-  {
-   "game": "PHI@DAL",
-   "q": 4,
-   "clock": "10:11",
-   "team": "DAL",
-   "player": "Dak Prescott",
-   "how": "rush"
-  },
-  {
-   "game": "PHI@DAL",
-   "q": 4,
-   "clock": "9:09",
-   "team": "PHI",
-   "player": "Joe Milton",
-   "how": "rush"
-  },
-  {
-   "game": "PHI@DAL",
-   "q": 4,
-   "clock": "2:10",
-   "team": "PHI",
-   "player": "Makai Lemon",
-   "how": "rec"
-  },
-  {
-   "game": "KC@BUF",
-   "q": 2,
-   "clock": "14:32",
-   "team": "BUF",
-   "player": "James Cook III",
-   "how": "rush"
-  },
-  {
-   "game": "KC@BUF",
-   "q": 3,
-   "clock": "11:28",
-   "team": "KC",
-   "player": "Emmett Johnson",
-   "how": "rush"
-  },
-  {
-   "game": "DEN@PIT",
-   "q": 1,
-   "clock": "6:03",
-   "team": "PIT",
-   "player": "T.J. Watt Fumble Recovery in End Zone (C",
-   "how": "?"
-  },
-  {
-   "game": "DEN@PIT",
-   "q": 1,
-   "clock": "1:40",
-   "team": "PIT",
-   "player": "DK Metcalf",
-   "how": "rec"
-  },
-  {
-   "game": "DEN@PIT",
-   "q": 2,
-   "clock": "1:33",
-   "team": "PIT",
-   "player": "Jalen Ramsey",
-   "how": "ret"
-  },
-  {
-   "game": "NO@CIN",
-   "q": 1,
-   "clock": "9:04",
-   "team": "CIN",
-   "player": "Joe Burrow",
-   "how": "rush"
-  },
-  {
-   "game": "NO@CIN",
-   "q": 4,
-   "clock": "7:58",
-   "team": "CIN",
-   "player": "Colbie Young",
-   "how": "rec"
-  },
-  {
-   "game": "NO@CIN",
-   "q": 4,
-   "clock": "0:45",
-   "team": "NO",
-   "player": "Devaughn Vele",
-   "how": "rec"
-  },
-  {
-   "game": "NYG@IND",
-   "q": 1,
-   "clock": "11:59",
-   "team": "IND",
-   "player": "Jonathan Taylor",
-   "how": "rush"
-  },
-  {
-   "game": "NYG@IND",
-   "q": 2,
-   "clock": "14:15",
-   "team": "NYG",
-   "player": "Malachi Fields",
-   "how": "rec"
-  },
-  {
-   "game": "NYG@IND",
-   "q": 2,
-   "clock": "8:52",
-   "team": "NYG",
-   "player": "Xavier Gipson",
-   "how": "rush"
-  },
-  {
-   "game": "NYG@IND",
-   "q": 2,
-   "clock": "2:17",
-   "team": "IND",
-   "player": "Jonathan Taylor",
-   "how": "rush"
-  },
-  {
-   "game": "NYG@IND",
-   "q": 4,
-   "clock": "13:53",
-   "team": "IND",
-   "player": "Anthony Richardson Sr.",
-   "how": "rush"
-  },
-  {
-   "game": "NYG@IND",
-   "q": 4,
-   "clock": "10:02",
-   "team": "NYG",
-   "player": "Jameis Winston",
-   "how": "rush"
-  },
-  {
-   "game": "NYG@IND",
-   "q": 4,
-   "clock": "6:48",
-   "team": "NYG",
-   "player": "Xavier Gipson",
-   "how": "ret"
-  },
-  {
-   "game": "NYJ@MIA",
-   "q": 2,
-   "clock": "6:18",
-   "team": "NYJ",
-   "player": "Adonai Mitchell",
-   "how": "rec"
-  },
-  {
-   "game": "NYJ@MIA",
-   "q": 2,
-   "clock": "1:26",
-   "team": "NYJ",
-   "player": "Andrew Beck",
-   "how": "rush"
-  },
-  {
-   "game": "NYJ@MIA",
-   "q": 4,
-   "clock": "1:45",
-   "team": "MIA",
-   "player": "Greg Dulcich",
-   "how": "rec"
-  },
-  {
-   "game": "ATL@MIN",
-   "q": 1,
-   "clock": "14:48",
-   "team": "MIN",
-   "player": "Myles Price",
-   "how": "ret"
-  },
-  {
-   "game": "ATL@MIN",
-   "q": 1,
-   "clock": "4:47",
-   "team": "MIN",
-   "player": "T.J. Hockenson",
-   "how": "rec"
-  },
-  {
-   "game": "ATL@MIN",
-   "q": 2,
-   "clock": "13:36",
-   "team": "ATL",
-   "player": "Bijan Robinson",
-   "how": "rush"
-  },
-  {
-   "game": "ATL@MIN",
-   "q": 3,
-   "clock": "10:22",
-   "team": "ATL",
-   "player": "Michael Penix Jr.",
-   "how": "rush"
-  },
-  {
-   "game": "ATL@MIN",
-   "q": 4,
-   "clock": "10:24",
-   "team": "MIN",
-   "player": "Aaron Jones Sr.",
-   "how": "rush"
-  },
-  {
-   "game": "ATL@MIN",
-   "q": 4,
-   "clock": "8:52",
-   "team": "MIN",
-   "player": "Jordan Mason",
-   "how": "rush"
-  },
-  {
-   "game": "TEN@JAX",
-   "q": 1,
-   "clock": "8:23",
-   "team": "TEN",
-   "player": "Cam Ward",
-   "how": "rush"
-  },
-  {
-   "game": "TEN@JAX",
-   "q": 1,
-   "clock": "4:03",
-   "team": "JAX",
-   "player": "Chris Rodriguez Jr.",
-   "how": "rush"
-  },
-  {
-   "game": "TEN@JAX",
-   "q": 2,
-   "clock": "13:52",
-   "team": "JAX",
-   "player": "Chris Rodriguez Jr.",
-   "how": "rush"
-  },
-  {
-   "game": "TEN@JAX",
-   "q": 2,
-   "clock": "7:52",
-   "team": "JAX",
-   "player": "Chris Rodriguez Jr.",
-   "how": "rush"
-  },
-  {
-   "game": "TEN@JAX",
-   "q": 2,
-   "clock": "1:56",
-   "team": "JAX",
-   "player": "Trevor Lawrence",
-   "how": "rush"
-  },
-  {
-   "game": "TEN@JAX",
-   "q": 3,
-   "clock": "7:56",
-   "team": "TEN",
-   "player": "Elic Ayomanor",
-   "how": "rec"
-  },
-  {
-   "game": "BAL@HOU",
-   "q": 1,
-   "clock": "6:58",
-   "team": "BAL",
-   "player": "Justice Hill",
-   "how": "rush"
-  },
-  {
-   "game": "BAL@HOU",
-   "q": 3,
-   "clock": "14:44",
-   "team": "BAL",
-   "player": "Zay Flowers",
-   "how": "rec"
-  },
-  {
-   "game": "BAL@HOU",
-   "q": 3,
-   "clock": "3:32",
-   "team": "HOU",
-   "player": "Dalton Schultz",
-   "how": "rec"
-  },
-  {
-   "game": "BAL@HOU",
-   "q": 4,
-   "clock": "3:00",
-   "team": "HOU",
-   "player": "Marvin Harrison Jr.",
-   "how": "rec"
-  },
-  {
-   "game": "NE@LAC",
-   "q": 1,
-   "clock": "3:23",
-   "team": "LAC",
-   "player": "Omarion Hampton",
-   "how": "rush"
-  },
-  {
-   "game": "NE@LAC",
-   "q": 2,
-   "clock": "14:56",
-   "team": "NE",
-   "player": "Rhamondre Stevenson",
-   "how": "rush"
-  },
-  {
-   "game": "NE@LAC",
-   "q": 2,
-   "clock": "12:30",
-   "team": "NE",
-   "player": "Rhamondre Stevenson",
-   "how": "rec"
-  },
-  {
-   "game": "NE@LAC",
-   "q": 2,
-   "clock": "1:46",
-   "team": "NE",
-   "player": "Mack Hollins",
-   "how": "rec"
-  },
-  {
-   "game": "NE@LAC",
-   "q": 3,
-   "clock": "12:28",
-   "team": "NE",
-   "player": "Rhamondre Stevenson",
-   "how": "rush"
-  },
-  {
-   "game": "NE@LAC",
-   "q": 4,
-   "clock": "14:55",
-   "team": "NE",
-   "player": "Rhamondre Stevenson",
-   "how": "rush"
-  },
-  {
-   "game": "WSH@ARI",
-   "q": 2,
-   "clock": "10:25",
-   "team": "WSH",
-   "player": "Jacory Croskey-Merritt",
-   "how": "rush"
-  },
-  {
-   "game": "WSH@ARI",
-   "q": 2,
-   "clock": "7:04",
-   "team": "ARI",
-   "player": "Tyler Allgeier",
-   "how": "rec"
-  },
-  {
-   "game": "WSH@ARI",
-   "q": 4,
-   "clock": "7:26",
-   "team": "WSH",
-   "player": "Jacory Croskey-Merritt",
-   "how": "rush"
-  },
-  {
-   "game": "WSH@ARI",
-   "q": 4,
-   "clock": "7:15",
-   "team": "WSH",
-   "player": "Jordan Magee",
-   "how": "ret"
-  },
-  {
-   "game": "WSH@ARI",
-   "q": 4,
-   "clock": "1:49",
-   "team": "ARI",
-   "player": "Trey McBride",
-   "how": "rec"
-  },
-  {
-   "game": "SEA@SF",
-   "q": 2,
-   "clock": "13:11",
-   "team": "SEA",
-   "player": "Cooper Kupp",
-   "how": "rec"
-  },
-  {
-   "game": "SEA@SF",
-   "q": 2,
-   "clock": "4:22",
-   "team": "SEA",
-   "player": "Jaxon Smith-Njigba",
-   "how": "rec"
-  },
-  {
-   "game": "SEA@SF",
-   "q": 3,
-   "clock": "0:54",
-   "team": "SF",
-   "player": "George Kittle",
-   "how": "rec"
-  },
-  {
-   "game": "SEA@SF",
-   "q": 4,
-   "clock": "11:59",
-   "team": "SF",
-   "player": "Christian McCaffrey",
-   "how": "rec"
-  },
-  {
-   "game": "LV@CLE",
-   "q": 2,
-   "clock": "0:04",
-   "team": "CLE",
-   "player": "Jerry Jeudy",
-   "how": "rec"
-  },
-  {
-   "game": "LV@CLE",
-   "q": 3,
-   "clock": "13:21",
-   "team": "LV",
-   "player": "Michael Mayer",
-   "how": "rec"
-  },
-  {
-   "game": "CAR@TB",
-   "q": 2,
-   "clock": "12:35",
-   "team": "CAR",
-   "player": "Chuba Hubbard",
-   "how": "rush"
-  },
-  {
-   "game": "CAR@TB",
-   "q": 2,
-   "clock": "1:57",
-   "team": "CAR",
-   "player": "Mitchell Evans",
-   "how": "rec"
-  },
-  {
-   "game": "CAR@TB",
-   "q": 2,
-   "clock": "0:20",
-   "team": "TB",
-   "player": "Emeka Egbuka",
-   "how": "rec"
-  },
-  {
-   "game": "CAR@TB",
-   "q": 3,
-   "clock": "14:45",
-   "team": "TB",
-   "player": "Bucky Irving",
-   "how": "rush"
-  },
-  {
-   "game": "CAR@TB",
-   "q": 3,
-   "clock": "8:06",
-   "team": "CAR",
-   "player": "Chuba Hubbard",
-   "how": "rush"
-  },
-  {
-   "game": "CAR@TB",
-   "q": 3,
-   "clock": "3:54",
-   "team": "CAR",
-   "player": "Jalen Coker",
-   "how": "rec"
-  },
-  {
-   "game": "CAR@TB",
-   "q": 3,
-   "clock": "0:01",
-   "team": "TB",
-   "player": "Bucky Irving",
-   "how": "rush"
-  },
-  {
-   "game": "CAR@TB",
-   "q": 4,
-   "clock": "12:38",
-   "team": "CAR",
-   "player": "Chuba Hubbard",
-   "how": "rush"
-  }
- ]
+ "plays": []
 }
