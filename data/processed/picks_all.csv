@@ -10993,7 +10993,7 @@ ATS,13,2026-12-01,2026_13_BUF_NE,,BUF@NE,,spread,NE +9.5,-9.5,-3.3,-9.5,DK,6.2,,
 ATS,13,2026-12-01,2026_13_GB_NO,,GB@NO,,spread,NO +7,-7.0,-2.1,-7.0,DK,4.9,,,"model spread vs market, home perspective",,1,
 ATS,13,2026-12-01,2026_13_HOU_PIT,,HOU@PIT,,spread,PIT +2.5,-2.5,1.8,-2.5,DK,4.3,,,"model spread vs market, home perspective",,1,
 ATS,13,2026-12-01,2026_13_JAX_CHI,,JAX@CHI,,spread,JAX +3.5,3.5,-1.6,3.5,DK,-5.1,,,"model spread vs market, home perspective",,1,
-ATS,13,2026-12-01,2026_13_KC_LA,,KC@LAR,,spread,LAR +2.5,-2.5,3.4,-2.5,DK,5.9,,,"model spread vs market, home perspective",,1,
+ATS,13,2026-12-01,2026_13_KC_LA,,KC@LAR,,spread,LAR +2.5,-2.5,3.4,-2.5,DK,5.9,L,-7.0,"model spread vs market, home perspective",,1,
 ATS,13,2026-12-01,2026_13_MIA_DEN,,MIA@DEN,,spread,MIA +14.5,14.5,9.7,14.5,DK,-4.8,,,"model spread vs market, home perspective",,1,
 ML,13,2026-12-01,2026_13_BUF_NE,,BUF@NE,,moneyline,NE,,0.403,0.13,Kalshi,0.273,,,"win probability, model vs exchange",,1,
 ML,13,2026-12-03,2026_13_CAR_MIN,,CAR@MIN,,moneyline,CAR,,0.326,0.265,Kalshi,0.061,,,"win probability, model vs exchange",,1,
@@ -11001,7 +11001,7 @@ ML,13,2026-12-03,2026_13_CIN_CLE,,CIN@CLE,,moneyline,CLE,,0.328,0.255,Kalshi,0.0
 ML,13,2026-12-01,2026_13_GB_NO,,GB@NO,,moneyline,NO,,0.438,0.32,Kalshi,0.118,,,"win probability, model vs exchange",,1,
 ML,13,2026-12-01,2026_13_HOU_PIT,,HOU@PIT,,moneyline,PIT,,0.553,0.395,Kalshi,0.158,,,"win probability, model vs exchange",,1,
 ML,13,2026-12-01,2026_13_JAX_CHI,,JAX@CHI,,moneyline,JAX,,0.547,0.395,Kalshi,0.152,,,"win probability, model vs exchange",,1,
-ML,13,2026-12-01,2026_13_KC_LA,,KC@LAR,,moneyline,LAR,,0.599,0.49,Kalshi,0.109,,,"win probability, model vs exchange",,1,
+ML,13,2026-12-01,2026_13_KC_LA,,KC@LAR,,moneyline,LAR,,0.599,0.49,Kalshi,0.109,L,17-10,"win probability, model vs exchange",,1,
 ML,13,2026-12-03,2026_13_LAC_TB,,LAC@TB,,moneyline,LAC,,0.339,0.265,Kalshi,0.074,,,"win probability, model vs exchange",,1,
 ML,13,2026-12-01,2026_13_MIA_DEN,,MIA@DEN,,moneyline,MIA,,0.236,0.13,Kalshi,0.106,,,"win probability, model vs exchange",,1,
 ML,13,2026-12-01,2026_13_SF_NYG,,SF@NYG,,moneyline,NYG,,0.369,0.275,Kalshi,0.094,,,"win probability, model vs exchange",,1,
@@ -11014,10 +11014,10 @@ PROP,13,2026-12-03,Baker Mayfield|pass_td|1.5,Baker Mayfield,TB,LAC,pass_td,Over
 PROP,13,2026-12-03,Baker Mayfield|rush_yds|9.5,Baker Mayfield,TB,LAC,rush_yds,Under,9.5,0.474,0.429,Kalshi,10.4,,,at its posted price,133.0,1,
 PROP,13,2026-12-03,Bijan Robinson|rec_yds|29.5,Bijan Robinson,ATL,DET,rec_yds,Under,29.5,0.539,0.519,Kalshi,3.8,,,at its posted price,-108.0,,edge under 6%
 PROP,13,2026-12-03,Bijan Robinson|rush_yds|89.5,Bijan Robinson,ATL,DET,rush_yds,Under,89.5,0.521,0.519,Kalshi,0.4,,,at its posted price,-108.0,,edge under 6%
-PROP,13,2026-12-03,Blake Corum|rec_yds|14.5,Blake Corum,LAR,KC,rec_yds,Under,14.5,0.535,0.481,Kalshi,11.2,,,at its posted price,108.0,,game already has 3
-PROP,13,2026-12-03,Blake Corum|receptions|2.5,Blake Corum,LAR,KC,receptions,Under,2.5,0.62,0.55,Kalshi,12.9,,,at its posted price,-122.0,,game already has 3
-PROP,13,2026-12-03,Blake Corum|rush_att|16.5,Blake Corum,LAR,KC,rush_att,Under,16.5,0.566,0.571,Kalshi,-0.8,,,at its posted price,-133.0,,edge under 6%
-PROP,13,2026-12-03,Blake Corum|rush_yds|69.5,Blake Corum,LAR,KC,rush_yds,Under,69.5,0.515,0.5,Kalshi,3.0,,,at its posted price,100.0,,edge under 6%
+PROP,13,2026-12-03,Blake Corum|rec_yds|14.5,Blake Corum,LAR,KC,rec_yds,Under,14.5,0.535,0.481,Kalshi,11.2,W,3.0,at its posted price,108.0,,game already has 3
+PROP,13,2026-12-03,Blake Corum|receptions|2.5,Blake Corum,LAR,KC,receptions,Under,2.5,0.62,0.55,Kalshi,12.9,W,2.0,at its posted price,-122.0,,game already has 3
+PROP,13,2026-12-03,Blake Corum|rush_att|16.5,Blake Corum,LAR,KC,rush_att,Under,16.5,0.566,0.571,Kalshi,-0.8,L,19.0,at its posted price,-133.0,,edge under 6%
+PROP,13,2026-12-03,Blake Corum|rush_yds|69.5,Blake Corum,LAR,KC,rush_yds,Under,69.5,0.515,0.5,Kalshi,3.0,L,107.0,at its posted price,100.0,,edge under 6%
 PROP,13,2026-12-03,Bo Nix|pass_td|1.5,Bo Nix,DEN,MIA,pass_td,Under,1.5,0.554,0.571,Kalshi,-2.9,,,at its posted price,-133.0,,edge under 6%
 PROP,13,2026-12-03,Bo Nix|pass_yds|199.5,Bo Nix,DEN,MIA,pass_yds,Over,199.5,0.563,0.519,Kalshi,8.4,,,at its posted price,-108.0,1,
 PROP,13,2026-12-03,Bo Nix|rush_yds|9.5,Bo Nix,DEN,MIA,rush_yds,Under,9.5,0.561,0.559,Kalshi,0.3,,,at its posted price,-127.0,,edge under 6%
@@ -11029,8 +11029,8 @@ PROP,13,2026-12-03,Bucky Irving|rush_yds|89.5,Bucky Irving,TB,LAC,rush_yds,Under
 PROP,13,2026-12-03,C.J. Stroud|pass_td|1.5,C.J. Stroud,HOU,@PIT,pass_td,Over,1.5,0.433,0.4,Kalshi,8.2,,,at its posted price,150.0,,game already has 3
 PROP,13,2026-12-03,C.J. Stroud|pass_yds|224.5,C.J. Stroud,HOU,@PIT,pass_yds,Over,224.5,0.494,0.481,Kalshi,2.7,,,at its posted price,108.0,,edge under 6%
 PROP,13,2026-12-03,C.J. Stroud|rush_yds|14.5,C.J. Stroud,HOU,@PIT,rush_yds,Under,14.5,0.59,0.539,Kalshi,9.4,,,at its posted price,-117.0,,game already has 3
-PROP,13,2026-12-03,CJ Daniels|rec_yds|9.5,CJ Daniels,LAR,KC,rec_yds,Over,9.5,0.542,0.519,Kalshi,4.5,,,at its posted price,-108.0,,edge under 6%
-PROP,13,2026-12-03,CJ Daniels|receptions|1.5,CJ Daniels,LAR,KC,receptions,Over,1.5,0.385,0.37,Kalshi,3.8,,,at its posted price,170.0,,edge under 6%
+PROP,13,2026-12-03,CJ Daniels|rec_yds|9.5,CJ Daniels,LAR,KC,rec_yds,Over,9.5,0.542,0.519,Kalshi,4.5,L,0.0,at its posted price,-108.0,,edge under 6%
+PROP,13,2026-12-03,CJ Daniels|receptions|1.5,CJ Daniels,LAR,KC,receptions,Over,1.5,0.385,0.37,Kalshi,3.8,L,0.0,at its posted price,170.0,,edge under 6%
 PROP,13,2026-12-03,Cade Otton|rec_yds|29.5,Cade Otton,TB,LAC,rec_yds,Over,29.5,0.481,0.481,Kalshi,-0.0,,,at its posted price,108.0,,edge under 6%
 PROP,13,2026-12-03,Caleb Douglas|rec_yds|39.5,Caleb Douglas,MIA,@DEN,rec_yds,Under,39.5,0.545,0.539,Kalshi,1.1,,,at its posted price,-117.0,,edge under 6%
 PROP,13,2026-12-03,Caleb Williams|pass_td|1.5,Caleb Williams,CHI,JAX,pass_td,Over,1.5,0.461,0.441,Kalshi,4.5,,,at its posted price,127.0,,edge under 6%
@@ -11050,13 +11050,13 @@ PROP,13,2026-12-03,Chris Olave|rec_yds|59.5,Chris Olave,NO,GB,rec_yds,Over,59.5,
 PROP,13,2026-12-03,Christian McCaffrey|rush_yds|59.5,Christian McCaffrey,SF,@NYG,rush_yds,Over,59.5,0.499,0.5,Kalshi,-0.3,,,at its posted price,100.0,,edge under 6%
 PROP,13,2026-12-03,Chuba Hubbard|rec_yds|19.5,Chuba Hubbard,CAR,@MIN,rec_yds,Under,19.5,0.589,0.571,Kalshi,3.2,,,at its posted price,-133.0,,edge under 6%
 PROP,13,2026-12-03,Chuba Hubbard|rush_yds|69.5,Chuba Hubbard,CAR,@MIN,rush_yds,Over,69.5,0.486,0.481,Kalshi,1.0,,,at its posted price,108.0,,edge under 6%
-PROP,13,2026-12-03,Colby Parkinson|rec_yds|19.5,Colby Parkinson,LAR,KC,rec_yds,Under,19.5,0.529,0.461,Kalshi,14.7,,,at its posted price,117.0,1,
-PROP,13,2026-12-03,Colby Parkinson|receptions|2.5,Colby Parkinson,LAR,KC,receptions,Under,2.5,0.491,0.45,Kalshi,9.0,,,at its posted price,122.0,,not his best edge
+PROP,13,2026-12-03,Colby Parkinson|rec_yds|19.5,Colby Parkinson,LAR,KC,rec_yds,Under,19.5,0.529,0.461,Kalshi,14.7,L,29.0,at its posted price,117.0,1,
+PROP,13,2026-12-03,Colby Parkinson|receptions|2.5,Colby Parkinson,LAR,KC,receptions,Under,2.5,0.491,0.45,Kalshi,9.0,L,4.0,at its posted price,122.0,,not his best edge
 PROP,13,2026-12-03,Cooper Kupp|rec_yds|24.5,Cooper Kupp,SEA,DAL,rec_yds,Over,24.5,0.518,0.5,Kalshi,3.5,,,at its posted price,100.0,,edge under 6%
 PROP,13,2026-12-03,Corey Kiner|rush_yds|14.5,Corey Kiner,NE,BUF,rush_yds,Over,14.5,0.556,0.5,Kalshi,11.2,,,at its posted price,100.0,1,
 PROP,13,2026-12-03,Courtland Sutton|rec_yds|24.5,Courtland Sutton,DEN,MIA,rec_yds,Over,24.5,0.537,0.5,Kalshi,7.4,,,at its posted price,100.0,1,
-PROP,13,2026-12-03,Cyrus Allen|rec_yds|14.5,Cyrus Allen,KC,@LAR,rec_yds,Under,14.5,0.545,0.539,Kalshi,1.1,,,at its posted price,-117.0,,edge under 6%
-PROP,13,2026-12-03,Cyrus Allen|receptions|1.5,Cyrus Allen,KC,@LAR,receptions,Under,1.5,0.655,0.63,Kalshi,4.0,,,at its posted price,-170.0,,edge under 6%
+PROP,13,2026-12-03,Cyrus Allen|rec_yds|14.5,Cyrus Allen,KC,@LAR,rec_yds,Under,14.5,0.545,0.539,Kalshi,1.1,L,15.0,at its posted price,-117.0,,edge under 6%
+PROP,13,2026-12-03,Cyrus Allen|receptions|1.5,Cyrus Allen,KC,@LAR,receptions,Under,1.5,0.655,0.63,Kalshi,4.0,L,2.0,at its posted price,-170.0,,edge under 6%
 PROP,13,2026-12-03,D'Andre Swift|rec_yds|14.5,D'Andre Swift,CHI,JAX,rec_yds,Over,14.5,0.544,0.559,Kalshi,-2.8,,,at its posted price,-127.0,,edge under 6%
 PROP,13,2026-12-03,D'Andre Swift|rush_yds|44.5,D'Andre Swift,CHI,JAX,rush_yds,Over,44.5,0.556,0.531,Kalshi,4.9,,,at its posted price,-113.0,,edge under 6%
 PROP,13,2026-12-03,DJ Moore|rec_yds|49.5,DJ Moore,BUF,@NE,rec_yds,Over,49.5,0.486,0.51,Kalshi,-4.7,,,at its posted price,-104.0,,edge under 6%
@@ -11079,10 +11079,10 @@ PROP,13,2026-12-03,Dylan Sampson|rec_yds|19.5,Dylan Sampson,CLE,CIN,rec_yds,Unde
 PROP,13,2026-12-03,Dylan Sampson|rush_yds|14.5,Dylan Sampson,CLE,CIN,rush_yds,Under,14.5,0.593,0.55,Kalshi,7.9,,,at its posted price,-122.0,,not his best edge
 PROP,13,2026-12-03,Eli Raridon|rec_yds|19.5,Eli Raridon,NE,BUF,rec_yds,Under,19.5,0.518,0.49,Kalshi,5.6,,,at its posted price,104.0,,edge under 6%
 PROP,13,2026-12-03,Emeka Egbuka|rec_yds|39.5,Emeka Egbuka,TB,LAC,rec_yds,Over,39.5,0.532,0.531,Kalshi,0.3,,,at its posted price,-113.0,,edge under 6%
-PROP,13,2026-12-03,Emmett Johnson|rec_yds|14.5,Emmett Johnson,KC,@LAR,rec_yds,Over,14.5,0.538,0.539,Kalshi,-0.2,,,at its posted price,-117.0,,edge under 6%
-PROP,13,2026-12-03,Emmett Johnson|receptions|2.5,Emmett Johnson,KC,@LAR,receptions,Under,2.5,0.632,0.609,Kalshi,3.6,,,at its posted price,-156.0,,edge under 6%
-PROP,13,2026-12-03,Emmett Johnson|rush_att|6.5,Emmett Johnson,KC,@LAR,rush_att,Under,6.5,0.606,0.609,Kalshi,-0.5,,,at its posted price,-156.0,,edge under 6%
-PROP,13,2026-12-03,Emmett Johnson|rush_yds|19.5,Emmett Johnson,KC,@LAR,rush_yds,Under,19.5,0.466,0.461,Kalshi,1.2,,,at its posted price,117.0,,edge under 6%
+PROP,13,2026-12-03,Emmett Johnson|rec_yds|14.5,Emmett Johnson,KC,@LAR,rec_yds,Over,14.5,0.538,0.539,Kalshi,-0.2,W,32.0,at its posted price,-117.0,,edge under 6%
+PROP,13,2026-12-03,Emmett Johnson|receptions|2.5,Emmett Johnson,KC,@LAR,receptions,Under,2.5,0.632,0.609,Kalshi,3.6,L,3.0,at its posted price,-156.0,,edge under 6%
+PROP,13,2026-12-03,Emmett Johnson|rush_att|6.5,Emmett Johnson,KC,@LAR,rush_att,Under,6.5,0.606,0.609,Kalshi,-0.5,W,1.0,at its posted price,-156.0,,edge under 6%
+PROP,13,2026-12-03,Emmett Johnson|rush_yds|19.5,Emmett Johnson,KC,@LAR,rush_yds,Under,19.5,0.466,0.461,Kalshi,1.2,W,-2.0,at its posted price,117.0,,edge under 6%
 PROP,13,2026-12-03,Evan Engram|rec_yds|14.5,Evan Engram,DEN,MIA,rec_yds,Over,14.5,0.572,0.55,Kalshi,4.1,,,at its posted price,-122.0,,edge under 6%
 PROP,13,2026-12-03,George Pickens|rec_yds|59.5,George Pickens,DAL,@SEA,rec_yds,Under,59.5,0.5,0.519,Kalshi,-3.7,,,at its posted price,-108.0,,edge under 6%
 PROP,13,2026-12-03,Germie Bernard|rec_yds|24.5,Germie Bernard,PIT,HOU,rec_yds,Under,24.5,0.538,0.539,Kalshi,-0.2,,,at its posted price,-117.0,,edge under 6%
@@ -11132,33 +11132,33 @@ PROP,13,2026-12-03,Jordyn Tyson|rec_yds|39.5,Jordyn Tyson,NO,GB,rec_yds,Under,39
 PROP,13,2026-12-03,Josh Allen|pass_td|1.5,Josh Allen,BUF,@NE,pass_td,Under,1.5,0.551,0.55,Kalshi,0.3,,,at its posted price,-122.0,,edge under 6%
 PROP,13,2026-12-03,Josh Allen|pass_yds|224.5,Josh Allen,BUF,@NE,pass_yds,Over,224.5,0.535,0.519,Kalshi,3.1,,,at its posted price,-108.0,,edge under 6%
 PROP,13,2026-12-03,Josh Allen|rush_yds|24.5,Josh Allen,BUF,@NE,rush_yds,Under,24.5,0.479,0.481,Kalshi,-0.4,,,at its posted price,108.0,,edge under 6%
-PROP,13,2026-12-03,Josh Downs|rec_yds|39.5,Josh Downs,KC,@LAR,rec_yds,Under,39.5,0.593,0.539,Kalshi,10.1,,,at its posted price,-117.0,,game already has 3
-PROP,13,2026-12-03,Josh Downs|receptions|3.5,Josh Downs,KC,@LAR,receptions,Under,3.5,0.59,0.539,Kalshi,9.4,,,at its posted price,-117.0,,game already has 3
+PROP,13,2026-12-03,Josh Downs|rec_yds|39.5,Josh Downs,KC,@LAR,rec_yds,Under,39.5,0.593,0.539,Kalshi,10.1,L,86.0,at its posted price,-117.0,,game already has 3
+PROP,13,2026-12-03,Josh Downs|receptions|3.5,Josh Downs,KC,@LAR,receptions,Under,3.5,0.59,0.539,Kalshi,9.4,L,8.0,at its posted price,-117.0,,game already has 3
 PROP,13,2026-12-03,Justin Jefferson|rec_yds|79.5,Justin Jefferson,MIN,CAR,rec_yds,Under,79.5,0.545,0.481,Kalshi,13.3,,,at its posted price,108.0,1,
 PROP,13,2026-12-03,Kaelon Black|rush_yds|29.5,Kaelon Black,SF,@NYG,rush_yds,Under,29.5,0.518,0.519,Kalshi,-0.2,,,at its posted price,-108.0,,edge under 6%
 PROP,13,2026-12-03,Kalif Raymond|rec_yds|24.5,Kalif Raymond,CHI,JAX,rec_yds,Under,24.5,0.545,0.539,Kalshi,1.1,,,at its posted price,-117.0,,edge under 6%
 PROP,13,2026-12-03,Kedon Slovis|pass_td|0.5,Kedon Slovis,ARI,PHI,pass_td,Over,0.5,0.615,0.63,Kalshi,-2.4,,,at its posted price,-170.0,,edge under 6%
 PROP,13,2026-12-03,Kedon Slovis|pass_yds|174.5,Kedon Slovis,ARI,PHI,pass_yds,Under,174.5,0.515,0.519,Kalshi,-0.7,,,at its posted price,-108.0,,edge under 6%
-PROP,13,2026-12-03,Kenneth Walker III|rec_yds|14.5,Kenneth Walker III,KC,@LAR,rec_yds,Under,14.5,0.473,0.469,Kalshi,0.7,,,at its posted price,113.0,,edge under 6%
-PROP,13,2026-12-03,Kenneth Walker III|receptions|2.5,Kenneth Walker III,KC,@LAR,receptions,Under,2.5,0.477,0.461,Kalshi,3.4,,,at its posted price,117.0,,edge under 6%
-PROP,13,2026-12-03,Kenneth Walker III|rush_att|15.5,Kenneth Walker III,KC,@LAR,rush_att,Over,15.5,0.501,0.481,Kalshi,4.3,,,at its posted price,108.0,,edge under 6%
-PROP,13,2026-12-03,Kenneth Walker III|rush_yds|59.5,Kenneth Walker III,KC,@LAR,rush_yds,Over,59.5,0.552,0.531,Kalshi,4.1,,,at its posted price,-113.0,,edge under 6%
+PROP,13,2026-12-03,Kenneth Walker III|rec_yds|14.5,Kenneth Walker III,KC,@LAR,rec_yds,Under,14.5,0.473,0.469,Kalshi,0.7,L,40.0,at its posted price,113.0,,edge under 6%
+PROP,13,2026-12-03,Kenneth Walker III|receptions|2.5,Kenneth Walker III,KC,@LAR,receptions,Under,2.5,0.477,0.461,Kalshi,3.4,L,3.0,at its posted price,117.0,,edge under 6%
+PROP,13,2026-12-03,Kenneth Walker III|rush_att|15.5,Kenneth Walker III,KC,@LAR,rush_att,Over,15.5,0.501,0.481,Kalshi,4.3,W,20.0,at its posted price,108.0,,edge under 6%
+PROP,13,2026-12-03,Kenneth Walker III|rush_yds|59.5,Kenneth Walker III,KC,@LAR,rush_yds,Over,59.5,0.552,0.531,Kalshi,4.1,W,60.0,at its posted price,-113.0,,edge under 6%
 PROP,13,2026-12-03,Keon Coleman|rec_yds|19.5,Keon Coleman,BUF,@NE,rec_yds,Over,19.5,0.503,0.5,Kalshi,0.7,,,at its posted price,100.0,,edge under 6%
 PROP,13,2026-12-03,Kevin Coleman Jr.|rec_yds|9.5,Kevin Coleman Jr.,MIA,@DEN,rec_yds,Over,9.5,0.543,0.571,Kalshi,-4.9,,,at its posted price,-133.0,,edge under 6%
 PROP,13,2026-12-03,Khalil Shakir|rec_yds|39.5,Khalil Shakir,BUF,@NE,rec_yds,Over,39.5,0.476,0.461,Kalshi,3.4,,,at its posted price,117.0,,edge under 6%
 PROP,13,2026-12-03,Kirk Cousins|pass_td|1.5,Kirk Cousins,MIN,CAR,pass_td,Under,1.5,0.47,0.481,Kalshi,-2.2,,,at its posted price,108.0,,edge under 6%
 PROP,13,2026-12-03,Kirk Cousins|pass_yds|249.5,Kirk Cousins,MIN,CAR,pass_yds,Under,249.5,0.568,0.571,Kalshi,-0.5,,,at its posted price,-133.0,,edge under 6%
 PROP,13,2026-12-03,Kirk Cousins|rush_yds|9.5,Kirk Cousins,MIN,CAR,rush_yds,Over,9.5,0.187,0.19,Kalshi,-1.6,,,at its posted price,426.0,,edge under 6%
-PROP,13,2026-12-03,Konata Mumpfield|rec_yds|39.5,Konata Mumpfield,LAR,KC,rec_yds,Over,39.5,0.558,0.559,Kalshi,-0.3,,,at its posted price,-127.0,,edge under 6%
-PROP,13,2026-12-03,Konata Mumpfield|receptions|3.5,Konata Mumpfield,LAR,KC,receptions,Under,3.5,0.562,0.539,Kalshi,4.3,,,at its posted price,-117.0,,edge under 6%
+PROP,13,2026-12-03,Konata Mumpfield|rec_yds|39.5,Konata Mumpfield,LAR,KC,rec_yds,Over,39.5,0.558,0.559,Kalshi,-0.3,L,33.0,at its posted price,-127.0,,edge under 6%
+PROP,13,2026-12-03,Konata Mumpfield|receptions|3.5,Konata Mumpfield,LAR,KC,receptions,Under,3.5,0.562,0.539,Kalshi,4.3,W,3.0,at its posted price,-117.0,,edge under 6%
 PROP,13,2026-12-03,Kyle McCord|pass_td|0.5,Kyle McCord,MIA,@DEN,pass_td,Over,0.5,0.439,0.441,Kalshi,-0.3,,,at its posted price,127.0,,edge under 6%
 PROP,13,2026-12-03,Kyle McCord|pass_yds|149.5,Kyle McCord,MIA,@DEN,pass_yds,Under,149.5,0.539,0.531,Kalshi,1.6,,,at its posted price,-113.0,,edge under 6%
 PROP,13,2026-12-03,Kyle Monangai|rush_yds|29.5,Kyle Monangai,CHI,JAX,rush_yds,Over,29.5,0.536,0.531,Kalshi,1.0,,,at its posted price,-113.0,,edge under 6%
 PROP,13,2026-12-03,Kyle Pitts Sr.|rec_yds|39.5,Kyle Pitts Sr.,ATL,DET,rec_yds,Over,39.5,0.465,0.469,Kalshi,-0.9,,,at its posted price,113.0,,edge under 6%
-PROP,13,2026-12-03,Kyren Williams|rec_yds|19.5,Kyren Williams,LAR,KC,rec_yds,Under,19.5,0.574,0.49,Kalshi,17.2,,,at its posted price,104.0,1,
-PROP,13,2026-12-03,Kyren Williams|receptions|3.5,Kyren Williams,LAR,KC,receptions,Under,3.5,0.605,0.519,Kalshi,16.5,,,at its posted price,-108.0,,not his best edge
-PROP,13,2026-12-03,Kyren Williams|rush_att|9.5,Kyren Williams,LAR,KC,rush_att,Under,9.5,0.476,0.469,Kalshi,1.4,,,at its posted price,113.0,,edge under 6%
-PROP,13,2026-12-03,Kyren Williams|rush_yds|39.5,Kyren Williams,LAR,KC,rush_yds,Under,39.5,0.527,0.51,Kalshi,3.3,,,at its posted price,-104.0,,edge under 6%
+PROP,13,2026-12-03,Kyren Williams|rec_yds|19.5,Kyren Williams,LAR,KC,rec_yds,Under,19.5,0.574,0.49,Kalshi,17.2,W,1.0,at its posted price,104.0,1,
+PROP,13,2026-12-03,Kyren Williams|receptions|3.5,Kyren Williams,LAR,KC,receptions,Under,3.5,0.605,0.519,Kalshi,16.5,W,1.0,at its posted price,-108.0,,not his best edge
+PROP,13,2026-12-03,Kyren Williams|rush_att|9.5,Kyren Williams,LAR,KC,rush_att,Under,9.5,0.476,0.469,Kalshi,1.4,W,4.0,at its posted price,113.0,,edge under 6%
+PROP,13,2026-12-03,Kyren Williams|rush_yds|39.5,Kyren Williams,LAR,KC,rush_yds,Under,39.5,0.527,0.51,Kalshi,3.3,W,14.0,at its posted price,-104.0,,edge under 6%
 PROP,13,2026-12-03,Luther Burden III|rec_yds|59.5,Luther Burden III,CHI,JAX,rec_yds,Under,59.5,0.486,0.49,Kalshi,-0.9,,,at its posted price,104.0,,edge under 6%
 PROP,13,2026-12-03,Makai Lemon|rec_yds|39.5,Makai Lemon,PHI,@ARI,rec_yds,Under,39.5,0.53,0.49,Kalshi,8.2,,,at its posted price,104.0,1,
 PROP,13,2026-12-03,Malachi Fields|rec_yds|39.5,Malachi Fields,NYG,SF,rec_yds,Under,39.5,0.489,0.481,Kalshi,1.8,,,at its posted price,108.0,,edge under 6%
@@ -11168,14 +11168,14 @@ PROP,13,2026-12-03,Mason Rudolph|pass_td|0.5,Mason Rudolph,PIT,HOU,pass_td,Over,
 PROP,13,2026-12-03,Mason Rudolph|pass_yds|174.5,Mason Rudolph,PIT,HOU,pass_yds,Under,174.5,0.554,0.559,Kalshi,-1.0,,,at its posted price,-127.0,,edge under 6%
 PROP,13,2026-12-03,Mason Rudolph|rush_yds|4.5,Mason Rudolph,PIT,HOU,rush_yds,Under,4.5,0.499,0.5,Kalshi,-0.1,,,at its posted price,100.0,,edge under 6%
 PROP,13,2026-12-03,Matthew Golden|rec_yds|69.5,Matthew Golden,GB,@NO,rec_yds,Under,69.5,0.555,0.481,Kalshi,15.5,,,at its posted price,108.0,1,
-PROP,13,2026-12-03,Matthew Stafford|completions|20.5,Matthew Stafford,LAR,KC,completions,Over,20.5,0.535,0.539,Kalshi,-0.9,,,at its posted price,-117.0,,edge under 6%
-PROP,13,2026-12-03,Matthew Stafford|interceptions|0.5,Matthew Stafford,LAR,KC,interceptions,Under,0.5,0.476,0.469,Kalshi,1.3,,,at its posted price,113.0,,edge under 6%
-PROP,13,2026-12-03,Matthew Stafford|pass_att|31.5,Matthew Stafford,LAR,KC,pass_att,Under,31.5,0.509,0.5,Kalshi,1.8,,,at its posted price,100.0,,edge under 6%
-PROP,13,2026-12-03,Matthew Stafford|pass_td|1.5,Matthew Stafford,LAR,KC,pass_td,Over,1.5,0.384,0.36,Kalshi,6.7,,,at its posted price,178.0,,model under 50%
-PROP,13,2026-12-03,Matthew Stafford|pass_yds|224.5,Matthew Stafford,LAR,KC,pass_yds,Under,224.5,0.544,0.55,Kalshi,-1.0,,,at its posted price,-122.0,,edge under 6%
-PROP,13,2026-12-03,Matthew Stafford|rush_yds|9.5,Matthew Stafford,LAR,KC,rush_yds,Over,9.5,0.126,0.11,Kalshi,14.8,,,at its posted price,809.0,,price outside -200..+200
-PROP,13,2026-12-03,Max Klare|rec_yds|4.5,Max Klare,LAR,KC,rec_yds,Over,4.5,0.554,0.559,Kalshi,-1.0,,,at its posted price,-127.0,,edge under 6%
-PROP,13,2026-12-03,Max Klare|receptions|0.5,Max Klare,LAR,KC,receptions,Over,0.5,0.623,0.63,Kalshi,-1.0,,,at its posted price,-170.0,,edge under 6%
+PROP,13,2026-12-03,Matthew Stafford|completions|20.5,Matthew Stafford,LAR,KC,completions,Over,20.5,0.535,0.539,Kalshi,-0.9,L,14.0,at its posted price,-117.0,,edge under 6%
+PROP,13,2026-12-03,Matthew Stafford|interceptions|0.5,Matthew Stafford,LAR,KC,interceptions,Under,0.5,0.476,0.469,Kalshi,1.3,W,0.0,at its posted price,113.0,,edge under 6%
+PROP,13,2026-12-03,Matthew Stafford|pass_att|31.5,Matthew Stafford,LAR,KC,pass_att,Under,31.5,0.509,0.5,Kalshi,1.8,W,22.0,at its posted price,100.0,,edge under 6%
+PROP,13,2026-12-03,Matthew Stafford|pass_td|1.5,Matthew Stafford,LAR,KC,pass_td,Over,1.5,0.384,0.36,Kalshi,6.7,L,1.0,at its posted price,178.0,,model under 50%
+PROP,13,2026-12-03,Matthew Stafford|pass_yds|224.5,Matthew Stafford,LAR,KC,pass_yds,Under,224.5,0.544,0.55,Kalshi,-1.0,W,126.0,at its posted price,-122.0,,edge under 6%
+PROP,13,2026-12-03,Matthew Stafford|rush_yds|9.5,Matthew Stafford,LAR,KC,rush_yds,Over,9.5,0.126,0.11,Kalshi,14.8,W,12.0,at its posted price,809.0,,price outside -200..+200
+PROP,13,2026-12-03,Max Klare|rec_yds|4.5,Max Klare,LAR,KC,rec_yds,Over,4.5,0.554,0.559,Kalshi,-1.0,W,16.0,at its posted price,-127.0,,edge under 6%
+PROP,13,2026-12-03,Max Klare|receptions|0.5,Max Klare,LAR,KC,receptions,Over,0.5,0.623,0.63,Kalshi,-1.0,W,1.0,at its posted price,-170.0,,edge under 6%
 PROP,13,2026-12-03,Michael Penix Jr.|pass_td|1.5,Michael Penix Jr.,ATL,DET,pass_td,Over,1.5,0.529,0.55,Kalshi,-3.8,,,at its posted price,-122.0,,edge under 6%
 PROP,13,2026-12-03,Michael Penix Jr.|pass_yds|224.5,Michael Penix Jr.,ATL,DET,pass_yds,Under,224.5,0.441,0.45,Kalshi,-2.1,,,at its posted price,122.0,,edge under 6%
 PROP,13,2026-12-03,Michael Penix Jr.|rush_yds|9.5,Michael Penix Jr.,ATL,DET,rush_yds,Under,9.5,0.505,0.51,Kalshi,-1.0,,,at its posted price,-104.0,,edge under 6%
@@ -11183,23 +11183,23 @@ PROP,13,2026-12-03,Michael Pittman Jr.|rec_yds|14.5,Michael Pittman Jr.,PIT,HOU,
 PROP,13,2026-12-03,Mitchell Evans|rec_yds|9.5,Mitchell Evans,CAR,@MIN,rec_yds,Over,9.5,0.532,0.531,Kalshi,0.4,,,at its posted price,-113.0,,edge under 6%
 PROP,13,2026-12-03,Myles Price|rec_yds|19.5,Myles Price,MIN,CAR,rec_yds,Under,19.5,0.58,0.55,Kalshi,5.5,,,at its posted price,-122.0,,edge under 6%
 PROP,13,2026-12-03,Nico Collins|rec_yds|59.5,Nico Collins,HOU,@PIT,rec_yds,Over,59.5,0.492,0.5,Kalshi,-1.6,,,at its posted price,100.0,,edge under 6%
-PROP,13,2026-12-03,Noah Gray|rec_yds|14.5,Noah Gray,KC,@LAR,rec_yds,Over,14.5,0.459,0.461,Kalshi,-0.3,,,at its posted price,117.0,,edge under 6%
-PROP,13,2026-12-03,Noah Gray|receptions|1.5,Noah Gray,KC,@LAR,receptions,Over,1.5,0.515,0.519,Kalshi,-0.9,,,at its posted price,-108.0,,edge under 6%
+PROP,13,2026-12-03,Noah Gray|rec_yds|14.5,Noah Gray,KC,@LAR,rec_yds,Over,14.5,0.459,0.461,Kalshi,-0.3,W,21.0,at its posted price,117.0,,edge under 6%
+PROP,13,2026-12-03,Noah Gray|receptions|1.5,Noah Gray,KC,@LAR,receptions,Over,1.5,0.515,0.519,Kalshi,-0.9,W,2.0,at its posted price,-108.0,,edge under 6%
 PROP,13,2026-12-03,Ollie Gordon II|rec_yds|14.5,Ollie Gordon II,MIA,@DEN,rec_yds,Over,14.5,0.48,0.49,Kalshi,-2.0,,,at its posted price,104.0,,edge under 6%
 PROP,13,2026-12-03,Ollie Gordon II|rush_yds|49.5,Ollie Gordon II,MIA,@DEN,rush_yds,Under,49.5,0.505,0.51,Kalshi,-1.0,,,at its posted price,-104.0,,edge under 6%
 PROP,13,2026-12-03,Pat Bryant|rec_yds|29.5,Pat Bryant,DEN,MIA,rec_yds,Over,29.5,0.487,0.481,Kalshi,1.3,,,at its posted price,108.0,,edge under 6%
 PROP,13,2026-12-03,Pat Freiermuth|rec_yds|14.5,Pat Freiermuth,PIT,HOU,rec_yds,Over,14.5,0.549,0.519,Kalshi,5.8,,,at its posted price,-108.0,,edge under 6%
-PROP,13,2026-12-03,Patrick Mahomes|completions|22.5,Patrick Mahomes,KC,@LAR,completions,Under,22.5,0.582,0.559,Kalshi,4.0,,,at its posted price,-127.0,,edge under 6%
-PROP,13,2026-12-03,Patrick Mahomes|interceptions|0.5,Patrick Mahomes,KC,@LAR,interceptions,Over,0.5,0.463,0.461,Kalshi,0.4,,,at its posted price,117.0,,edge under 6%
-PROP,13,2026-12-03,Patrick Mahomes|pass_att|33.5,Patrick Mahomes,KC,@LAR,pass_att,Under,33.5,0.523,0.5,Kalshi,4.6,,,at its posted price,100.0,,edge under 6%
-PROP,13,2026-12-03,Patrick Mahomes|pass_td|1.5,Patrick Mahomes,KC,@LAR,pass_td,Over,1.5,0.477,0.461,Kalshi,3.4,,,at its posted price,117.0,,edge under 6%
-PROP,13,2026-12-03,Patrick Mahomes|pass_yds|249.5,Patrick Mahomes,KC,@LAR,pass_yds,Under,249.5,0.576,0.539,Kalshi,6.9,,,at its posted price,-117.0,,game already has 3
-PROP,13,2026-12-03,Patrick Mahomes|rush_att|2.5,Patrick Mahomes,KC,@LAR,rush_att,Under,2.5,0.551,0.5,Kalshi,10.1,,,at its posted price,100.0,,game already has 3
-PROP,13,2026-12-03,Patrick Mahomes|rush_yds|9.5,Patrick Mahomes,KC,@LAR,rush_yds,Under,9.5,0.541,0.49,Kalshi,10.3,,,at its posted price,104.0,,game already has 3
+PROP,13,2026-12-03,Patrick Mahomes|completions|22.5,Patrick Mahomes,KC,@LAR,completions,Under,22.5,0.582,0.559,Kalshi,4.0,L,28.0,at its posted price,-127.0,,edge under 6%
+PROP,13,2026-12-03,Patrick Mahomes|interceptions|0.5,Patrick Mahomes,KC,@LAR,interceptions,Over,0.5,0.463,0.461,Kalshi,0.4,W,2.0,at its posted price,117.0,,edge under 6%
+PROP,13,2026-12-03,Patrick Mahomes|pass_att|33.5,Patrick Mahomes,KC,@LAR,pass_att,Under,33.5,0.523,0.5,Kalshi,4.6,L,43.0,at its posted price,100.0,,edge under 6%
+PROP,13,2026-12-03,Patrick Mahomes|pass_td|1.5,Patrick Mahomes,KC,@LAR,pass_td,Over,1.5,0.477,0.461,Kalshi,3.4,L,0.0,at its posted price,117.0,,edge under 6%
+PROP,13,2026-12-03,Patrick Mahomes|pass_yds|249.5,Patrick Mahomes,KC,@LAR,pass_yds,Under,249.5,0.576,0.539,Kalshi,6.9,L,315.0,at its posted price,-117.0,,game already has 3
+PROP,13,2026-12-03,Patrick Mahomes|rush_att|2.5,Patrick Mahomes,KC,@LAR,rush_att,Under,2.5,0.551,0.5,Kalshi,10.1,L,5.0,at its posted price,100.0,,game already has 3
+PROP,13,2026-12-03,Patrick Mahomes|rush_yds|9.5,Patrick Mahomes,KC,@LAR,rush_yds,Under,9.5,0.541,0.49,Kalshi,10.3,L,26.0,at its posted price,104.0,,game already has 3
 PROP,13,2026-12-03,Quinshon Judkins|rec_yds|9.5,Quinshon Judkins,CLE,CIN,rec_yds,Over,9.5,0.479,0.441,Kalshi,8.7,,,at its posted price,127.0,,game already has 3
 PROP,13,2026-12-03,Quinshon Judkins|rush_yds|49.5,Quinshon Judkins,CLE,CIN,rush_yds,Under,49.5,0.583,0.6,Kalshi,-2.9,,,at its posted price,-150.0,,edge under 6%
-PROP,13,2026-12-03,Rashee Rice|rec_yds|49.5,Rashee Rice,KC,@LAR,rec_yds,Over,49.5,0.463,0.441,Kalshi,5.2,,,at its posted price,127.0,,edge under 6%
-PROP,13,2026-12-03,Rashee Rice|receptions|3.5,Rashee Rice,KC,@LAR,receptions,Over,3.5,0.599,0.58,Kalshi,3.3,,,at its posted price,-138.0,,edge under 6%
+PROP,13,2026-12-03,Rashee Rice|rec_yds|49.5,Rashee Rice,KC,@LAR,rec_yds,Over,49.5,0.463,0.441,Kalshi,5.2,W,52.0,at its posted price,127.0,,edge under 6%
+PROP,13,2026-12-03,Rashee Rice|receptions|3.5,Rashee Rice,KC,@LAR,receptions,Over,3.5,0.599,0.58,Kalshi,3.3,W,4.0,at its posted price,-138.0,,edge under 6%
 PROP,13,2026-12-03,Rashid Shaheed|rec_yds|19.5,Rashid Shaheed,SEA,DAL,rec_yds,Over,19.5,0.584,0.55,Kalshi,6.2,,,at its posted price,-122.0,1,
 PROP,13,2026-12-03,Rhamondre Stevenson|rec_yds|19.5,Rhamondre Stevenson,NE,BUF,rec_yds,Under,19.5,0.57,0.59,Kalshi,-3.4,,,at its posted price,-144.0,,edge under 6%
 PROP,13,2026-12-03,Rhamondre Stevenson|rush_yds|54.5,Rhamondre Stevenson,NE,BUF,rush_yds,Under,54.5,0.563,0.519,Kalshi,8.4,,,at its posted price,-108.0,1,
@@ -11236,24 +11236,24 @@ PROP,13,2026-12-03,Tony Pollard|rec_yds|19.5,Tony Pollard,TEN,WAS,rec_yds,Under,
 PROP,13,2026-12-03,Tony Pollard|rush_yds|69.5,Tony Pollard,TEN,WAS,rush_yds,Under,69.5,0.504,0.469,Kalshi,7.3,,,at its posted price,113.0,1,
 PROP,13,2026-12-03,Travis Etienne Jr.|rec_yds|9.5,Travis Etienne Jr.,NO,GB,rec_yds,Over,9.5,0.515,0.531,Kalshi,-3.0,,,at its posted price,-113.0,,edge under 6%
 PROP,13,2026-12-03,Travis Etienne Jr.|rush_yds|49.5,Travis Etienne Jr.,NO,GB,rush_yds,Over,49.5,0.437,0.45,Kalshi,-2.9,,,at its posted price,122.0,,edge under 6%
-PROP,13,2026-12-03,Travis Kelce|rec_yds|49.5,Travis Kelce,KC,@LAR,rec_yds,Under,49.5,0.552,0.531,Kalshi,4.1,,,at its posted price,-113.0,,edge under 6%
-PROP,13,2026-12-03,Travis Kelce|receptions|4.5,Travis Kelce,KC,@LAR,receptions,Under,4.5,0.608,0.6,Kalshi,1.3,,,at its posted price,-150.0,,edge under 6%
+PROP,13,2026-12-03,Travis Kelce|rec_yds|49.5,Travis Kelce,KC,@LAR,rec_yds,Under,49.5,0.552,0.531,Kalshi,4.1,W,14.0,at its posted price,-113.0,,edge under 6%
+PROP,13,2026-12-03,Travis Kelce|receptions|4.5,Travis Kelce,KC,@LAR,receptions,Under,4.5,0.608,0.6,Kalshi,1.3,W,3.0,at its posted price,-150.0,,edge under 6%
 PROP,13,2026-12-03,Trevor Lawrence|pass_td|1.5,Trevor Lawrence,JAX,@CHI,pass_td,Over,1.5,0.436,0.441,Kalshi,-1.1,,,at its posted price,127.0,,edge under 6%
 PROP,13,2026-12-03,Trevor Lawrence|pass_yds|224.5,Trevor Lawrence,JAX,@CHI,pass_yds,Over,224.5,0.545,0.539,Kalshi,1.1,,,at its posted price,-117.0,,edge under 6%
 PROP,13,2026-12-03,Trevor Lawrence|rush_yds|9.5,Trevor Lawrence,JAX,@CHI,rush_yds,Under,9.5,0.531,0.481,Kalshi,10.4,,,at its posted price,108.0,1,
 PROP,13,2026-12-03,Tucker Kraft|rec_yds|39.5,Tucker Kraft,GB,@NO,rec_yds,Under,39.5,0.554,0.571,Kalshi,-3.0,,,at its posted price,-133.0,,edge under 6%
-PROP,13,2026-12-03,Tutu Atwell|rec_yds|9.5,Tutu Atwell,LAR,KC,rec_yds,Over,9.5,0.508,0.461,Kalshi,10.2,,,at its posted price,117.0,,game already has 3
-PROP,13,2026-12-03,Tutu Atwell|receptions|1.5,Tutu Atwell,LAR,KC,receptions,Over,1.5,0.28,0.27,Kalshi,3.4,,,at its posted price,270.0,,edge under 6%
+PROP,13,2026-12-03,Tutu Atwell|rec_yds|9.5,Tutu Atwell,LAR,KC,rec_yds,Over,9.5,0.508,0.461,Kalshi,10.2,W,11.0,at its posted price,117.0,,game already has 3
+PROP,13,2026-12-03,Tutu Atwell|receptions|1.5,Tutu Atwell,LAR,KC,receptions,Over,1.5,0.28,0.27,Kalshi,3.4,L,1.0,at its posted price,270.0,,edge under 6%
 PROP,13,2026-12-03,Ty Johnson|rec_yds|14.5,Ty Johnson,BUF,@NE,rec_yds,Over,14.5,0.512,0.531,Kalshi,-3.5,,,at its posted price,-113.0,,edge under 6%
-PROP,13,2026-12-03,Tyler Higbee|rec_yds|29.5,Tyler Higbee,LAR,KC,rec_yds,Under,29.5,0.533,0.51,Kalshi,4.5,,,at its posted price,-104.0,,edge under 6%
-PROP,13,2026-12-03,Tyler Higbee|receptions|3.5,Tyler Higbee,LAR,KC,receptions,Under,3.5,0.589,0.571,Kalshi,3.1,,,at its posted price,-133.0,,edge under 6%
+PROP,13,2026-12-03,Tyler Higbee|rec_yds|29.5,Tyler Higbee,LAR,KC,rec_yds,Under,29.5,0.533,0.51,Kalshi,4.5,L,33.0,at its posted price,-104.0,,edge under 6%
+PROP,13,2026-12-03,Tyler Higbee|receptions|3.5,Tyler Higbee,LAR,KC,receptions,Under,3.5,0.589,0.571,Kalshi,3.1,W,2.0,at its posted price,-133.0,,edge under 6%
 PROP,13,2026-12-03,Woody Marks|rec_yds|9.5,Woody Marks,HOU,@PIT,rec_yds,Under,9.5,0.518,0.469,Kalshi,10.3,,,at its posted price,113.0,1,
 PROP,13,2026-12-03,Woody Marks|rush_yds|24.5,Woody Marks,HOU,@PIT,rush_yds,Under,24.5,0.518,0.519,Kalshi,-0.3,,,at its posted price,-108.0,,edge under 6%
 PROP,13,2026-12-03,Xavier Hutchinson|rec_yds|19.5,Xavier Hutchinson,HOU,@PIT,rec_yds,Over,19.5,0.539,0.531,Kalshi,1.6,,,at its posted price,-113.0,,edge under 6%
-PROP,13,2026-12-03,Xavier Smith|rec_yds|9.5,Xavier Smith,LAR,KC,rec_yds,Over,9.5,0.532,0.51,Kalshi,4.3,,,at its posted price,-104.0,,edge under 6%
-PROP,13,2026-12-03,Xavier Smith|receptions|1.5,Xavier Smith,LAR,KC,receptions,Over,1.5,0.369,0.35,Kalshi,5.7,,,at its posted price,186.0,,edge under 6%
-PROP,13,2026-12-03,Xavier Worthy|rec_yds|19.5,Xavier Worthy,KC,@LAR,rec_yds,Over,19.5,0.571,0.5,Kalshi,14.3,,,at its posted price,100.0,1,
-PROP,13,2026-12-03,Xavier Worthy|receptions|1.5,Xavier Worthy,KC,@LAR,receptions,Over,1.5,0.68,0.609,Kalshi,11.6,,,at its posted price,-156.0,,not his best edge
+PROP,13,2026-12-03,Xavier Smith|rec_yds|9.5,Xavier Smith,LAR,KC,rec_yds,Over,9.5,0.532,0.51,Kalshi,4.3,L,0.0,at its posted price,-104.0,,edge under 6%
+PROP,13,2026-12-03,Xavier Smith|receptions|1.5,Xavier Smith,LAR,KC,receptions,Over,1.5,0.369,0.35,Kalshi,5.7,L,0.0,at its posted price,186.0,,edge under 6%
+PROP,13,2026-12-03,Xavier Worthy|rec_yds|19.5,Xavier Worthy,KC,@LAR,rec_yds,Over,19.5,0.571,0.5,Kalshi,14.3,W,55.0,at its posted price,100.0,1,
+PROP,13,2026-12-03,Xavier Worthy|receptions|1.5,Xavier Worthy,KC,@LAR,receptions,Over,1.5,0.68,0.609,Kalshi,11.6,W,3.0,at its posted price,-156.0,,not his best edge
 PROP,13,2026-12-03,Zach Charbonnet|rec_yds|9.5,Zach Charbonnet,SEA,DAL,rec_yds,Over,9.5,0.556,0.531,Kalshi,4.8,,,at its posted price,-113.0,,edge under 6%
 PROP,13,2026-12-03,Zach Charbonnet|rush_yds|69.5,Zach Charbonnet,SEA,DAL,rush_yds,Under,69.5,0.53,0.559,Kalshi,-5.3,,,at its posted price,-127.0,,edge under 6%
 TD,13,2026-12-03,Aaron Jones Sr.|td,Aaron Jones Sr.,MIN,CAR,anytime_td,NO,0.5,0.176,0.4,Kalshi,0.224,,,bid 0.39 ask 0.41,,1,
@@ -11265,7 +11265,7 @@ TD,13,2026-12-03,Drake London|td,Drake London,ATL,DET,anytime_td,NO,0.5,0.27,0.4
 TD,13,2026-12-03,George Kittle|td,George Kittle,SF,@NYG,anytime_td,YES,0.5,0.463,0.355,Kalshi,0.108,,,bid 0.35 ask 0.36,,1,
 TD,13,2026-12-03,Jordan Mason|td,Jordan Mason,MIN,CAR,anytime_td,YES,0.5,0.459,0.355,Kalshi,0.104,,,bid 0.35 ask 0.36,,1,
 TD,13,2026-12-03,Justin Jefferson|td,Justin Jefferson,MIN,CAR,anytime_td,NO,0.5,0.312,0.485,Kalshi,0.173,,,bid 0.48 ask 0.49,,1,
-TD,13,2026-12-03,Kyren Williams|td,Kyren Williams,LAR,KC,anytime_td,NO,0.5,0.247,0.385,Kalshi,0.138,,,bid 0.38 ask 0.39,,1,
+TD,13,2026-12-03,Kyren Williams|td,Kyren Williams,LAR,KC,anytime_td,NO,0.5,0.247,0.385,Kalshi,0.138,W,0,bid 0.38 ask 0.39,,1,
 TD,13,2026-12-03,Ladd McConkey|td,Ladd McConkey,LAC,@TB,anytime_td,YES,0.5,0.321,0.205,Kalshi,0.116,,,bid 0.19 ask 0.22,,1,
 TD,13,2026-12-03,Matthew Golden|td,Matthew Golden,GB,@NO,anytime_td,NO,0.5,0.276,0.415,Kalshi,0.139,,,bid 0.41 ask 0.42,,1,
 TD,13,2026-12-03,Mike Gesicki|td,Mike Gesicki,CIN,@CLE,anytime_td,YES,0.5,0.325,0.24,Kalshi,0.085,,,bid 0.23 ask 0.25,,1,
