@@ -1,12 +1,11 @@
 team,player,pos,side,role,depth,status,status_w,injury,ret,updated,practice,fantasy,comment,source
 ARI,Cody Simon,LB,DEF,LB2,2,Out,1.0,Shoulder,2026-12-20,2026-12-01,DNP,OUT,"Simon (shoulder) has been ruled out ahead of Sunday's game against the Eagles, Dani Sureck of the Cardinals' official site reports.",espn
 ARI,Carson Beck,QB,OFF,QB4,4,Out,1.0,Back,2026-12-20,2026-12-04,DNP,OUT,"Beck (back) is ruled out for Sunday's game against Philadelphia, but he'll do some throwing Friday and is expected back after a Week 14 bye, Darren Urban of the",espn
-ARI,Bam Knight,RB,OFF,RB3,3,Out,1.0,Back,2026-12-20,2026-12-04,DNP,OUT,"Knight (back) has been ruled out for Sunday's game against Philadelphia, leaving Tyler Allgeier, Evan Hull and Jerome Ford as Arizona's healthy running backs, d",espn
+ARI,Bam Knight,RB,OFF,RB3,3,Out,1.0,Back,2026-12-20,2026-12-04,DNP,OUT,"Knight (back) has been ruled out for Sunday's game against Philadelphia, leaving Tyler Allgeier, Evan Hull and Jerome Ford as Arizona's healthy running backs, D",espn
 ARI,Jeremiyah Love,RB,OFF,RB4,4,Injured Reserve,1.0,Ankle,2026-12-20,2026-12-03,,IR-R,"Love (ankle) was a limited participant in Thursday's practice, Zach Gershman of the Cardinals' official site reports.",espn
 ARI,Eku Leota,LB,DEF,EDGE2,2,Questionable,0.4,Ribs,2026-12-06,2026-12-02,DNP,QUESTIONABLE,questionable,espn
 ARI,Zaven Collins,LB,DEF,LB1,1,Questionable,0.4,Groin,2026-12-06,2026-12-03,DNP,QUESTIONABLE,"Collins (groin) sat out of practice Thursday, Theo Mackie of The Arizona Republic reports.",espn
 ARI,Max Melton,CB,DEF,NB2,2,Questionable,0.4,Foot,2026-12-06,2026-12-03,,QUESTIONABLE,questionable,espn
-ARI,Harrison Wallace III,WR,OFF,WR2,1,Questionable,0.4,Quadriceps,2026-12-06,2026-12-03,LP,QUESTIONABLE,"Wallace (quadriceps) was a limited participant in Thursday's practice, Zach Gershman of the Cardinals' official site reports.",espn
 ARI,Jon Gaines II,G,OL/ST,,,Questionable,0.4,Ankle,2026-12-06,2026-12-01,LP,QUESTIONABLE,questionable,espn
 ARI,Josh Sweat,LB,DEF,EDGE1,1,Practice DNP,0.25,Not injury related - resting player,,,DNP,,,nflverse wk13
 ARI,Isaac Seumalo,G,OL/ST,,,Practice DNP,0.25,Not injury related - resting player,,,DNP,,,nflverse wk13
@@ -24,6 +23,7 @@ ARI,Tyler Allgeier,RB,OFF,RB1,1,Active,0.0,,,2026-12-04,,,"Cardinals coach Mike 
 ARI,Trey McBride,TE,OFF,TE1,1,Active,0.0,,,2026-11-30,,,McBride reeled in six of nine targets for 67 yards and one touchdown during Sunday's 27-17 loss to the Commanders.,espn
 ARI,Elijah Higgins,TE,OFF,TE2,2,Active,0.0,,,2026-12-01,,,Higgins failed to catch any of his three targets in Sunday's 27-17 loss to the Commanders.,espn
 ARI,Simi Fehoko,WR,OFF,WR1,1,Active,0.0,,,2026-11-30,,,Fehoko turned seven targets into four catches for 49 yards during Sunday's 27-17 defeat to the Commanders.,espn
+ARI,Harrison Wallace III,WR,OFF,WR2,1,Active,0.0,nan,,2026-12-04,LP,,Wallace (quadriceps) doesn't have an injury designation for Sunday's game against Philadelphia.,espn
 ARI,Reggie Virgil,WR,OFF,WR3,1,Active,0.0,,,2026-12-02,,,Virgil played one offensive snap and didn't show up on the box score otherwise during the Cardinals' 27-17 loss to the Commanders on Sunday.,espn
 ARI,Ke'Shawn Williams,WR,OFF,WR4+,2,Active,0.0,,,2026-12-01,,,The Cardinals signed Williams on Tuesday.,espn
 ARI,Kingsley Eguakun,C,OL/ST,,,Active,0.0,,,2026-11-30,,,,espn
@@ -104,7 +104,7 @@ BUF,O'Cyrus Torrence,G,OL/ST,,,Active,0.0,nan,,2026-11-26,FP,,,espn
 BUF,Spencer Brown,OT,OL/ST,,,Active,0.0,,,2026-11-24,,,,espn
 CAR,Jaycee Horn,CB,DEF,NB2,2,Injured Reserve,1.0,Quadriceps,2026-12-13,2026-12-01,,IR,"Panthers head coach Dave Canales said Tuesday that he is hopeful that Horn (quadriceps) can return to practice soon, Alex Zietlow of The Charlotte Observer repo",espn
 CAR,Xavier Legette,WR,OFF,WR4+,2,Injured Reserve,1.0,Knee,2027-01-03,2026-12-02,,IR,"The Panthers placed Legette on injured reserve Wednesday due to a knee issue, Darin Gantt of the team's official site reports.",espn
-CAR,Bobby Okereke,LB,DEF,LB1,1,Questionable,0.4,Foot,2026-12-06,2026-12-03,FP,QUESTIONABLE,"Okereke (foot) was listed as a full participant at the Panthers' walkthrough practice Wednesday, Alex Zietlow of The Charlotte Observer reports.",espn
+CAR,Bobby Okereke,LB,DEF,LB1,1,Questionable,0.4,Foot,2026-12-06,2026-12-04,FP,QUESTIONABLE,Okereke (foot) is questionable for Sunday's game against the Vikings.,espn
 CAR,Feleipe Franks,TE,OFF,TE4,4,Questionable,0.4,Wrist,2026-12-06,2026-12-04,FP,QUESTIONABLE,questionable,espn
 CAR,Rasheed Walker,OT,OL/ST,,,Questionable,0.4,Groin,2026-12-06,2026-12-03,,QUESTIONABLE,questionable,espn
 CAR,Monroe Freeling,OT,OL/ST,,,Questionable,0.4,Knee,2026-12-06,2026-12-02,DNP,QUESTIONABLE,questionable,espn
@@ -154,7 +154,7 @@ CHI,Rome Odunze,WR,OFF,WR2,1,Active,0.0,,,2026-11-26,,,Odunze caught six of nine
 CHI,Kalif Raymond,WR,OFF,WR3,1,Active,0.0,,,2026-11-27,,,Raymond caught three of his five targets for 20 yards during Chicago's win over the Lions on Thursday.,espn
 CHI,Jordan McFadden,G,OL/ST,,,Active,0.0,,,2026-11-30,,,,espn
 CIN,Demetrius Knight Jr.,LB,DEF,LB1,1,Questionable,0.4,Knee,2026-12-06,2026-12-04,,QUESTIONABLE,questionable,espn
-CIN,Joe Burrow,QB,OFF,QB1,1,Questionable,0.4,Ankle,2026-12-06,2026-12-04,LP,QUESTIONABLE,Burrow (ankle) is listed as questionable for Sunday's game against the Browns.,espn
+CIN,Joe Burrow,QB,OFF,QB1,1,Questionable,0.4,Ankle,2026-12-06,2026-12-04,LP,QUESTIONABLE,"Burrow (ankle) is expected to play Sunday against the Browns, Geoff Hobson of Bengals.com reports.",espn
 CIN,Tee Higgins,WR,OFF,WR2,1,Questionable,0.4,Hamstring,2026-12-06,2026-12-04,DNP,QUESTIONABLE,Higgins (hamstring) is listed as questionable for Sunday's game against the Browns after upgrading to full practice participation Friday.,espn
 CIN,Jonathan Allen,DT,DEF,DT1,1,Practice DNP,0.25,Not injury related - resting player,,,DNP,,,nflverse wk13
 CIN,Evan McPherson,PK,,,,Active,0.0,,,2026-12-01,,,McPherson made both of his two field-goal tries and one of his two extra-point attempts during Sunday's 19-9 win versus the Saints.,espn
@@ -177,18 +177,16 @@ CIN,Andrei Iosivas,WR,OFF,WR3,1,Active,0.0,,,2026-11-29,,,Iosivas caught two of 
 CIN,Dohnte Meyers,WR,OFF,WR4+,2,Active,0.0,,,2026-12-01,,,"Meyers caught his lone target for 13 yards, returned one punt for 17 yards and returned two kickoffs for 47 yards during Cincinnati's 19-9 win over New Orleans ",espn
 CIN,Colbie Young,WR,OFF,WR4+,2,Active,0.0,,,2026-12-01,,,Young brought in his lone target for a one-yard touchdown pass during the Bengals' 19-9 win over the Saints on Sunday.,espn
 CIN,Dalton Risner,G,OL/ST,,,Active,0.0,nan,,2026-12-03,FP,,"Risner (knee) was a full participant at the Bengals' practice Wednesday, Zac Jackson of The Athletic reports.",espn
+CIN,Myles Hinton,OT,OL/ST,,,Active,0.0,,,2026-11-30,,,,espn
 CIN,Brian Parker II,OT,OL/ST,,,Active,0.0,,,2026-11-30,,,,espn
-CIN,Dylan Fairchild,G,OL/ST,,,Active,0.0,,,2026-11-23,,,,espn
 CLE,Derek Barnett,DE,DEF,EDGE2,2,Out,1.0,Hamstring,2026-12-13,2026-12-04,DNP,OUT,out,espn
 CLE,Deshaun Watson,QB,OFF,QB4,4,Injured Reserve,1.0,Knee - ACL,2027-02-15,2026-12-01,,IR,The Browns placed Watson (knee) on injured reserve Tuesday.,espn
 CLE,Malachi Corley,WR,OFF,WR4+,2,Out,1.0,Quadriceps,2026-12-13,2026-12-04,DNP,OUT,out,espn
-CLE,Mason Graham,DT,DEF,DT1,1,Questionable,0.4,Shoulder,2026-12-06,2026-12-03,DNP,QUESTIONABLE,"Graham (shoulder) was a limited participant in practice Thursday, Mary Kay Cabot of The Cleveland Plain Dealer reports.",espn
 CLE,Harold Fannin Jr.,TE,OFF,TE1,1,Questionable,0.4,Concussion,2026-12-06,2026-12-04,DNP,QUESTIONABLE,"Fannin (concussion) is listed as questionable for Sunday's contest against the Bengals, Kelsey Russo of The Athletic reports.",espn
-CLE,Denzel Boston,WR,OFF,WR1,1,Questionable,0.4,Quadriceps,2026-12-06,2026-12-04,DNP,QUESTIONABLE,"Boston (quadriceps) will be  listed as questionable for Sunday's game against the Bengals, Kelsey Russo of The Athletic reports.",espn
-CLE,Elgton Jenkins,C,OL/ST,,,Questionable,0.4,Knee,2026-12-06,2026-12-02,LP,QUESTIONABLE,questionable,espn
-CLE,Austin Barber,OT,OL/ST,,,Questionable,0.4,Knee,2026-12-06,2026-12-02,LP,QUESTIONABLE,questionable,espn
+CLE,Denzel Boston,WR,OFF,WR1,1,Questionable,0.4,Quadriceps,2026-12-06,2026-12-04,DNP,QUESTIONABLE,"Boston (quadriceps) is questionable for Sunday's game against the Bengals after not practicing Friday, Kelsey Russo of The Athletic reports.",espn
 CLE,Tytus Howard,T,,,,Practice LP,0.1,Not injury related - resting player,,,LP,,,nflverse wk13
 CLE,Andre Szmyt,PK,,,,Active,0.0,,,2026-12-01,,,Szmyt made both of his field-goal attempts and his sole PAT in the Browns' 16-13 loss to the Raiders on Sunday.,espn
+CLE,Mason Graham,DT,DEF,DT1,1,Active,0.0,nan,,2026-12-04,DNP,,,espn
 CLE,Maliek Collins,DT,DEF,DT1,1,Active,0.0,,,2026-12-01,,,"Collins recorded four tackles (two solo), including 2.0 sacks, in Sunday night's 16-13 loss to the Raiders.",espn
 CLE,Jamree Kromah,DE,DEF,EDGE3,3,Active,0.0,,,2026-11-30,,,,espn
 CLE,Carson Schwesinger,LB,DEF,LB1,1,Active,0.0,,,2026-12-01,,,"Schwesinger recorded 14 tackles (seven solo), including 2.0 sacks, and a pass breakup in Sunday night's 16-13 loss to the Raiders.",espn
@@ -201,9 +199,11 @@ CLE,Quinshon Judkins,RB,OFF,RB1,1,Active,0.0,,,2026-11-30,,,Judkins rushed 12 ti
 CLE,Dylan Sampson,RB,OFF,RB2,2,Active,0.0,,,2026-12-01,,,Sampson rushed three times for 11 yards while catching three of five targets for 20 yards during Sunday night's 16-13 loss to the Raiders.,espn
 CLE,Raheim Sanders,RB,OFF,RB3,3,Active,0.0,,,2026-12-01,,,Sanders didn't record any offensive stats during Cleveland's loss to the Raiders on Sunday.,espn
 CLE,KC Concepcion,WR,OFF,WR2,1,Active,0.0,nan,,2026-12-04,LP,,"Concepcion (hamstring) doesn't carry an injury designation for Sunday's game against the Bengals, Charlie Goldsmith of Charlie's Chalkboard reports.",espn
-CLE,Jerry Jeudy,WR,OFF,WR3,1,Active,0.0,nan,,2026-12-04,LP,,Jeudy (hip) was a limited participant at the Browns' practice Thursday.,espn
+CLE,Jerry Jeudy,WR,OFF,WR3,1,Active,0.0,nan,,2026-12-04,LP,,"Jeudy (hip) doesn't have an injury designation for Sunday's game against the Bengals, while teammate Denzel Boston (quad) is listed as questionable after missin",espn
 CLE,Dillon Bell,WR,OFF,WR4+,3,Active,0.0,,,2026-12-01,,,The Browns signed Bell off the Vikings' practice squad Tuesday.,espn
 CLE,Tylan Wallace,WR,OFF,WR4+,2,Active,0.0,,,2026-12-01,,,Wallace caught three of his six targets for 42 yards in the Browns' 16-13 loss to the Raiders on Sunday.,espn
+CLE,Elgton Jenkins,C,OL/ST,,,Active,0.0,nan,,2026-12-04,LP,,,espn
+CLE,Austin Barber,OT,OL/ST,,,Active,0.0,nan,,2026-12-04,LP,,,espn
 CLE,Parker Brailsford,C,OL/ST,,,Active,0.0,,,2026-11-30,,,,espn
 DAL,Malachi Lawrence,LB,DEF,LB3,3,Injured Reserve,1.0,Ankle,2026-12-07,2026-12-04,,IR-R,"Lawrence (ankle) was a limited participant at the Cowboys' practice Thursday, Jon Machota of The Athletic reports.",espn
 DAL,KaVontae Turpin,WR,OFF,WR4+,2,Out,1.0,Toe,2026-12-20,2026-12-04,,OUT,out,espn
@@ -211,7 +211,8 @@ DAL,T.J. Bass,G,OL/ST,,,Out,1.0,Knee,2027-01-16,2026-12-03,,OUT,"Bass will under
 DAL,Quinnen Williams,DT,DEF,EDGE1,1,Questionable,0.4,Oblique,2026-12-07,2026-12-04,,QUESTIONABLE,"Williams (oblique) was a limited participant at the Cowboys' practice Thursday, Jon Machota of The Athletic reports.",espn
 DAL,LT Overton,DT,DEF,EDGE2,2,Questionable,0.4,Shoulder,2026-12-07,2026-12-03,,QUESTIONABLE,questionable,espn
 DAL,P.J. Locke,S,DEF,S2,2,Questionable,0.4,Concussion,2026-12-07,2026-12-04,,QUESTIONABLE,"Locke (concussion) was a full participant in Thursday's practice, Jon Machota of The Athletic reports.",espn
-DAL,Jake Ferguson,TE,OFF,TE1,1,Questionable,0.4,Knee,2026-12-07,2026-12-03,,QUESTIONABLE,"Ferguson (knee/ankle) was a non-participant in Thursday's practice, Jon Machota of The Athletic reports.",espn
+DAL,Jake Ferguson,TE,OFF,TE1,1,Questionable,0.4,Knee,2026-12-07,2026-12-04,,QUESTIONABLE,"Ferguson (knee/ankle) didn't take part in Friday's practice, Tommy Yarrish of the Cowboys' official site reports.",espn
+DAL,Camden Brown,WR,OFF,WR4+,2,Questionable,0.4,Illness,2026-12-07,2026-12-04,,QUESTIONABLE,questionable,espn
 DAL,Jonathan Mingo,WR,OFF,WR4+,2,Questionable,0.4,Ankle,2026-12-07,2026-12-04,,QUESTIONABLE,"Mingo (ankle) did not participate at the Cowboys' practice Thursday, Jon Machota of The Athletic reports.",espn
 DAL,Tyler Booker,G,OL/ST,,,Questionable,0.4,Ankle,2026-12-07,2026-12-04,,QUESTIONABLE,"Booker (ankle) was a limited participant in Thursday's practice, Jon Machota of The Athletic reports.",espn
 DAL,Brandon Aubrey,PK,,,,Active,0.0,,,2026-11-27,,,Aubrey converted one of his two field-goal attempts and all five of his extra-point tries during Dallas' 39-38 loss to the Eagles on Thursday.,espn
@@ -229,10 +230,9 @@ DAL,Luke Schoonmaker,TE,OFF,TE3,3,Active,0.0,,,2026-11-28,,,Schoonmaker wasn't t
 DAL,CeeDee Lamb,WR,OFF,WR1,1,Active,0.0,,,2026-11-27,,,Lamb caught seven of 11 targets for 134 yards in Thursday's 39-38 loss to the Eagles.,espn
 DAL,George Pickens,WR,OFF,WR2,1,Active,0.0,,,2026-11-27,,,Pickens caught five of nine targets for 67 yards in Thursday's 39-38 loss to the Eagles.,espn
 DAL,Ryan Flournoy,WR,OFF,WR3,1,Active,0.0,,,2026-11-28,,,Flournoy wasn't targeted in Thursday's 39-38 loss to the Eagles.,espn
-DAL,Camden Brown,WR,OFF,WR4+,2,Active,0.0,,,2026-11-28,,,Brown caught his lone target for 19 yards in Thursday's loss to the Eagles.,espn
 DEN,Sai'vion Jones,DE,DEF,EDGE2,2,Injured Reserve,1.0,Hamstring,2026-12-25,2026-11-27,,IR,The Broncos placed Jones (hamstring) on injured reserve Thursday.,espn
-DEN,RJ Harvey,RB,OFF,RB3,3,Injured Reserve,1.0,Knee,2026-12-06,2026-12-02,FP,IR-R,Harvey (knee) practiced fully Wednesday.,espn
-DEN,Caleb Lohner,TE,OFF,TE5,5,Injured Reserve,1.0,Foot,2026-12-06,2026-11-26,FP,IR-R,Lohner (foot) has been ruled out for Friday's game against the Steelers.,espn
+DEN,RJ Harvey,RB,OFF,RB3,3,Injured Reserve,1.0,Knee,2026-12-06,2026-12-04,FP,IR-R,"Harvey (knee), who was a full participant in Friday's practice, is listed as questionable for Sunday's game against the Dolphins.",espn
+DEN,Caleb Lohner,TE,OFF,TE5,5,Injured Reserve,1.0,Foot,2026-12-13,2026-11-26,FP,IR-R,Lohner (foot) has been ruled out for Friday's game against the Steelers.,espn
 DEN,Zach Allen,DE,DEF,EDGE1,1,Practice LP,0.1,Not injury related - resting player,,,LP,,,nflverse wk13
 DEN,Wil Lutz,PK,,,,Active,0.0,,,2026-11-29,,,Lutz went 1-for-2 on field-goal attempts and didn't try an extra point in Friday's loss to the Steelers.,espn
 DEN,Alex Singleton,LB,DEF,LB1,1,Active,0.0,,,2026-11-29,,,Singleton tallied 13 tackles (three solo) Friday in a loss to the Steelers.,espn
@@ -283,8 +283,6 @@ DET,Jameson Williams,WR,OFF,WR2,1,Active,0.0,,,2026-11-26,,,Williams caught six 
 DET,Isaac TeSlaa,WR,OFF,WR3,1,Active,0.0,,,2026-11-28,,,TeSlaa failed to haul in his lone target during the Lions' 39-35 loss to the Bears on Thursday.,espn
 GB,Jonathan Ford,DT,DEF,DT3,3,Injured Reserve,1.0,Calf,2026-12-06,2026-12-03,LP,IR-R,The Packers designated Ford (calf) to return from injured reserve Wednesday.,espn
 GB,Keisean Nixon,CB,DEF,CB1,1,Questionable,0.4,Foot,2026-12-06,2026-12-03,,QUESTIONABLE,questionable,espn
-GB,Chris McClellan,DT,DEF,DT1,1,Questionable,0.4,Ankle,2026-12-06,2026-12-02,LP,QUESTIONABLE,questionable,espn
-GB,Micah Parsons,DE,DEF,LB1,1,Questionable,0.4,Knee,2026-12-06,2026-12-02,LP,QUESTIONABLE,questionable,espn
 GB,Lukas Van Ness,DE,DEF,LB1,1,Questionable,0.4,Toe,2026-12-06,2026-12-02,LP,QUESTIONABLE,questionable,espn
 GB,Zaire Franklin,LB,DEF,LB1,1,Questionable,0.4,Shin,2026-12-06,2026-12-01,LP,QUESTIONABLE,questionable,espn
 GB,Javon Bullard,S,DEF,NB1,1,Questionable,0.4,Neck,2026-12-06,2026-12-03,,QUESTIONABLE,questionable,espn
@@ -294,6 +292,8 @@ GB,Christian Watson,WR,OFF,WR1,1,Questionable,0.4,Concussion,2026-12-06,2026-12-
 GB,Matthew Golden,WR,OFF,WR2,1,Questionable,0.4,Ankle,2026-12-06,2026-12-04,LP,QUESTIONABLE,"Golden (ankle) is listed as questionable for Sunday's contest in New Orleans, Wes Hodkiewicz of the Packers' official site reports.",espn
 GB,Kevin Zeitler,G,OL/ST,,,Questionable,0.4,Back,2026-12-06,2026-12-02,DNP,QUESTIONABLE,questionable,espn
 GB,Trey Smack,PK,,,,Active,0.0,,,2026-11-26,,,Smack made both of his field-goal tries and his lone extra-point attempt Wednesday in a loss to the Rams.,espn
+GB,Chris McClellan,DT,DEF,DT1,1,Active,0.0,nan,,2026-12-04,LP,,,espn
+GB,Micah Parsons,DE,DEF,LB1,1,Active,0.0,nan,,2026-12-04,LP,,,espn
 GB,Isaiah McDuffie,LB,DEF,LB1,1,Active,0.0,,,2026-11-29,,,McDuffie logged nine tackles (four solo) in the Packers' 26-13 loss to the Rams on Wednesday.,espn
 GB,Barryn Sorrell,DE,DEF,LB2,2,Active,0.0,,,2026-12-03,,,"Sorrell (thumb) was a full participant at the Packers' practice Wednesday, Paul Bretl of the Wisconsin State Journal reports.",espn
 GB,Ty'Ron Hopper,LB,DEF,LB2,2,Active,0.0,,,2026-11-29,,,Hopper logged nine tackles (four solo) and one pass defensed for an interception in the Packers' 26-13 loss to the Rams on Wednesday.,espn
@@ -306,29 +306,28 @@ GB,Bo Melton,WR,OFF,WR4+,2,Active,0.0,,,2026-11-26,,,Melton finished Wednesday's
 GB,Donovan Jennings,G,OL/ST,,,Active,0.0,,,2026-11-30,,,,espn
 GB,Jager Burton,C,OL/ST,,,Active,0.0,,,2026-11-30,,,,espn
 GB,Mekhi Becton,G,OL/ST,,,Active,0.0,,,2026-11-30,,,,espn
+HOU,Danielle Hunter,DE,DEF,EDGE1,1,Out,1.0,Hamstring,2026-12-13,2026-12-04,DNP,OUT,out,espn
+HOU,Jake Hansen,LB,DEF,LB1,1,Out,1.0,Back,2026-12-13,2026-12-04,DNP,OUT,out,espn
+HOU,Jake Hummel,LB,DEF,LB2,2,Out,1.0,Abdomen,2026-12-13,2026-12-04,,OUT,out,espn
 HOU,Azeez Al-Shaair,LB,DEF,LB3,3,Injured Reserve,1.0,Groin,2027-01-16,2026-12-01,,IR,"Al-Shaair underwent surgery Monday to repair a groin injury and will be sidelined for the rest of the regular season, Aaron Wilson of KPRC 2 Houston reports.",espn
-HOU,Danielle Hunter,DE,DEF,EDGE1,1,Doubtful,0.75,Hamstring,2026-12-06,2026-12-02,DNP,DOUBTFUL,"Hunter (hamstring) did not participate in practice Wednesday, Jonathan M. Alexander of the Houston Chronicle reports.",espn
-HOU,Jake Hansen,LB,DEF,LB1,1,Questionable,0.4,Back,2026-12-06,2026-11-29,DNP,QUESTIONABLE,Hansen (back) has been ruled out for the remainder of Sunday's game against the Ravens.,espn
-HOU,Jake Hummel,LB,DEF,LB2,2,Questionable,0.4,Abdomen,2026-12-06,2026-12-02,,QUESTIONABLE,questionable,espn
-HOU,David Montgomery,RB,OFF,RB1,1,Questionable,0.4,Foot,2026-12-06,2026-12-03,LP,QUESTIONABLE,Montgomery (foot) was listed as a limited participant in Thursday's practice.,espn
-HOU,Brevin Jordan,TE,OFF,TE3,3,Questionable,0.4,Finger,2026-12-06,2026-12-02,LP,QUESTIONABLE,Jordan (finger/foot) was listed as a limited participant in Wednesday's practice.,espn
-HOU,Marvin Harrison Jr.,WR,OFF,WR3,1,Questionable,0.4,Hamstring,2026-12-06,2026-12-04,LP,QUESTIONABLE,Harrison (hamstring) is listed as questionable for Sunday night's game against the Steelers.,espn
-HOU,Kayshon Boutte,WR,OFF,WR4+,2,Questionable,0.4,Hip,2026-12-06,2026-12-03,DNP,QUESTIONABLE,"Boutte (hip) remained sidelined at practice Thursday, Jonathan M. Alexander of the Houston Chronicle reports.",espn
-HOU,Nikko Remigio,WR,OFF,WR4+,2,Questionable,0.4,Concussion,2026-12-06,2026-12-03,DNP,QUESTIONABLE,Remigio (concussion) did not participate in Wednesday's practice.,espn
+HOU,Kayshon Boutte,WR,OFF,WR4+,2,Out,1.0,Hip,2026-12-13,2026-12-04,DNP,OUT,Boutte (hip) has been ruled out for Sunday night's game against the Steelers.,espn
+HOU,Nikko Remigio,WR,OFF,WR4+,2,Out,1.0,Concussion,2026-12-13,2026-12-04,DNP,OUT,out,espn
+HOU,Marvin Harrison Jr.,WR,OFF,WR3,1,Questionable,0.4,Hamstring,2026-12-06,2026-12-04,LP,QUESTIONABLE,"Harrison (hamstring) is not practicing Friday, Aaron Wilson of KPRC 2 Houston reports.",espn
+HOU,Tank Dell,WR,OFF,WR4+,2,Questionable,0.4,Shoulder,2026-12-06,2026-12-04,,QUESTIONABLE,"Dell (shoulder) was added to Houston's injury report Friday, listed as questionable for Sunday's game at Pittsburgh after logging a limited practice.",espn
 HOU,Jacob Hummel,LB,DEF,,,Practice DNP,0.25,Abdomen,,,DNP,,,nflverse wk13
-HOU,Wade Woodaz,LB,DEF,LB1,1,Practice DNP,0.25,Ankle,,,DNP,,,nflverse wk13
 HOU,Ka'imi Fairbairn,PK,,,,Active,0.0,,,2026-12-01,,,Fairbairn converted four of five field-goal attempts and both PATs in Sunday's 26-23 overtime win over the Ravens.,espn
 HOU,Will Anderson Jr.,DE,DEF,EDGE1,1,Active,0.0,nan,,2026-12-03,LP,,Anderson (eye) was a full participant in practice Thursday.,espn
+HOU,Wade Woodaz,LB,DEF,LB1,1,Active,0.0,nan,,2026-12-04,DNP,,,espn
 HOU,Kenneth Murray Jr.,LB,DEF,LB2,2,Active,0.0,,,2026-12-03,,,The Texans signed Murray to the active roster Wednesday.,espn
 HOU,Reed Blankenship,S,DEF,S1,1,Active,0.0,,,2026-12-02,,,Blankenship recorded 11 tackles (five solo) during the Texans' 26-23 win over the Ravens on Sunday.,espn
-HOU,C.J. Stroud,QB,OFF,QB1,1,Active,0.0,nan,,2026-11-30,FP,,Stroud completed 26 of 42 passes for 346 yards and two touchdowns in Sunday's 26-23 overtime win over the Ravens. He added 27 rushing yards on five carries.,espn
+HOU,David Montgomery,RB,OFF,RB1,1,Active,0.0,nan,,2026-12-04,LP,,Montgomery (foot) was a full participant at Friday's practice and does not have an injury designation for Sunday's game against the Steelers.,espn
 HOU,Woody Marks,RB,OFF,RB2,2,Active,0.0,,,2026-11-30,,,Marks carried the ball seven times for 13 yards and caught four of seven targets for 35 yards in Sunday's 26-23 overtime win over the Ravens.,espn
 HOU,Emari Demercado,RB,OFF,RB3,3,Active,0.0,,,2026-12-01,,,Demercado logged one tackle (one solo) during Houston's overtime win over the Ravens on Sunday.,espn
 HOU,Dalton Schultz,TE,OFF,TE1,1,Active,0.0,,,2026-11-30,,,Schultz caught three passes for 26 yards and a touchdown on five targets in Sunday's 26-23 overtime win over the Ravens.,espn
+HOU,Brevin Jordan,TE,OFF,TE3,3,Active,0.0,nan,,2026-12-04,LP,,,espn
 HOU,Marlin Klein,TE,OFF,TE4,4,Active,0.0,,,2026-12-01,,,Klein caught his only target for 29 yards during Sunday's 26-23 overtime win against the Ravens.,espn
 HOU,Nico Collins,WR,OFF,WR1,1,Active,0.0,,,2026-11-30,,,Collins caught six of eight targets for 102 yards in Sunday's 26-23 overtime win over the Ravens.,espn
 HOU,Xavier Hutchinson,WR,OFF,WR2,1,Active,0.0,,,2026-12-01,,,Hutchinson caught one of his three targets for 11 yards in the Texans' 26-23 win over the Ravens on Sunday.,espn
-HOU,Tank Dell,WR,OFF,WR4+,2,Active,0.0,,,2026-11-30,,,Dell caught four of six targets for 64 yards in Sunday's 26-23 overtime win over Baltimore.,espn
 HOU,Keylan Rutledge,G,OL/ST,,,Active,0.0,nan,,2026-12-04,LP,,Rutledge (neck/shoulder) was a full participant at the Texans' practice Thursday.,espn
 HOU,Ed Ingram,G,OL/ST,,,Active,0.0,nan,,2026-12-04,LP,,Ingram (neck/shoulder) was a full participant at practice Thursday.,espn
 HOU,Blake Fisher,OT,OL/ST,,,Active,0.0,nan,,2026-11-30,FP,,,espn
@@ -375,12 +374,12 @@ JAX,Danny Striggow,DE,DEF,EDGE2,2,Active,0.0,,,2026-11-30,,,,espn
 JAX,Dennis Gardeck,LB,DEF,LB1,1,Active,0.0,nan,,2026-12-03,LP,,,espn
 JAX,Kaevon Merriweather,S,DEF,S2,2,Active,0.0,nan,,2026-12-04,LP,,,espn
 JAX,Jalen Huskey,S,DEF,S3,3,Active,0.0,,,2026-11-30,,,,espn
+JAX,Chris Rodriguez Jr.,RB,OFF,RB2,2,Active,0.0,,,2026-12-04,,,Rodriguez is in line for another start with Bhayshul Tuten (ankle) ruled out for Sunday's game at Chicago.,espn
 JAX,LeQuint Allen Jr.,RB,OFF,RB3,3,Active,0.0,,,2026-12-02,,,Allen logged a one-yard carry and caught both of his targets for 10 yards during the Jaguars' 37-20 win over the Titans on Sunday.,espn
 JAX,Ameer Abdullah,RB,OFF,RB4,4,Active,0.0,,,2026-12-01,,,Abdullah rushed eight times for 43 yards in Sunday's 37-20 win over the Titans. He added two catches for 22 yards on two targets.,espn
 JAX,Nate Boerkircher,TE,OFF,TE2,2,Active,0.0,,,2026-12-01,,,Boerkircher caught his only target for three yards during Sunday's 37-20 win over Tennessee.,espn
 JAX,Quintin Morris,TE,OFF,TE3,3,Active,0.0,nan,,2026-12-04,LP,,,espn
 JAX,Jakobi Meyers,WR,OFF,WR2,1,Active,0.0,nan,,2026-12-04,LP,,Meyers (ankle) doesn't carry an injury designation for Sunday's game against the Bears after practicing fully Friday.,espn
-JAX,Brian Thomas Jr.,WR,OFF,WR3,1,Active,0.0,,,2026-11-29,,,Thomas brought in one of two targets for seven yards in the Jaguars' 37-20 win over the Titans on Sunday.,espn
 JAX,Travis Hunter,WR,OFF,WR4+,2,Active,0.0,,,2026-11-30,,,Hunter caught two passes for 29 yards on two targets in Sunday's 37-20 win over the Titans.,espn
 JAX,Josh Cameron,WR,OFF,WR4+,2,Active,0.0,,,2026-11-29,,,Cameron brought in five of six targets for 58 yards in the Jaguars' 37-20 win over the Titans on Sunday.,espn
 KC,Harrison Butker,PK,,,,Out,1.0,Coach's Decision,2026-12-13,2026-12-04,,INACTIVE,Butker (coach's decision) is inactive for Thursday's matchup against the Rams.,espn
@@ -411,7 +410,7 @@ KC,Diego Pounds,OT,OL/ST,,,Active,0.0,,,2026-11-30,,,,espn
 LAC,Isas Waxter,CB,DEF,CB2,2,Suspension,1.0,Personal,2026-12-13,2026-12-01,,RESERVE-SUS,The Chargers placed Waxter (personal) on the reserve/suspended list Monday.,espn
 LAC,Daiyan Henley,LB,DEF,LB1,1,Out,1.0,Knee,2026-12-13,2026-12-04,DNP,OUT,out,espn
 LAC,Derwin James Jr.,S,DEF,S3,3,Injured Reserve,1.0,Hamstring,2026-12-13,2026-12-01,,IR,"Head coach Jim Harbaugh told reporters Monday that James (hamstring) will not be designated to return from injured reserve during Week 13 prep, Alex Insdorf of ",espn
-LAC,Kimani Vidal,RB,OFF,RB4,4,Out,1.0,Knee - MCL,2026-12-13,2026-12-04,DNP,OUT,out,espn
+LAC,Kimani Vidal,RB,OFF,RB4,4,Out,1.0,Knee - MCL,2026-12-13,2026-12-04,DNP,OUT,Vidal (knee) has been ruled out for Sunday's game at Tampa Bay.,espn
 LAC,Brenen Thompson,WR,OFF,WR4+,2,Out,1.0,Hamstring,2026-12-13,2026-12-04,LP,OUT,out,espn
 LAC,Derius Davis,WR,OFF,WR4+,2,Out,1.0,Concussion,2026-12-13,2026-12-04,DNP,OUT,out,espn
 LAC,Logan Taylor,G,OL/ST,,,Out,1.0,Concussion,2026-12-13,2026-12-04,DNP,OUT,out,espn
@@ -419,8 +418,8 @@ LAC,Rashawn Slater,OT,OL/ST,,,Injured Reserve,1.0,Ankle,2026-12-13,2026-12-01,,I
 LAC,Bud Dupree,LB,DEF,LB3,3,Questionable,0.4,Illness,2026-12-06,2026-12-02,DNP,QUESTIONABLE,questionable,espn
 LAC,Tarheeb Still,CB,DEF,NB1,1,Questionable,0.4,Ankle,2026-12-06,2026-12-04,DNP,QUESTIONABLE,"Still (ankle) was a limited participant at practice Thursday, Omar Navarro of the Chargers' official site reports.",espn
 LAC,Justin Herbert,QB,OFF,QB2,2,Questionable,0.4,Concussion,2026-12-06,2026-12-04,LP,QUESTIONABLE,"Herbert (concussion) was a full participant in Friday's practice and is listed as questionable for Sunday's game against the Buccaneers, Noah Furtado of The Ath",espn
-LAC,David Njoku,TE,OFF,TE2,2,Questionable,0.4,Shoulder,2026-12-06,2026-12-04,DNP,QUESTIONABLE,"Njoku (shoulder) was a limited participant at the Chargers' practice Thursday, Omar Navarro of the team's official website reports.",espn
-LAC,Tre' Harris,WR,OFF,WR2,1,Questionable,0.4,Back,2026-12-06,2026-12-03,LP,QUESTIONABLE,Harris (back) remained limited at practice Thursday.,espn
+LAC,David Njoku,TE,OFF,TE2,2,Questionable,0.4,Shoulder,2026-12-06,2026-12-04,DNP,QUESTIONABLE,Njoku (shoulder)  is listed as questionable for Sunday's game at Tampa Bay.,espn
+LAC,Tre' Harris,WR,OFF,WR2,1,Questionable,0.4,Back,2026-12-06,2026-12-04,LP,QUESTIONABLE,Harris (back) is listed as questionable for Sunday's game at Tampa Bay.,espn
 LAC,Travis Burke,OT,OL/ST,,,Questionable,0.4,Shoulder,2026-12-06,2026-12-03,LP,QUESTIONABLE,questionable,espn
 LAC,Khalil Mack,DE,DEF,LB1,1,Practice DNP,0.25,Not injury related - resting player,,,DNP,,,nflverse wk13
 LAC,Cameron Dicker,PK,,,,Active,0.0,,,2026-12-01,,,Dicker made his lone field-goal attempt and his only extra-point try during the Chargers' 35-10 loss to the Patriots on Sunday.,espn
@@ -429,7 +428,7 @@ LAC,Tuli Tuipulotu,LB,DEF,LB1,1,Active,0.0,nan,,2026-12-04,LP,,"Tuipulotu (ankle
 LAC,Akheem Mesidor,LB,DEF,LB2,2,Active,0.0,nan,,2026-12-04,DNP,,"Mesidor (ankle) was a limited participant at the Chargers' practice Thursday, Omar Navarro of the team's official website reports.",espn
 LAC,Scott Matlock,FB,OFF,FB1,1,Active,0.0,,,2026-12-01,,,Matlock didn't record any carries or draw any targets while playing 19 of the Chargers' 73 snaps on offense in Sunday's 35-10 loss to the Patriots.,espn
 LAC,DJ Uiagalelei,QB,OFF,QB1,1,Active,0.0,,,2026-12-01,,,Chargers coach Jim Harbaugh confirmed Monday that Uiagalelei would start Sunday against the Buccaneers if Justin Herbert (concussion) is unable to clear protoco,espn
-LAC,Keaton Mitchell,RB,OFF,RB2,2,Active,0.0,nan,,2026-12-04,DNP,,,espn
+LAC,Keaton Mitchell,RB,OFF,RB2,2,Active,0.0,nan,,2026-12-04,DNP,,Mitchell (knee) doesn't have an injury designation for Sunday's game at Tampa Bay.,espn
 LAC,Jaleel McLaughlin,RB,OFF,RB3,3,Active,0.0,,,2026-12-01,,,The Chargers claimed McLaughlin off waivers from the Browns on Monday.,espn
 LAC,Charlie Kolar,TE,OFF,TE1,1,Active,0.0,,,2026-12-01,,,Kolar did not catch his only target during Sunday's 35-10 loss versus the Patriots.,espn
 LAC,Oronde Gadsden,TE,OFF,TE3,3,Active,0.0,,,2026-12-01,,,Gadsden failed to catch his only target during Sunday's 35-10 loss to the Patriots.,espn
@@ -442,8 +441,8 @@ LAR,Davis Allen,TE,OFF,TE5,5,Injured Reserve,1.0,Ankle,2027-01-03,2026-11-28,,IR
 LAR,Davante Adams,WR,OFF,WR4+,2,Injured Reserve,1.0,Hamstring,2026-12-13,2026-11-28,,IR,"The Rams are not expected to open the 21-day practice window for Adams (hamstring) ahead of the team's Week 13 game against the Chiefs, Nate Adkins of The Athle",espn
 LAR,Coleman Shelton,C,OL/ST,,,Out,1.0,Hamstring,2026-12-13,2026-12-03,DNP,INACTIVE,inactive,espn
 LAR,Bill Murray,G,OL/ST,,,Injured Reserve,1.0,Achilles,2027-02-15,2026-11-29,,IR,The Rams placed Murray (Achilles) on injured reserve Saturday.,espn
-LAR,Myles Garrett,DE,DEF,LB1,1,Questionable,0.4,Hamstring,2026-12-13,2026-12-04,LP,QUESTIONABLE,Garrett (hamstring) is questionable to return to Thursday night's game against the Chiefs.,espn
-LAR,Matthew Stafford,QB,OFF,QB1,1,Questionable,0.4,Shoulder,2026-12-13,2026-12-04,FP,QUESTIONABLE,"Head coach Sean McVay said following Thursday's loss to the Chiefs that he thinks Stafford (shoulder) ""will get imaging done"" Friday, Adam Grosbard of The Orang",espn
+LAR,Myles Garrett,DE,DEF,LB1,1,Questionable,0.4,Hamstring,2026-12-13,2026-12-04,LP,QUESTIONABLE,"Garrett (hamstring) has a hamstring strain and is week-to-week, Sarah Barshop of ESPN.com reports.",espn
+LAR,Matthew Stafford,QB,OFF,QB1,1,Questionable,0.4,Shoulder,2026-12-13,2026-12-04,FP,QUESTIONABLE,"Stafford did not undergo any tests or evaluations on his right shoulder after Thursday's loss to the Chiefs, Sarah Barshop of ESPN.com reports.",espn
 LAR,Ethan Evans,P,OL/ST,,,Questionable,0.4,Knee,2026-12-13,2026-12-04,,QUESTIONABLE,"Evans (knee) is questionable to return to Thursday night's game against the Chiefs, Sarah Barshop of ESPN.com reports.",espn
 LAR,Brandon McManus,PK,,,,Active,0.0,,,2026-11-26,,,McManus made all four of his field-goal tries and both of his point-after attempts Thursday in a 26-13 victory over Green Bay.,espn
 LAR,Kobie Turner,DE,DEF,EDGE1,1,Active,0.0,,,2026-11-29,,,Turner made three tackles (one solo) in the Rams' 26-13 win over the Packers on Wednesday.,espn
@@ -486,27 +485,27 @@ LV,Dont'e Thornton Jr.,WR,OFF,WR4+,2,Active,0.0,,,2026-11-30,,,,espn
 LV,Dareke Young,WR,OFF,WR4+,2,Active,0.0,,,2026-11-26,,,"Young (stinger) was a full participant in Wednesday's practice, Ryan McFadden of ESPN.com reports.",espn
 MIA,Ronnie Harrison Jr.,LB,DEF,LB3,3,Injured Reserve,1.0,Wrist,2027-01-03,2026-12-01,,IR,The Dolphins placed Harrison (wrist) on injured reserve Tuesday.,espn
 MIA,Malik Willis,QB,OFF,QB3,3,Injured Reserve,1.0,Abdomen,2026-12-13,2026-12-04,,IR,"Head coach Jeff Hafley said Friday that Willis (groin/core) has had a good week, including a good day Thursday, but the Dolphins are still employing a wait-and-",espn
-MIA,Jared Wayne,WR,OFF,WR4+,2,Out,1.0,Quadriceps,2026-12-13,2026-12-04,DNP,OUT,out,espn
+MIA,Jared Wayne,WR,OFF,WR4+,2,Out,1.0,Quadriceps,2026-12-13,2026-12-04,DNP,OUT,"Wayne (quadriceps) has been ruled out for Sunday's game against the Broncos, Barry Jackson of the Miami Herald reports.",espn
 MIA,Malik Washington,WR,OFF,WR4+,2,Injured Reserve,1.0,Knee - ACL,2027-02-15,2026-12-01,,IR,The Dolphins placed Washington (knee) on injured reserve Tuesday.,espn
 MIA,Bradley Pinion,P,OL/ST,,,Out,1.0,Groin,2026-12-13,2026-12-04,DNP,OUT,out,espn
 MIA,Austin Jackson,OT,OL/ST,,,Out,1.0,Knee,2026-12-13,2026-12-04,DNP,OUT,out,espn
 MIA,JuJu Brents,CB,DEF,CB1,1,Questionable,0.4,Neck,2026-12-06,2026-12-03,,QUESTIONABLE,"Brents (neck/shoulder) was a limited participant at the Dolphins' practice Wednesday, David Furones of the South Florida Sun Sentinel reports.",espn
-MIA,Jaylin Simpson,S,DEF,CB3,3,Questionable,0.4,nan,,2026-12-02,LP,,questionable,espn
 MIA,Willie Gay Jr.,LB,DEF,LB1,1,Questionable,0.4,Neck,2026-12-06,2026-12-03,LP,QUESTIONABLE,"Gay (neck) was a limited participant in Miami's practice Wednesday, David Furones of the South Florida Sun Sentinel reports.",espn
-MIA,Jacob Rodriguez,LB,DEF,LB1,1,Questionable,0.4,Hand,2026-12-06,2026-12-03,LP,QUESTIONABLE,"Rodriguez (hand) was a limited participant in Wednesday's practice, David Furones of the South Florida Sun Sentinel reports.",espn
-MIA,Dante Trader Jr.,S,DEF,S1,1,Questionable,0.4,nan,,2026-12-02,LP,,questionable,espn
 MIA,Zayne Anderson,S,DEF,S2,2,Questionable,0.4,Neck,2026-12-06,2026-12-02,LP,QUESTIONABLE,questionable,espn
 MIA,Aaron Brewer,C,OL/ST,,,Questionable,0.4,Shoulder,2026-12-06,2026-12-02,LP,QUESTIONABLE,questionable,espn
 MIA,Julius Brents,CB,DEF,,,Practice LP,0.1,Neck,,,LP,,,nflverse wk13
 MIA,Daniel Carlson,PK,,,,Active,0.0,,,2026-12-01,,,"Carlson reverted to the Dolphins' practice squad Monday, per the NFL's official transaction log.",espn
 MIA,Jason Marshall Jr.,CB,DEF,CB1,1,Active,0.0,nan,,2026-12-04,LP,,,espn
+MIA,Jaylin Simpson,S,DEF,CB3,3,Active,0.0,nan,,2026-12-04,LP,,,espn
+MIA,Jacob Rodriguez,LB,DEF,LB1,1,Active,0.0,nan,,2026-12-04,LP,,,espn
 MIA,Chris Johnson,CB,DEF,NB1,1,Active,0.0,nan,,2026-12-04,LP,,,espn
+MIA,Dante Trader Jr.,S,DEF,S1,1,Active,0.0,nan,,2026-12-04,LP,,,espn
 MIA,Jalen Reagor,WR,OFF,,,Active,0.0,,,2026-12-03,,,The Dolphins signed Reagor to the active roster from the practice squad Thursday.,espn
 MIA,DJ Herman,FB,OFF,FB1,1,Active,0.0,,,2026-12-01,,,Herman played 27 of the Dolphins' 73 snaps on offense and registered two receptions for 18 yards on two targets in Sunday's 23-12 loss to the Jets.,espn
 MIA,Ollie Gordon II,RB,OFF,RB1,1,Active,0.0,nan,,2026-12-03,LP,,"Gordon (ankle) was a full participant in Thursday's practice, David Furones of the South Florida Sun Sentinel reports.",espn
 MIA,Jaylen Wright,RB,OFF,RB2,2,Active,0.0,,,2026-12-01,,,Wright rushed two times for zero yards and caught one pass for one yard on one target in Sunday's 23-12 loss to the Jets.,espn
 MIA,Kaytron Allen,RB,OFF,RB3,3,Active,0.0,,,2026-12-01,,,Allen didn't play any offensive snaps in Sunday's 23-12 loss to the Jets.,espn
-MIA,Greg Dulcich,TE,OFF,TE1,1,Active,0.0,nan,,2026-12-04,LP,,,espn
+MIA,Greg Dulcich,TE,OFF,TE1,1,Active,0.0,nan,,2026-12-04,LP,,"Dulcich (knee) doesn't have an injury designation for Sunday's game at Denver, David Furones of the South Florida Sun Sentinel reports.",espn
 MIA,Chris Bell,WR,OFF,WR2,1,Active,0.0,,,2026-12-01,,,Bell caught three of his five targets for 24 yards and made one tackle in the Dolphins' 23-12 loss to the Jets on Sunday.,espn
 MIA,Kevin Coleman Jr.,WR,OFF,WR3,1,Active,0.0,,,2026-12-01,,,Coleman caught one pass for zero yards on four targets in Sunday's 23-12 loss to the Jets.,espn
 MIA,Jalen Tolbert,WR,OFF,WR4+,2,Active,0.0,,,2026-12-02,,,Tolbert failed to haul in his lone target during the Dolphins' 23-12 loss to the Jets on Sunday.,espn
@@ -541,7 +540,7 @@ NE,Carlton Davis III,CB,DEF,CB1,1,Out,1.0,Knee,2026-12-10,2026-12-04,DNP,OUT,Dav
 NE,Christian Barmore,DT,DEF,EDGE1,1,Out,1.0,Knee,2026-12-10,2026-12-04,DNP,OUT,out,espn
 NE,Drake Maye,QB,OFF,QB3,3,Out,1.0,Lower Leg,2026-12-27,2026-11-30,DNP,OUT,out,espn
 NE,TreVeyon Henderson,RB,OFF,RB4,4,Injured Reserve,1.0,Illness,2026-12-21,2026-12-02,,IR,"Patriots head coach Mike Vrabel said Wednesday that Henderson (illness) is ""doing good"" and has been in the Patriots facility attending meetings and working out",espn
-NE,Romeo Doubs,WR,OFF,WR4+,2,Injured Reserve,1.0,Shoulder,2026-12-06,2026-12-04,LP,IR-R,"Coach Mike Vrabel said Friday that Doubs (shoulder) is questionable for Sunday's game against the Bills, Mark Daniels of MassLive.com reports.",espn
+NE,Romeo Doubs,WR,OFF,WR4+,2,Injured Reserve,1.0,Shoulder,2026-12-06,2026-12-04,LP,IR-R,"Doubs (shoulder), who is listed as questionable for Sunday's game against the Bills, per Evan Lazar of the Patriots' official site, upgraded to full practice pa",espn
 NE,A.J. Brown,WR,OFF,WR4+,2,Injured Reserve,1.0,Hamstring,2026-12-27,2026-12-03,,IR,"Patriots head coach Mike Vrabel was non-committal Wednesday when asked if Brown (hamstring) will return from injured reserve this season. ""We'll have to make de",espn
 NE,Charles Woods,CB,DEF,CB2,2,Questionable,0.4,Ankle,2026-12-06,2026-12-04,,QUESTIONABLE,questionable,espn
 NE,Christian Elliss,LB,DEF,LB1,1,Questionable,0.4,Foot,2026-12-06,2026-12-03,DNP,QUESTIONABLE,Elliss (foot) did not participate in Wednesday's practice.,espn
@@ -554,7 +553,7 @@ NE,Dre'Mont Jones,DE,DEF,LB1,1,Active,0.0,,,2026-12-02,,,"Jones posted seven tac
 NE,Reggie Gilliam,FB,OFF,FB1,1,Active,0.0,nan,,2026-12-04,LP,,,espn
 NE,Corey Kiner,RB,OFF,RB2,2,Active,0.0,,,2026-12-01,,,Kiner turned seven carries into 28 yards and returned two kickoffs for 53 yards during the Patriots' 35-10 win over the Chargers on Sunday.,espn
 NE,Lan Larison,RB,OFF,RB3,3,Active,0.0,,,2026-12-01,,,Larison rushed two times for four yards in Sunday's 35-10 win over the Chargers.,espn
-NE,Mack Hollins,WR,OFF,WR1,1,Active,0.0,nan,,2026-12-04,LP,,Hollins (ankle) was a limited participant at the Patriots' practice Thursday.,espn
+NE,Mack Hollins,WR,OFF,WR1,1,Active,0.0,nan,,2026-12-04,LP,,Hollins (ankle) was a full practice participant Friday and doesn't have an injury designation for Sunday's game against Buffalo.,espn
 NE,DeMario Douglas,WR,OFF,WR2,1,Active,0.0,,,2026-12-01,,,Douglas caught two of three passes for 18 yards during the Patriots' 35-10 win over the Chargers on Sunday.,espn
 NE,Kyle Williams,WR,OFF,WR3,1,Active,0.0,,,2026-12-01,,,Williams failed to reel in his only target during Sunday's 35-10 win over the Chargers.,espn
 NE,Efton Chism III,WR,OFF,WR4+,2,Active,0.0,,,2026-12-01,,,Chism wasn't targeted in Sunday's 35-10 win over the Chargers.,espn
@@ -578,7 +577,7 @@ NO,Alvin Kamara,RB,OFF,RB2,2,Active,0.0,,,2026-11-30,,,Kamara caught one pass fo
 NO,Audric Estime,RB,OFF,RB3,3,Active,0.0,,,2026-11-30,,,Estime carried six times for 21 yards and didn't draw a target while playing 29 of 71 snaps on offense in Sunday's 19-9 loss to the Bengals.,espn
 NO,CJ Donaldson,RB,OFF,RB4,4,Active,0.0,,,2026-11-29,,,Donaldson (coach's decision) is inactive for Sunday's game against the Bengals.,espn
 NO,Juwan Johnson,TE,OFF,TE1,1,Active,0.0,nan,,2026-12-04,LP,,Johnson (hamstring/wrist) doesn't have a designation for Sunday's game against the Packers.,espn
-NO,Noah Fant,TE,OFF,TE2,2,Active,0.0,nan,,2026-12-03,LP,,"Fant (calf) was a limited participant in Thursday's practice, Katherine Terrell of ESPN.com reports.",espn
+NO,Noah Fant,TE,OFF,TE2,2,Active,0.0,nan,,2026-12-04,LP,,Fant (calf) and Juwan Johnson (hamstring) have been cleared to play Sunday against the Packers.,espn
 NO,Chris Olave,WR,OFF,WR1,1,Active,0.0,,,2026-11-29,,,Olave caught seven of 11 targets for 129 yards in Sunday's 19-9 loss to the Bengals.,espn
 NO,Jordyn Tyson,WR,OFF,WR2,1,Active,0.0,,,2026-11-29,,,Tyson caught three of seven targets for 38 yards in Sunday's 19-9 loss to the Bengals.,espn
 NO,Devaughn Vele,WR,OFF,WR3,1,Active,0.0,,,2026-12-01,,,Vele caught three of eight targets for 27 yards and a touchdown during the Saints' 19-9 loss to the Bengals on Sunday.,espn
@@ -588,16 +587,13 @@ NO,David Edwards,G,OL/ST,,,Active,0.0,nan,,2026-12-04,LP,,,espn
 NO,Taliese Fuaga,OT,OL/ST,,,Active,0.0,nan,,2026-12-04,LP,,,espn
 NO,Erik McCoy,C,OL/ST,,,Active,0.0,,,2026-11-27,,,McCoy (biceps) was listed as a full participant during New Orleans' practice estimate Thursday.,espn
 NYG,Korie Black,CB,DEF,CB2,2,Injured Reserve,1.0,Groin,2026-12-06,2026-12-04,LP,IR-R,"Black (groin) was a full participant in Thursday's practice, Matt Citak of the Giants' official site reports.",espn
+NYG,Tavierre Thomas,S,DEF,NB2,2,Out,1.0,Hamstring,2026-12-13,2026-12-04,DNP,OUT,out,espn
 NYG,Cam Skattebo,RB,OFF,RB1,1,Out,1.0,Calf,2026-12-13,2026-12-04,DNP,OUT,"Skattebo (calf) has been ruled out for Sunday's game against the 49ers, Dan Salomone of the Giants' official site reports.",espn
-NYG,Tyrone Tracy Jr.,RB,OFF,RB4,4,Injured Reserve,1.0,Hamstring,2026-12-13,2026-12-04,LP,IR-R,"Head coach John Harbaugh said Friday that Tracy (hamstring) won't play Sunday against the 49ers, Ryan Dunleavy of the New York Post reports.",espn
+NYG,Tyrone Tracy Jr.,RB,OFF,RB4,4,Injured Reserve,1.0,Hamstring,2026-12-06,2026-12-04,LP,IR-R,Tracy (hamstring) is listed as doubtful for Sunday's game against the 49ers.,espn
 NYG,Deonte Banks,CB,DEF,CB1,1,Questionable,0.4,Hamstring,2026-12-06,2026-12-02,LP,QUESTIONABLE,questionable,espn
 NYG,Abdul Carter,LB,DEF,LB1,1,Questionable,0.4,Neck,2026-12-06,2026-12-03,DNP,QUESTIONABLE,"Carter (neck) did not participate in Wednesday's practice, Pat Leonard of the New York Daily News reports.",espn
-NYG,Tavierre Thomas,S,DEF,NB2,2,Questionable,0.4,Hamstring,2026-12-06,2026-12-03,DNP,QUESTIONABLE,"Thomas (hamstring) did not participate in Wednesday's practice, Pat Leonard of the New York Daily News reports.",espn
-NYG,Elijah Campbell,S,DEF,S2,2,Questionable,0.4,Hamstring,2026-12-06,2026-12-01,LP,QUESTIONABLE,questionable,espn
-NYG,Jameis Winston,QB,OFF,QB2,2,Questionable,0.4,Hamstring,2026-12-06,2026-12-03,LP,QUESTIONABLE,"Winston (hamstring) was a limited participant in Thursday's practice, Matt Citak of the Giants' official site reports.",espn
 NYG,Malik Nabers,WR,OFF,WR1,1,Questionable,0.4,Heel,2026-12-06,2026-12-04,DNP,QUESTIONABLE,"Nabers (heel) is listed as questionable for Sunday's contest against the 49ers, Dan Salomone of the Giants' official site reports.",espn
 NYG,Francis Mauigoa,OT,OL/ST,,,Questionable,0.4,Neck,2026-12-06,2026-12-04,LP,QUESTIONABLE,"Mauigoa (neck) remained limited in practice Thursday, Matt Citak of the Giants' official site reports.",espn
-NYG,Jordan Stout,P,OL/ST,,,Questionable,0.4,Groin,2026-12-06,2026-12-03,,QUESTIONABLE,questionable,espn
 NYG,Andru Phillips,CB,DEF,,,Practice LP,0.1,Neck,,,LP,,,nflverse wk13
 NYG,Dominic Zvada,PK,,,,Active,0.0,nan,,2026-12-01,FP,,Zvada connected on both of his field-goal attempts and went 4-for-4 on extra-point tries during the Giants' 34-30 win over the Colts on Sunday.,espn
 NYG,Colton Hood,CB,DEF,CB2,2,Active,0.0,,,2026-12-03,,,Hood was not listed on Wednesday's injury report.,espn
@@ -607,12 +603,15 @@ NYG,Micah McFadden,LB,DEF,LB1,1,Active,0.0,,,2026-12-02,,,McFadden totaled 11 ta
 NYG,Von Miller,LB,DEF,LB2,2,Active,0.0,,,2026-12-03,,,"The Giants claimed Miller off waivers from the Cowboys on Wednesday, Jonathan Jones of The Athletic reports.",espn
 NYG,Dru Phillips,CB,DEF,NB1,1,Active,0.0,,,2026-12-03,,,"Phillips (neck) was a full participant in Thursday's practice, Matt Citak of the Giants' official site reports.",espn
 NYG,Jevon Holland,S,DEF,S1,1,Active,0.0,nan,,2026-12-03,LP,,,espn
+NYG,Elijah Campbell,S,DEF,S2,2,Active,0.0,nan,,2026-12-04,LP,,,espn
 NYG,Tyler Nubin,S,DEF,S2,2,Active,0.0,,,2026-12-03,,,Nubin (head) was not listed on the Giants' injury report Wednesday.,espn
 NYG,Patrick Ricard,FB,OFF,FB1,1,Active,0.0,,,2026-12-01,,,Ricard recorded a five-yard reception on his lone target while playing 23 of the Giants' 56 snaps on offense in Sunday's 34-30 win over the Colts.,espn
+NYG,Jameis Winston,QB,OFF,QB2,2,Active,0.0,nan,,2026-12-04,LP,,Winston (hamstring) doesn't have an injury designation for Sunday's game against the 49ers.,espn
+NYG,Devin Singletary,RB,OFF,RB2,2,Active,0.0,,,2026-12-04,,,"Singletary figures to handle a large workload Sunday against the 49ers, after Cam Skattebo (calf) was ruled out and Tyrone Tracy (hamstring) was listed as doubt",espn
 NYG,Thomas Fidone II,TE,OFF,TE3,3,Active,0.0,,,2026-12-01,,,Fidone caught one of his two targets for eight yards and logged two assisted tackles in the Giants' 34-30 win over the Colts on Sunday.,espn
 NYG,Darnell Mooney,WR,OFF,WR3,1,Active,0.0,,,2026-12-01,,,Mooney caught his sole target for a loss of two yards and logged one carry for four yards in the Giants' 34-30 win over the Colts on Sunday.,espn
+NYG,Jordan Stout,P,OL/ST,,,Active,0.0,,,2026-12-04,,,,espn
 NYG,Josh Sills,G,OL/ST,,,Active,0.0,,,2026-11-30,,,,espn
-NYG,J.C. Davis,OT,OL/ST,,,Active,0.0,,,2026-11-30,,,,espn
 NYJ,David Onyemata,DT,DEF,DT3,3,Injured Reserve,1.0,Abdomen,2026-12-13,2026-11-29,,IR-R,"Onyemata (abdomen, IR) has been downgraded to out for for Sunday's Week 12 battle against the Broncos.",espn
 NYJ,Omar Cooper Jr.,WR,OFF,WR4+,2,Out,1.0,Ankle,2026-12-13,2026-12-01,,QUESTIONABLE,out,espn
 NYJ,David Bailey,LB,DEF,EDGE1,1,Questionable,0.4,Knee,2026-12-13,2026-12-01,,QUESTIONABLE,"Bailey's MRI on his injured knee came back clean Monday, and he's not expected to miss any time, Adam Schefter of ESPN reports.",espn
@@ -638,30 +637,30 @@ NYJ,Garrett Wilson,WR,OFF,WR1,1,Active,0.0,,,2026-11-29,,,Wilson caught four of 
 NYJ,Adonai Mitchell,WR,OFF,WR2,1,Active,0.0,,,2026-11-29,,,Mitchell caught three of four targets for 65 yards and a touchdown in Sunday's 23-12 win over the Dolphins.,espn
 NYJ,Isaiah Williams,WR,OFF,WR4+,2,Active,0.0,,,2026-12-01,,,Williams caught one of two targets for five yards and rushed once for a loss of three yards during Sunday's 23-12 win over the Dolphins.,espn
 NYJ,Dylan Parham,G,OL/ST,,,Active,0.0,,,2026-11-27,,,,espn
-PHI,Tank Bigsby,RB,OFF,RB3,3,Injured Reserve,1.0,Abdomen,2026-12-06,2026-12-03,LP,IR-R,Bigsby (abdomen) was a limited participant in Thursday's practice.,espn
+PHI,Jonathan Jones,CB,DEF,CB1,1,Out,1.0,Ankle,2026-12-13,2026-12-04,DNP,OUT,out,espn
+PHI,Marcus Epps,S,DEF,S1,1,Out,1.0,Foot,2026-12-13,2026-12-04,DNP,OUT,out,espn
+PHI,Tank Bigsby,RB,OFF,RB3,3,Injured Reserve,1.0,Abdomen,2026-12-06,2026-12-04,LP,IR-R,Bigsby (abdomen) is listed as doubtful for Sunday's game at Arizona.,espn
 PHI,Dallas Goedert,TE,OFF,TE5,5,Out,1.0,Shoulder,2026-12-13,2026-12-04,DNP,OUT,Goedert (shoulder) has been ruled out for Sunday's contest in Arizona.,espn
-PHI,Jonathan Jones,CB,DEF,CB1,1,Questionable,0.4,Ankle,2026-12-06,2026-12-03,DNP,QUESTIONABLE,Jones (ankle) didn't participate in Philadelphia's practice Wednesday.,espn
-PHI,Smael Mondon Jr.,LB,DEF,LB2,2,Questionable,0.4,Ankle,2026-12-06,2026-12-02,LP,QUESTIONABLE,questionable,espn
-PHI,Arnold Ebiketie,LB,DEF,LB2,2,Questionable,0.4,Oblique,2026-12-06,2026-12-01,LP,QUESTIONABLE,questionable,espn
-PHI,Cooper DeJean,CB,DEF,NB1,1,Questionable,0.4,Concussion,2026-12-06,2026-12-03,LP,QUESTIONABLE,"DeJean (concussion) was a limited participant in Wednesday's practice,",espn
-PHI,Marcus Epps,S,DEF,S1,1,Questionable,0.4,Foot,2026-12-06,2026-12-03,DNP,QUESTIONABLE,Epps (foot) didn't participate in Philadelphia's practice Wednesday.,espn
 PHI,DeVonta Smith,WR,OFF,WR1,1,Questionable,0.4,nan,2026-12-06,2026-12-04,DNP,QUESTIONABLE,Smith (glute/elbow) is listed as questionable for Sunday's contest at Arizona.,espn
-PHI,Drew Kendall,C,OL/ST,,,Questionable,0.4,Heel,2026-12-06,2026-12-02,LP,QUESTIONABLE,questionable,espn
-PHI,Markel Bell,OT,OL/ST,,,Questionable,0.4,Illness,2026-12-06,2026-12-02,DNP,QUESTIONABLE,questionable,espn
 PHI,Byron Young,DT,DEF,DT1,1,Active,0.0,,,2026-11-29,,,Young registered nine tackles (five solo) during the Eagles' 39-38 win over the Cowboys on Thursday.,espn
 PHI,Gabe Hall,DT,DEF,EDGE2,2,Active,0.0,nan,,2026-12-03,FP,,Hall (wrist) was a full participant at the Eagles' practice Wednesday.,espn
 PHI,Jeremiah Trotter Jr.,LB,DEF,LB1,1,Active,0.0,,,2026-11-29,,,"Trotter posted 12 tackles (seven solo), including 1.0 sacks, during the Eagles' 39-38 win over the Cowboys on Thursday.",espn
+PHI,Smael Mondon Jr.,LB,DEF,LB2,2,Active,0.0,nan,,2026-12-04,LP,,,espn
+PHI,Arnold Ebiketie,LB,DEF,LB2,2,Active,0.0,nan,,2026-12-04,LP,,,espn
 PHI,A.J. Epenesa,DE,DEF,LB3,3,Active,0.0,,,2026-11-30,,,,espn
+PHI,Cooper DeJean,CB,DEF,NB1,1,Active,0.0,nan,,2026-12-04,LP,,,espn
 PHI,Michael Carter II,CB,DEF,NB2,2,Active,0.0,nan,,2026-12-03,LP,,,espn
 PHI,Cole Payton,QB,OFF,QB3,3,Active,0.0,,,2026-11-30,,,,espn
 PHI,Saquon Barkley,RB,OFF,RB1,1,Active,0.0,nan,,2026-12-04,LP,,Barkley (neck) doesn't have a designation for Sunday's game in Arizona.,espn
-PHI,Will Shipley,RB,OFF,RB2,2,Active,0.0,nan,,2026-12-04,LP,,,espn
+PHI,Will Shipley,RB,OFF,RB2,2,Active,0.0,nan,,2026-12-04,LP,,Shipley (foot) and Saquon Barkley (neck) have both been cleared to play Sunday at Arizona.,espn
 PHI,Johnny Mundt,TE,OFF,TE1,1,Active,0.0,,,2026-11-28,,,Mundt wasn't targeted in Thursday's win over the Cowboys.,espn
 PHI,Zach Ertz,TE,OFF,TE2,2,Active,0.0,,,2026-11-28,,,Ertz wasn't targeted in Thursday's win over the Cowboys.,espn
 PHI,Eli Stowers,TE,OFF,TE3,3,Active,0.0,,,2026-11-28,,,Stowers wasn't targeted in Thursday's win over the Cowboys.,espn
 PHI,Grant Calcaterra,TE,OFF,TE4,4,Active,0.0,,,2026-11-30,,,,espn
 PHI,Darius Cooper,WR,OFF,WR3,1,Active,0.0,,,2026-11-27,,,Cooper caught one of his two targets for 14 yards during the Eagles' win over the Cowboys on Thursday.,espn
 PHI,Elijah Moore,WR,OFF,WR4+,2,Active,0.0,,,2026-11-27,,,Moore caught three of five passes for 57 yards during the Eagles' 39-38 win over the Cowboys on Thursday.,espn
+PHI,Drew Kendall,C,OL/ST,,,Active,0.0,nan,,2026-12-04,LP,,,espn
+PHI,Markel Bell,OT,OL/ST,,,Active,0.0,nan,,2026-12-04,DNP,,,espn
 PHI,Ajani Cornelius,OT,OL/ST,,,Active,0.0,,,2026-11-30,,,,espn
 PIT,Derrick Harmon,DT,DEF,EDGE3,3,Injured Reserve,1.0,Foot,2027-01-03,2026-12-01,,IR,"The Steelers placed Harmon (foot) on injured reserve Tuesday, Teresa Varley of the team's official site reports.",espn
 PIT,Jack Sawyer,LB,DEF,LB2,2,Out,1.0,Knee,2026-12-13,2026-12-04,DNP,OUT,out,espn
@@ -715,26 +714,26 @@ SEA,Tory Horton,WR,OFF,WR4+,2,Active,0.0,,,2026-12-02,,,Horton played five offen
 SEA,Chase Lundt,OT,OL/ST,,,Active,0.0,,,2026-11-30,,,,espn
 SF,Deebo Samuel Sr.,WR,OFF,WR2,1,Out,1.0,Shoulder,2026-12-13,2026-12-04,DNP,OUT,"Samuel (shoulder) has been ruled out for Sunday's game against the Giants, Adam Schefter of ESPN reports.",espn
 SF,De'Zhaun Stribling,WR,OFF,WR4+,3,Injured Reserve,1.0,Ankle,2026-12-27,2026-12-02,,IR,"The 49ers are targeting Week 16 against the Chiefs as a return date for Stribling (ankle) from injured reserve, Harrison Rich of the San Francisco Chronicle rep",espn
-SF,Dominick Puni,G,OL/ST,,,Doubtful,0.75,Knee,2026-12-06,2026-12-01,DNP,DOUBTFUL,"Puni is considered week-to-week after suffering a knee injury during Sunday's game versus the Seahawks, Jeremy Fowler of ESPN.com reports.",espn
-SF,Renardo Green,CB,DEF,CB1,1,Questionable,0.4,Knee,2026-12-06,2026-12-04,LP,QUESTIONABLE,Green (knee) was a limited participant at practice Thursday.,espn
 SF,DeForest Buckner,DT,DEF,DT1,1,Questionable,0.4,Neck,2026-12-06,2026-12-03,DNP,QUESTIONABLE,"Buckner (neck) did not participate in the 49ers' practice Wednesday, Matt Barrows of The Athletic reports.",espn
-SF,C.J. West,DT,DEF,DT3,3,Questionable,0.4,Knee,2026-12-06,2026-12-02,LP,QUESTIONABLE,questionable,espn
-SF,Dre Greenlaw,LB,DEF,LB1,1,Questionable,0.4,Neck,2026-12-06,2026-12-03,,QUESTIONABLE,questionable,espn
-SF,Upton Stout,CB,DEF,NB1,1,Questionable,0.4,Shoulder,2026-12-06,2026-12-02,LP,QUESTIONABLE,questionable,espn
-SF,Ji'Ayir Brown,S,DEF,S1,1,Questionable,0.4,Illness,2026-12-06,2026-12-03,,QUESTIONABLE,"Brown (illness) did not participate in practice Thursday, Nick Wagoner of ESPN.com reports.",espn
-SF,Siran Neal,S,DEF,S3,3,Questionable,0.4,Knee,2026-12-06,2026-12-04,DNP,QUESTIONABLE,Neal (knee/foot) was limited in Thursday's practice.,espn
-SF,Mac Jones,QB,OFF,QB2,2,Questionable,0.4,Ankle,2026-12-06,2026-12-03,LP,QUESTIONABLE,Jones (ankle) was a limited participant in Thursday's practice.,espn
+SF,Mac Jones,QB,OFF,QB2,2,Questionable,0.4,Ankle,2026-12-06,2026-12-04,LP,QUESTIONABLE,"Jones (ankle) won't start Sunday's game at the Giants and is listed as questionable to be available, Mike Garafolo of NFL Network reports.",espn
 SF,Mike Evans,WR,OFF,WR1,1,Questionable,0.4,Achilles,2026-12-06,2026-12-04,DNP,QUESTIONABLE,"Evans (Achilles) is listed as questionable for Sunday's game against the Giants, Matt Maiocco of NBC Sports Bay Area reports.",espn
-SF,Jordan Watkins,WR,OFF,WR4+,2,Questionable,0.4,Groin,2026-12-06,2026-12-03,LP,QUESTIONABLE,Watkins (groin) was a limited participant in Thursday's practice.,espn
+SF,Dominick Puni,G,OL/ST,,,Questionable,0.4,Knee,2026-12-06,2026-12-04,DNP,QUESTIONABLE,questionable,espn
 SF,Eddy Pineiro,PK,,,,Active,0.0,,,2026-12-01,,,Pineiro went 2-for-3 on field-goal tries and made both of his PATs during Sunday's 20-17 win over Seattle.,espn
+SF,Renardo Green,CB,DEF,CB1,1,Active,0.0,nan,,2026-12-04,LP,,Green (knee) was a limited participant at practice Thursday.,espn
 SF,Ephesians Prysock,CB,DEF,CB2,2,Active,0.0,,,2026-11-30,,,,espn
 SF,Osa Odighizuwa,DT,DEF,DT1,1,Active,0.0,,,2026-12-01,,,"Odighizuwa recorded four tackles (two solo), including 2.5 sacks, in Sunday's 20-17 win over the Seahawks.",espn
+SF,C.J. West,DT,DEF,DT3,3,Active,0.0,nan,,2026-12-04,LP,,,espn
 SF,Nick Bosa,DE,DEF,EDGE1,1,Active,0.0,,,2026-12-01,,,"Bosa recorded four tackles (one solo), including 2.0 sacks, in Sunday's 20-17 win over the Seahawks.",espn
 SF,Khalid Kareem,DE,DEF,EDGE3,3,Active,0.0,,,2026-11-30,,,,espn
+SF,Dre Greenlaw,LB,DEF,LB1,1,Active,0.0,,,2026-12-04,,,,espn
+SF,Upton Stout,CB,DEF,NB1,1,Active,0.0,nan,,2026-12-04,LP,,,espn
+SF,Ji'Ayir Brown,S,DEF,S1,1,Active,0.0,,,2026-12-03,,,"Brown (illness) did not participate in practice Thursday, Nick Wagoner of ESPN.com reports.",espn
+SF,Siran Neal,S,DEF,S3,3,Active,0.0,nan,,2026-12-04,DNP,,Neal (knee/foot) was limited in Thursday's practice.,espn
 SF,Brock Purdy,QB,OFF,QB1,1,Active,0.0,nan,,2026-12-04,LP,,"Head coach Kyle Shanahan said Friday that Purdy (ankle) will start Sunday's game at the Giants, Matt Barrows of The Athletic reports.",espn
 SF,Kaelon Black,RB,OFF,RB2,2,Active,0.0,,,2026-12-01,,,Black rushed three times for six yards during Sunday's 20-17 win over the Seahawks.,espn
 SF,Jordan James,RB,OFF,RB3,3,Active,0.0,,,2026-12-01,,,James didn't play any offensive snaps in Sunday's 20-17 win over the Seahawks.,espn
 SF,Keenan Allen,WR,OFF,WR3,1,Active,0.0,,,2026-12-01,,,Allen caught both of his targets for 13 yards in Sunday's 20-17 win over the Seahawks.,espn
+SF,Jordan Watkins,WR,OFF,WR4+,2,Active,0.0,nan,,2026-12-04,LP,,"Watkins (groin) doesn't have an injury designation for Sunday's game at the Giants, while fellow wideout Deebo Samuel (shoulder) has been ruled out, Matt Barrow",espn
 SF,Jacob Cowing,WR,OFF,WR4+,2,Active,0.0,,,2026-12-02,,,Cowing didn't register a touch or target Sunday in a 20-17 victory versus Seattle. He called for a fair catch on all three of his punt-return chances.,espn
 SF,Demarcus Robinson,WR,OFF,WR4+,2,Active,0.0,,,2026-12-02,,,"Robinson played 20 snaps (17 on offense, three on special teams) but did not show up in the box score otherwise during the 49ers' 20-17 win over the Seahawks on",espn
 SF,Enrique Cruz Jr.,OT,OL/ST,,,Active,0.0,,,2026-11-30,,,,espn
@@ -791,10 +790,8 @@ TEN,Brandon Crenshaw-Dickson,OT,OL/ST,,,Active,0.0,,,2026-11-30,,,,espn
 WAS,Ale Kaho,LB,DEF,LB3,3,Out,1.0,Hamstring,2026-12-13,2026-12-04,DNP,OUT,out,espn
 WAS,Amik Robertson,CB,DEF,NB1,1,Out,1.0,Ankle,2026-12-13,2026-12-03,DNP,OUT,Robertson (ankle) did not participate in practice Thursday.,espn
 WAS,Luke McCaffrey,WR,OFF,WR2,1,Out,1.0,Neck,2026-12-13,2026-12-03,DNP,OUT,McCaffrey (neck) did not participate in practice Thursday.,espn
-WAS,Dyami Brown,WR,OFF,WR4+,2,Injured Reserve,1.0,Calf,2026-12-06,2026-12-02,FP,IR-R,Brown (calf) was a full participant in Wednesday's practice.,espn
+WAS,Dyami Brown,WR,OFF,WR4+,2,Injured Reserve,1.0,Calf,2026-12-06,2026-12-04,FP,IR-R,Brown (calf) is listed as questionable for Sunday's matchup with Tennessee.,espn
 WAS,Antonio Williams,WR,OFF,WR4+,2,Out,1.0,Knee - Meniscus,2026-12-20,2026-12-02,DNP,OUT,"Williams (knee) underwent meniscus surgery Tuesday, Nicki Jhabvala of The Athletic reports.",espn
-WAS,Austin Ekeler,RB,OFF,RB2,2,Questionable,0.4,Knee,2026-12-06,2026-12-03,LP,QUESTIONABLE,Ekeler (knee/ankle) was a non-participant in Thursday's practice.,espn
-WAS,Treylon Burks,WR,OFF,WR3,1,Questionable,0.4,Hip,2026-12-06,2026-12-03,LP,QUESTIONABLE,Burks (hip) was a limited participant in Thursday's practice.,espn
 WAS,Lucas Patrick,G,OL/ST,,,Questionable,0.4,Back,2026-12-06,2026-12-02,DNP,QUESTIONABLE,questionable,espn
 WAS,Drew Stevens,PK,,,,Active,0.0,,,2026-12-01,,,Stevens went 2-for-3 on field-goal attempts and made all three of his extra-point tries during the Commanders' 27-17 win over the Cardinals on Sunday.,espn
 WAS,Ricky Barber,DT,DEF,DT2,2,Active,0.0,,,2026-11-30,,,,espn
@@ -804,11 +801,13 @@ WAS,Jeremy Reaves,S,DEF,S1,1,Active,0.0,,,2026-12-01,,,Reaves recorded five tack
 WAS,Jayden Daniels,QB,OFF,QB1,1,Active,0.0,nan,,2026-11-30,FP,,"Daniels completed 21 of 30 passes for 160 yards, no touchdowns and one interception and took five carries for 27 yards during Sunday's 27-17 win at Arizona.",espn
 WAS,Marcus Mariota,QB,OFF,QB2,2,Active,0.0,,,2026-12-02,,,"Mariota took the field for the Commanders' final three snaps of Sunday's 27-17 win over the Cardinals, kneeling down on all three occasions.",espn
 WAS,Jacory Croskey-Merritt,RB,OFF,RB1,1,Active,0.0,,,2026-11-30,,,Croskey-Merritt notched 12 carries for 14 yards and two touchdowns to go with two catches (on four targets) for three yards during Sunday's 27-17 win in Arizona,espn
+WAS,Austin Ekeler,RB,OFF,RB2,2,Active,0.0,nan,,2026-12-04,LP,,"Ekeler (knee/ankle) doesn't have a designation for Sunday's game at Tennessee, Zach Selby of the Commanders' official site reports.",espn
 WAS,Rachaad White,RB,OFF,RB3,3,Active,0.0,,,2026-11-30,,,White rushed four times for 12 yards in Sunday's 27-17 win over the Cardinals. He added one catch for four yards on two targets.,espn
 WAS,Robert Henry Jr.,RB,OFF,RB4,4,Active,0.0,,,2026-11-30,,,,espn
 WAS,Chig Okonkwo,TE,OFF,TE1,1,Active,0.0,nan,,2026-11-30,FP,,Okonkwo caught four of seven targets for 28 yards in Sunday's 27-17 win over the Cardinals.,espn
 WAS,Ben Sinnott,TE,OFF,TE2,2,Active,0.0,,,2026-12-02,,,Sinnott did not record a touch or a target Sunday in a 27-17 victory against Arizona.,espn
 WAS,Stefon Diggs,WR,OFF,WR1,1,Active,0.0,nan,,2026-11-30,DNP,,Diggs gathered in all seven targets for 66 yards during Sunday's 27-17 victory at Arizona.,espn
+WAS,Treylon Burks,WR,OFF,WR3,1,Active,0.0,nan,,2026-12-04,LP,,Burks (hip) doesn't have an injury designation for Sunday's matchup with Tennessee.,espn
 WAS,Van Jefferson,WR,OFF,WR4+,2,Active,0.0,,,2026-12-02,,,"Jefferson played 27 snaps (23 on offense, four on special teams) but did not show up in the box score otherwise during the Commanders' 27-17 win over the Cardin",espn
 WAS,Andrew Wylie,G,OL/ST,,,Active,0.0,nan,,2026-12-03,DNP,,,espn
 WAS,Sam Cosmi,G,OL/ST,,,Active,0.0,nan,,2026-12-03,DNP,,,espn
