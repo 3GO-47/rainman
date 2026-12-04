@@ -1,10 +1,10 @@
 {
- "pulled": "2026-12-03T23:46Z",
+ "pulled": "2026-12-04T05:21Z",
  "season": 2026,
  "week": 13,
  "source": "ESPN scoreboard + summary scoringPlays",
  "games": {
-  "KC@LAR": "pre",
+  "KC@LAR": "post",
   "DET@ATL": "pre",
   "JAX@CHI": "pre",
   "CIN@CLE": "pre",
@@ -21,8 +21,8 @@
  },
  "scores": {
   "KC@LAR": [
-   0,
-   0
+   17,
+   10
   ],
   "DET@ATL": [
    0,
@@ -77,5 +77,22 @@
    0
   ]
  },
- "plays": []
+ "plays": [
+  {
+   "game": "KC@LAR",
+   "q": 2,
+   "clock": "8:36",
+   "team": "LAR",
+   "player": "Max Klare",
+   "how": "rec"
+  },
+  {
+   "game": "KC@LAR",
+   "q": 4,
+   "clock": "10:55",
+   "team": "KC",
+   "player": "Kenneth Walker III",
+   "how": "rush"
+  }
+ ]
 }
