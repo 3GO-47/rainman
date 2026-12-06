@@ -1,76 +1,76 @@
 {
- "pulled": "2026-12-04T05:21Z",
+ "pulled": "2026-12-06T23:21Z",
  "season": 2026,
  "week": 13,
  "source": "ESPN scoreboard + summary scoringPlays",
  "games": {
-  "KC@LAR": "post",
-  "DET@ATL": "pre",
-  "JAX@CHI": "pre",
-  "CIN@CLE": "pre",
-  "WSH@TEN": "pre",
-  "GB@NO": "pre",
-  "SF@NYG": "pre",
-  "LAC@TB": "pre",
-  "MIA@DEN": "pre",
-  "PHI@ARI": "pre",
-  "CAR@MIN": "pre",
-  "BUF@NE": "pre",
+  "MIA@DEN": "in",
+  "PHI@ARI": "in",
+  "CAR@MIN": "in",
+  "BUF@NE": "in",
+  "DET@ATL": "post",
+  "JAX@CHI": "post",
+  "CIN@CLE": "post",
+  "WSH@TEN": "post",
+  "GB@NO": "post",
+  "SF@NYG": "post",
+  "LAC@TB": "post",
   "HOU@PIT": "pre",
+  "KC@LAR": "post",
   "DAL@SEA": "pre"
  },
  "scores": {
-  "KC@LAR": [
-   17,
-   10
-  ],
-  "DET@ATL": [
-   0,
-   0
-  ],
-  "JAX@CHI": [
-   0,
-   0
-  ],
-  "CIN@CLE": [
-   0,
-   0
-  ],
-  "WSH@TEN": [
-   0,
-   0
-  ],
-  "GB@NO": [
-   0,
-   0
-  ],
-  "SF@NYG": [
-   0,
-   0
-  ],
-  "LAC@TB": [
-   0,
-   0
-  ],
   "MIA@DEN": [
-   0,
-   0
+   3,
+   34
   ],
   "PHI@ARI": [
-   0,
-   0
+   35,
+   27
   ],
   "CAR@MIN": [
-   0,
-   0
+   3,
+   20
   ],
   "BUF@NE": [
-   0,
-   0
+   10,
+   23
+  ],
+  "DET@ATL": [
+   20,
+   12
+  ],
+  "JAX@CHI": [
+   9,
+   27
+  ],
+  "CIN@CLE": [
+   10,
+   27
+  ],
+  "WSH@TEN": [
+   20,
+   27
+  ],
+  "GB@NO": [
+   33,
+   20
+  ],
+  "SF@NYG": [
+   33,
+   23
+  ],
+  "LAC@TB": [
+   12,
+   20
   ],
   "HOU@PIT": [
    0,
    0
+  ],
+  "KC@LAR": [
+   17,
+   10
   ],
   "DAL@SEA": [
    0,
@@ -78,6 +78,382 @@
   ]
  },
  "plays": [
+  {
+   "game": "MIA@DEN",
+   "q": 2,
+   "clock": "11:14",
+   "team": "DEN",
+   "player": "Evan Engram",
+   "how": "rush"
+  },
+  {
+   "game": "MIA@DEN",
+   "q": 2,
+   "clock": "0:47",
+   "team": "DEN",
+   "player": "Pat Bryant",
+   "how": "rec"
+  },
+  {
+   "game": "MIA@DEN",
+   "q": 3,
+   "clock": "12:17",
+   "team": "DEN",
+   "player": "Pat Bryant",
+   "how": "rec"
+  },
+  {
+   "game": "MIA@DEN",
+   "q": 3,
+   "clock": "5:32",
+   "team": "DEN",
+   "player": "RJ Harvey",
+   "how": "rec"
+  },
+  {
+   "game": "PHI@ARI",
+   "q": 1,
+   "clock": "8:05",
+   "team": "ARI",
+   "player": "Tyler Allgeier",
+   "how": "rush"
+  },
+  {
+   "game": "PHI@ARI",
+   "q": 1,
+   "clock": "4:52",
+   "team": "PHI",
+   "player": "DeVonta Smith",
+   "how": "rec"
+  },
+  {
+   "game": "PHI@ARI",
+   "q": 1,
+   "clock": "0:59",
+   "team": "ARI",
+   "player": "Trey McBride",
+   "how": "rec"
+  },
+  {
+   "game": "PHI@ARI",
+   "q": 2,
+   "clock": "10:45",
+   "team": "PHI",
+   "player": "Saquon Barkley",
+   "how": "rush"
+  },
+  {
+   "game": "PHI@ARI",
+   "q": 2,
+   "clock": "7:18",
+   "team": "PHI",
+   "player": "Saquon Barkley",
+   "how": "rush"
+  },
+  {
+   "game": "PHI@ARI",
+   "q": 2,
+   "clock": "5:57",
+   "team": "PHI",
+   "player": "Jalen Carter",
+   "how": "ret"
+  },
+  {
+   "game": "PHI@ARI",
+   "q": 3,
+   "clock": "4:57",
+   "team": "PHI",
+   "player": "Darius Cooper",
+   "how": "rec"
+  },
+  {
+   "game": "PHI@ARI",
+   "q": 3,
+   "clock": "1:41",
+   "team": "ARI",
+   "player": "Reggie Virgil",
+   "how": "rec"
+  },
+  {
+   "game": "CAR@MIN",
+   "q": 1,
+   "clock": "2:38",
+   "team": "MIN",
+   "player": "Justin Jefferson",
+   "how": "rec"
+  },
+  {
+   "game": "CAR@MIN",
+   "q": 2,
+   "clock": "12:09",
+   "team": "MIN",
+   "player": "Jordan Mason",
+   "how": "rush"
+  },
+  {
+   "game": "BUF@NE",
+   "q": 1,
+   "clock": "11:59",
+   "team": "NE",
+   "player": "Eli Raridon",
+   "how": "rec"
+  },
+  {
+   "game": "BUF@NE",
+   "q": 1,
+   "clock": "10:25",
+   "team": "BUF",
+   "player": "Khalil Shakir",
+   "how": "rec"
+  },
+  {
+   "game": "BUF@NE",
+   "q": 2,
+   "clock": "13:19",
+   "team": "NE",
+   "player": "Hunter Henry",
+   "how": "rec"
+  },
+  {
+   "game": "DET@ATL",
+   "q": 1,
+   "clock": "9:13",
+   "team": "DET",
+   "player": "Isaac TeSlaa",
+   "how": "rec"
+  },
+  {
+   "game": "DET@ATL",
+   "q": 3,
+   "clock": "1:32",
+   "team": "DET",
+   "player": "Jahmyr Gibbs",
+   "how": "rush"
+  },
+  {
+   "game": "DET@ATL",
+   "q": 4,
+   "clock": "6:52",
+   "team": "ATL",
+   "player": "Drake London",
+   "how": "rec"
+  },
+  {
+   "game": "JAX@CHI",
+   "q": 1,
+   "clock": "3:42",
+   "team": "JAX",
+   "player": "Trevor Lawrence",
+   "how": "rush"
+  },
+  {
+   "game": "JAX@CHI",
+   "q": 2,
+   "clock": "0:34",
+   "team": "CHI",
+   "player": "Rome Odunze",
+   "how": "rec"
+  },
+  {
+   "game": "JAX@CHI",
+   "q": 3,
+   "clock": "13:43",
+   "team": "CHI",
+   "player": "Zavion Thomas",
+   "how": "rec"
+  },
+  {
+   "game": "JAX@CHI",
+   "q": 4,
+   "clock": "2:16",
+   "team": "CHI",
+   "player": "Rome Odunze",
+   "how": "rec"
+  },
+  {
+   "game": "CIN@CLE",
+   "q": 1,
+   "clock": "13:10",
+   "team": "CLE",
+   "player": "Dylan Sampson",
+   "how": "rush"
+  },
+  {
+   "game": "CIN@CLE",
+   "q": 1,
+   "clock": "9:33",
+   "team": "CIN",
+   "player": "Samaje Perine",
+   "how": "rush"
+  },
+  {
+   "game": "CIN@CLE",
+   "q": 1,
+   "clock": "7:56",
+   "team": "CLE",
+   "player": "KC Concepcion",
+   "how": "rec"
+  },
+  {
+   "game": "CIN@CLE",
+   "q": 3,
+   "clock": "10:48",
+   "team": "CLE",
+   "player": "Jerry Jeudy",
+   "how": "rec"
+  },
+  {
+   "game": "WSH@TEN",
+   "q": 1,
+   "clock": "14:42",
+   "team": "TEN",
+   "player": "Carnell Tate",
+   "how": "rec"
+  },
+  {
+   "game": "WSH@TEN",
+   "q": 3,
+   "clock": "8:36",
+   "team": "WSH",
+   "player": "Jacory Croskey-Merritt",
+   "how": "rush"
+  },
+  {
+   "game": "WSH@TEN",
+   "q": 3,
+   "clock": "0:23",
+   "team": "TEN",
+   "player": "Cam Ward",
+   "how": "rush"
+  },
+  {
+   "game": "WSH@TEN",
+   "q": 4,
+   "clock": "13:24",
+   "team": "WSH",
+   "player": "Marcus Mariota",
+   "how": "rush"
+  },
+  {
+   "game": "WSH@TEN",
+   "q": 4,
+   "clock": "3:34",
+   "team": "TEN",
+   "player": "Elic Ayomanor",
+   "how": "rec"
+  },
+  {
+   "game": "GB@NO",
+   "q": 1,
+   "clock": "9:29",
+   "team": "GB",
+   "player": "Matthew Golden",
+   "how": "rec"
+  },
+  {
+   "game": "GB@NO",
+   "q": 1,
+   "clock": "3:34",
+   "team": "NO",
+   "player": "Noah Fant",
+   "how": "rec"
+  },
+  {
+   "game": "GB@NO",
+   "q": 3,
+   "clock": "6:14",
+   "team": "GB",
+   "player": "Christian Watson",
+   "how": "rec"
+  },
+  {
+   "game": "GB@NO",
+   "q": 3,
+   "clock": "0:00",
+   "team": "GB",
+   "player": "Bo Melton",
+   "how": "rec"
+  },
+  {
+   "game": "GB@NO",
+   "q": 4,
+   "clock": "12:59",
+   "team": "NO",
+   "player": "Devaughn Vele",
+   "how": "rec"
+  },
+  {
+   "game": "SF@NYG",
+   "q": 1,
+   "clock": "9:21",
+   "team": "SF",
+   "player": "Luke Farrell",
+   "how": "rec"
+  },
+  {
+   "game": "SF@NYG",
+   "q": 1,
+   "clock": "4:39",
+   "team": "NYG",
+   "player": "Jameis Winston",
+   "how": "rush"
+  },
+  {
+   "game": "SF@NYG",
+   "q": 2,
+   "clock": "10:14",
+   "team": "SF",
+   "player": "Christian McCaffrey",
+   "how": "rec"
+  },
+  {
+   "game": "SF@NYG",
+   "q": 2,
+   "clock": "2:06",
+   "team": "NYG",
+   "player": "Devin Singletary",
+   "how": "rec"
+  },
+  {
+   "game": "SF@NYG",
+   "q": 2,
+   "clock": "0:08",
+   "team": "SF",
+   "player": "George Kittle",
+   "how": "rec"
+  },
+  {
+   "game": "SF@NYG",
+   "q": 4,
+   "clock": "8:09",
+   "team": "NYG",
+   "player": "Isaiah Likely",
+   "how": "rec"
+  },
+  {
+   "game": "SF@NYG",
+   "q": 4,
+   "clock": "3:39",
+   "team": "SF",
+   "player": "Keenan Allen",
+   "how": "rec"
+  },
+  {
+   "game": "LAC@TB",
+   "q": 2,
+   "clock": "0:35",
+   "team": "TB",
+   "player": "Bucky Irving",
+   "how": "rec"
+  },
+  {
+   "game": "LAC@TB",
+   "q": 4,
+   "clock": "6:50",
+   "team": "TB",
+   "player": "Baker Mayfield",
+   "how": "rush"
+  },
   {
    "game": "KC@LAR",
    "q": 2,
