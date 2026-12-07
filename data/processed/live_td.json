@@ -1,13 +1,10 @@
 {
- "pulled": "2026-12-06T23:21Z",
+ "pulled": "2026-12-07T03:46Z",
  "season": 2026,
  "week": 13,
  "source": "ESPN scoreboard + summary scoringPlays",
  "games": {
-  "MIA@DEN": "in",
-  "PHI@ARI": "in",
-  "CAR@MIN": "in",
-  "BUF@NE": "in",
+  "HOU@PIT": "in",
   "DET@ATL": "post",
   "JAX@CHI": "post",
   "CIN@CLE": "post",
@@ -15,26 +12,17 @@
   "GB@NO": "post",
   "SF@NYG": "post",
   "LAC@TB": "post",
-  "HOU@PIT": "pre",
+  "MIA@DEN": "post",
+  "PHI@ARI": "post",
+  "CAR@MIN": "post",
+  "BUF@NE": "post",
   "KC@LAR": "post",
   "DAL@SEA": "pre"
  },
  "scores": {
-  "MIA@DEN": [
-   3,
-   34
-  ],
-  "PHI@ARI": [
-   35,
-   27
-  ],
-  "CAR@MIN": [
-   3,
-   20
-  ],
-  "BUF@NE": [
+  "HOU@PIT": [
    10,
-   23
+   10
   ],
   "DET@ATL": [
    20,
@@ -64,9 +52,21 @@
    12,
    20
   ],
-  "HOU@PIT": [
-   0,
-   0
+  "MIA@DEN": [
+   10,
+   41
+  ],
+  "PHI@ARI": [
+   38,
+   39
+  ],
+  "CAR@MIN": [
+   17,
+   30
+  ],
+  "BUF@NE": [
+   24,
+   26
   ],
   "KC@LAR": [
    17,
@@ -79,139 +79,19 @@
  },
  "plays": [
   {
-   "game": "MIA@DEN",
+   "game": "HOU@PIT",
    "q": 2,
-   "clock": "11:14",
-   "team": "DEN",
-   "player": "Evan Engram",
-   "how": "rush"
-  },
-  {
-   "game": "MIA@DEN",
-   "q": 2,
-   "clock": "0:47",
-   "team": "DEN",
-   "player": "Pat Bryant",
+   "clock": "0:05",
+   "team": "PIT",
+   "player": "Pat Freiermuth",
    "how": "rec"
   },
   {
-   "game": "MIA@DEN",
+   "game": "HOU@PIT",
    "q": 3,
-   "clock": "12:17",
-   "team": "DEN",
-   "player": "Pat Bryant",
-   "how": "rec"
-  },
-  {
-   "game": "MIA@DEN",
-   "q": 3,
-   "clock": "5:32",
-   "team": "DEN",
-   "player": "RJ Harvey",
-   "how": "rec"
-  },
-  {
-   "game": "PHI@ARI",
-   "q": 1,
-   "clock": "8:05",
-   "team": "ARI",
-   "player": "Tyler Allgeier",
-   "how": "rush"
-  },
-  {
-   "game": "PHI@ARI",
-   "q": 1,
-   "clock": "4:52",
-   "team": "PHI",
-   "player": "DeVonta Smith",
-   "how": "rec"
-  },
-  {
-   "game": "PHI@ARI",
-   "q": 1,
-   "clock": "0:59",
-   "team": "ARI",
-   "player": "Trey McBride",
-   "how": "rec"
-  },
-  {
-   "game": "PHI@ARI",
-   "q": 2,
-   "clock": "10:45",
-   "team": "PHI",
-   "player": "Saquon Barkley",
-   "how": "rush"
-  },
-  {
-   "game": "PHI@ARI",
-   "q": 2,
-   "clock": "7:18",
-   "team": "PHI",
-   "player": "Saquon Barkley",
-   "how": "rush"
-  },
-  {
-   "game": "PHI@ARI",
-   "q": 2,
-   "clock": "5:57",
-   "team": "PHI",
-   "player": "Jalen Carter",
-   "how": "ret"
-  },
-  {
-   "game": "PHI@ARI",
-   "q": 3,
-   "clock": "4:57",
-   "team": "PHI",
-   "player": "Darius Cooper",
-   "how": "rec"
-  },
-  {
-   "game": "PHI@ARI",
-   "q": 3,
-   "clock": "1:41",
-   "team": "ARI",
-   "player": "Reggie Virgil",
-   "how": "rec"
-  },
-  {
-   "game": "CAR@MIN",
-   "q": 1,
-   "clock": "2:38",
-   "team": "MIN",
-   "player": "Justin Jefferson",
-   "how": "rec"
-  },
-  {
-   "game": "CAR@MIN",
-   "q": 2,
-   "clock": "12:09",
-   "team": "MIN",
-   "player": "Jordan Mason",
-   "how": "rush"
-  },
-  {
-   "game": "BUF@NE",
-   "q": 1,
-   "clock": "11:59",
-   "team": "NE",
-   "player": "Eli Raridon",
-   "how": "rec"
-  },
-  {
-   "game": "BUF@NE",
-   "q": 1,
-   "clock": "10:25",
-   "team": "BUF",
-   "player": "Khalil Shakir",
-   "how": "rec"
-  },
-  {
-   "game": "BUF@NE",
-   "q": 2,
-   "clock": "13:19",
-   "team": "NE",
-   "player": "Hunter Henry",
+   "clock": "8:46",
+   "team": "HOU",
+   "player": "Marlin Klein",
    "how": "rec"
   },
   {
@@ -452,6 +332,206 @@
    "clock": "6:50",
    "team": "TB",
    "player": "Baker Mayfield",
+   "how": "rush"
+  },
+  {
+   "game": "MIA@DEN",
+   "q": 2,
+   "clock": "11:14",
+   "team": "DEN",
+   "player": "Evan Engram",
+   "how": "rush"
+  },
+  {
+   "game": "MIA@DEN",
+   "q": 2,
+   "clock": "0:47",
+   "team": "DEN",
+   "player": "Pat Bryant",
+   "how": "rec"
+  },
+  {
+   "game": "MIA@DEN",
+   "q": 3,
+   "clock": "12:17",
+   "team": "DEN",
+   "player": "Pat Bryant",
+   "how": "rec"
+  },
+  {
+   "game": "MIA@DEN",
+   "q": 3,
+   "clock": "5:32",
+   "team": "DEN",
+   "player": "RJ Harvey",
+   "how": "rec"
+  },
+  {
+   "game": "MIA@DEN",
+   "q": 4,
+   "clock": "12:02",
+   "team": "DEN",
+   "player": "Jonah Coleman",
+   "how": "rush"
+  },
+  {
+   "game": "MIA@DEN",
+   "q": 4,
+   "clock": "7:50",
+   "team": "MIA",
+   "player": "Chris Bell",
+   "how": "rec"
+  },
+  {
+   "game": "PHI@ARI",
+   "q": 1,
+   "clock": "8:05",
+   "team": "ARI",
+   "player": "Tyler Allgeier",
+   "how": "rush"
+  },
+  {
+   "game": "PHI@ARI",
+   "q": 1,
+   "clock": "4:52",
+   "team": "PHI",
+   "player": "DeVonta Smith",
+   "how": "rec"
+  },
+  {
+   "game": "PHI@ARI",
+   "q": 1,
+   "clock": "0:59",
+   "team": "ARI",
+   "player": "Trey McBride",
+   "how": "rec"
+  },
+  {
+   "game": "PHI@ARI",
+   "q": 2,
+   "clock": "10:45",
+   "team": "PHI",
+   "player": "Saquon Barkley",
+   "how": "rush"
+  },
+  {
+   "game": "PHI@ARI",
+   "q": 2,
+   "clock": "7:18",
+   "team": "PHI",
+   "player": "Saquon Barkley",
+   "how": "rush"
+  },
+  {
+   "game": "PHI@ARI",
+   "q": 2,
+   "clock": "5:57",
+   "team": "PHI",
+   "player": "Jalen Carter",
+   "how": "ret"
+  },
+  {
+   "game": "PHI@ARI",
+   "q": 3,
+   "clock": "4:57",
+   "team": "PHI",
+   "player": "Darius Cooper",
+   "how": "rec"
+  },
+  {
+   "game": "PHI@ARI",
+   "q": 3,
+   "clock": "1:41",
+   "team": "ARI",
+   "player": "Reggie Virgil",
+   "how": "rec"
+  },
+  {
+   "game": "PHI@ARI",
+   "q": 4,
+   "clock": "3:29",
+   "team": "ARI",
+   "player": "Reggie Virgil",
+   "how": "rec"
+  },
+  {
+   "game": "CAR@MIN",
+   "q": 1,
+   "clock": "2:38",
+   "team": "MIN",
+   "player": "Justin Jefferson",
+   "how": "rec"
+  },
+  {
+   "game": "CAR@MIN",
+   "q": 2,
+   "clock": "12:09",
+   "team": "MIN",
+   "player": "Jordan Mason",
+   "how": "rush"
+  },
+  {
+   "game": "CAR@MIN",
+   "q": 3,
+   "clock": "2:38",
+   "team": "MIN",
+   "player": "Aaron Jones Sr.",
+   "how": "rec"
+  },
+  {
+   "game": "CAR@MIN",
+   "q": 4,
+   "clock": "13:29",
+   "team": "CAR",
+   "player": "Tetairoa McMillan",
+   "how": "rec"
+  },
+  {
+   "game": "CAR@MIN",
+   "q": 4,
+   "clock": "6:34",
+   "team": "CAR",
+   "player": "Darren Waller",
+   "how": "rec"
+  },
+  {
+   "game": "BUF@NE",
+   "q": 1,
+   "clock": "11:59",
+   "team": "NE",
+   "player": "Eli Raridon",
+   "how": "rec"
+  },
+  {
+   "game": "BUF@NE",
+   "q": 1,
+   "clock": "10:25",
+   "team": "BUF",
+   "player": "Khalil Shakir",
+   "how": "rec"
+  },
+  {
+   "game": "BUF@NE",
+   "q": 2,
+   "clock": "13:19",
+   "team": "NE",
+   "player": "Hunter Henry",
+   "how": "rec"
+  },
+  {
+   "game": "BUF@NE",
+   "q": 3,
+   "clock": "5:16",
+   "team": "BUF",
+   "player": "Dalton Kincaid",
+   "how": "rec"
+  },
+  {
+   "game": "BUF@NE",
+   "q": 4,
+   "clock": "11:27",
+   "team": "BUF",
+   "player": "James Cook III",
    "how": "rush"
   },
   {
