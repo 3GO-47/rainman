@@ -1,10 +1,11 @@
 {
- "pulled": "2026-12-07T03:46Z",
+ "pulled": "2026-12-07T05:21Z",
  "season": 2026,
  "week": 13,
  "source": "ESPN scoreboard + summary scoringPlays",
  "games": {
-  "HOU@PIT": "in",
+  "DAL@SEA": "pre",
+  "KC@LAR": "post",
   "DET@ATL": "post",
   "JAX@CHI": "post",
   "CIN@CLE": "post",
@@ -16,12 +17,15 @@
   "PHI@ARI": "post",
   "CAR@MIN": "post",
   "BUF@NE": "post",
-  "KC@LAR": "post",
-  "DAL@SEA": "pre"
+  "HOU@PIT": "post"
  },
  "scores": {
-  "HOU@PIT": [
-   10,
+  "DAL@SEA": [
+   0,
+   0
+  ],
+  "KC@LAR": [
+   17,
    10
   ],
   "DET@ATL": [
@@ -68,31 +72,27 @@
    24,
    26
   ],
-  "KC@LAR": [
-   17,
-   10
-  ],
-  "DAL@SEA": [
-   0,
-   0
+  "HOU@PIT": [
+   10,
+   13
   ]
  },
  "plays": [
   {
-   "game": "HOU@PIT",
+   "game": "KC@LAR",
    "q": 2,
-   "clock": "0:05",
-   "team": "PIT",
-   "player": "Pat Freiermuth",
+   "clock": "8:36",
+   "team": "LAR",
+   "player": "Max Klare",
    "how": "rec"
   },
   {
-   "game": "HOU@PIT",
-   "q": 3,
-   "clock": "8:46",
-   "team": "HOU",
-   "player": "Marlin Klein",
-   "how": "rec"
+   "game": "KC@LAR",
+   "q": 4,
+   "clock": "10:55",
+   "team": "KC",
+   "player": "Kenneth Walker III",
+   "how": "rush"
   },
   {
    "game": "DET@ATL",
@@ -535,20 +535,20 @@
    "how": "rush"
   },
   {
-   "game": "KC@LAR",
+   "game": "HOU@PIT",
    "q": 2,
-   "clock": "8:36",
-   "team": "LAR",
-   "player": "Max Klare",
+   "clock": "0:05",
+   "team": "PIT",
+   "player": "Pat Freiermuth",
    "how": "rec"
   },
   {
-   "game": "KC@LAR",
-   "q": 4,
-   "clock": "10:55",
-   "team": "KC",
-   "player": "Kenneth Walker III",
-   "how": "rush"
+   "game": "HOU@PIT",
+   "q": 3,
+   "clock": "8:46",
+   "team": "HOU",
+   "player": "Marlin Klein",
+   "how": "rec"
   }
  ]
 }
