@@ -1,10 +1,9 @@
 {
- "pulled": "2026-12-07T23:46Z",
+ "pulled": "2026-12-08T05:21Z",
  "season": 2026,
  "week": 13,
  "source": "ESPN scoreboard + summary scoringPlays",
  "games": {
-  "DAL@SEA": "pre",
   "KC@LAR": "post",
   "DET@ATL": "post",
   "JAX@CHI": "post",
@@ -17,13 +16,10 @@
   "PHI@ARI": "post",
   "CAR@MIN": "post",
   "BUF@NE": "post",
-  "HOU@PIT": "post"
+  "HOU@PIT": "post",
+  "DAL@SEA": "post"
  },
  "scores": {
-  "DAL@SEA": [
-   0,
-   0
-  ],
   "KC@LAR": [
    17,
    10
@@ -75,6 +71,10 @@
   "HOU@PIT": [
    10,
    13
+  ],
+  "DAL@SEA": [
+   10,
+   36
   ]
  },
  "plays": [
@@ -549,6 +549,46 @@
    "team": "HOU",
    "player": "Marlin Klein",
    "how": "rec"
+  },
+  {
+   "game": "DAL@SEA",
+   "q": 1,
+   "clock": "13:32",
+   "team": "DAL",
+   "player": "CeeDee Lamb",
+   "how": "rec"
+  },
+  {
+   "game": "DAL@SEA",
+   "q": 1,
+   "clock": "10:28",
+   "team": "SEA",
+   "player": "Zach Charbonnet",
+   "how": "rush"
+  },
+  {
+   "game": "DAL@SEA",
+   "q": 1,
+   "clock": "0:06",
+   "team": "SEA",
+   "player": "AJ Barner",
+   "how": "rush"
+  },
+  {
+   "game": "DAL@SEA",
+   "q": 2,
+   "clock": "10:12",
+   "team": "SEA",
+   "player": "Zach Charbonnet",
+   "how": "rush"
+  },
+  {
+   "game": "DAL@SEA",
+   "q": 2,
+   "clock": "4:09",
+   "team": "SEA",
+   "player": "AJ Barner",
+   "how": "rush"
   }
  ]
 }
