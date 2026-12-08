@@ -1,10 +1,10 @@
 eid,date,day,away,home,venue,tv,odds,ou,away_rec,home_rec,neutral,note,stype,model_margin,model_total,p_home,home_line,imp_home,home_implied,away_implied
-401937104,2026-12-08T00:30Z,2026-12-07,CHA,TOR,Scotiabank Arena,NBA League Pass,,,5-16,9-13,False,,reg,7.72,221.1,0.74,,,114.4,106.7
-401937103,2026-12-08T00Z,2026-12-07,MIA,IND,Gainbridge Fieldhouse,"NBCSN,Peacock,DAZN IND",,,14-8,9-14,False,,reg,-3.71,233.2,0.379,,,114.7,118.5
-401937105,2026-12-08T01Z,2026-12-07,BKN,CHI,United Center,DAZN (YES),,,7-15,8-14,False,,reg,5.49,231.8,0.676,,,118.7,113.2
-401937106,2026-12-08T01Z,2026-12-07,GS,NO,Smoothie King Center,"GCSEN,Pelicans.com",,,12-10,7-17,False,,reg,-2.62,230.1,0.414,,,113.7,116.4
-401937079,2026-12-09T00Z,2026-12-08,BOS,ATL,State Farm Arena,Prime Video,BOS -5.5,216.5,15-8,14-8,False,NBA Cup - Semifinals,reg,-2.91,222.7,0.404,5.5,,109.9,112.8
-401937080,2026-12-09T02:30Z,2026-12-08,SA,MEM,FedExForum,Prime Video,SA -8.5,219.5,19-5,16-8,False,NBA Cup - Semifinals,reg,-4.21,227.1,0.363,8.5,,111.4,115.7
+401937103,2026-12-08T00:00Z,2026-12-07,MIA,IND,Gainbridge Fieldhouse,NBCSN,,,,,False,,reg,-3.71,233.2,0.379,,,114.7,118.5
+401937104,2026-12-08T00:30Z,2026-12-07,CHA,TOR,Scotiabank Arena,NBA League Pass,,,,,False,,reg,7.72,221.1,0.74,,,114.4,106.7
+401937105,2026-12-08T01:00Z,2026-12-07,BKN,CHI,United Center,DAZN (YES),,,,,False,,reg,5.49,231.8,0.676,,,118.7,113.2
+401937106,2026-12-08T01:00Z,2026-12-07,GS,NO,Smoothie King Center,GCSEN,,,,,False,,reg,-2.62,230.1,0.414,,,113.7,116.4
+401937079,2026-12-09T00Z,2026-12-08,BOS,ATL,State Farm Arena,Prime Video,BOS -5.5,217.5,15-8,14-8,False,NBA Cup - Semifinals,reg,-2.91,222.7,0.404,5.5,,109.9,112.8
+401937080,2026-12-09T02:30Z,2026-12-08,SA,MEM,FedExForum,Prime Video,SA -9.5,217.5,19-5,16-8,False,NBA Cup - Semifinals,reg,-4.21,227.1,0.363,9.5,,111.4,115.7
 401937110,2026-12-11T00:30Z,2026-12-10,NO,BKN,Barclays Center,"DAZN (YES),GCSEN,Pelicans.com",,,7-17,7-15,False,,reg,-0.0,230.8,0.5,,,115.4,115.4
 401937111,2026-12-11T00:30Z,2026-12-10,CLE,MIA,Kaseya Center,DAZN CLE,,,10-13,14-8,False,,reg,3.75,235.2,0.623,,,119.5,115.7
 401937107,2026-12-11T00Z,2026-12-10,NY,CHA,Spectrum Center,,,,12-11,5-16,False,,reg,-5.95,218.2,0.31,,,106.1,112.1
@@ -44,8 +44,8 @@ eid,date,day,away,home,venue,tv,odds,ou,away_rec,home_rec,neutral,note,stype,mod
 401910112,2026-12-15T02Z,2026-12-14,ATL,PHX,Mortgage Matchup Center,"Suns Live,Arizona's Family 3TV",,,14-8,10-12,False,,reg,-1.05,227.1,0.465,,,113.0,114.1
 401910113,2026-12-15T02Z,2026-12-14,MIN,UTAH,Delta Center,"KJZZ-TV,Jazz+,DAZN MIN",,,18-6,6-18,False,,reg,-10.76,227.9,0.185,,,108.6,119.3
 401910114,2026-12-15T03Z,2026-12-14,NO,LAL,crypto.com Arena,"NBA TV,Spectrum Sports Net,Spectrum Sports Net +,GCSEN,Pelicans.com",,,7-17,18-5,False,,reg,12.52,232.0,0.852,,,122.3,109.8
-401910115,2026-12-16T01:00Z,2026-12-15,SA,CLE,Rocket Arena,NBC,,,,,False,,reg,-6.59,229.6,0.291,,,111.5,118.1
-401910116,2026-12-16T04:00Z,2026-12-15,DEN,POR,Moda Center,NBC,,,,,False,,reg,4.58,228.9,0.649,,,116.8,112.2
+401910115,2026-12-16T01Z,2026-12-15,SA,CLE,Rocket Arena,NBC,,,19-5,10-13,False,,reg,-6.59,229.6,0.291,,,111.5,118.1
+401910116,2026-12-16T04Z,2026-12-15,DEN,POR,Moda Center,NBC,,,12-9,15-8,False,,reg,4.58,228.9,0.649,,,116.8,112.2
 401910117,2026-12-17T00:00Z,2026-12-16,WSH,BOS,TD Garden,ESPN,,,,,False,,reg,18.67,223.4,0.94,,,121.0,102.4
 401910118,2026-12-17T00:00Z,2026-12-16,LAC,CHA,Spectrum Center,ClipperVision,,,,,False,,reg,2.06,221.2,0.568,,,111.6,109.6
 401910119,2026-12-17T00:00Z,2026-12-16,PHX,DET,Little Caesars Arena,Suns Live,,,,,False,,reg,9.19,222.5,0.778,,,115.9,106.7
@@ -98,3 +98,6 @@ eid,date,day,away,home,venue,tv,odds,ou,away_rec,home_rec,neutral,note,stype,mod
 401910166,2026-12-22T01:00Z,2026-12-21,MIL,SA,Frost Bank Center,DAZN SAS,,,,,False,,reg,20.47,227.7,0.956,,,124.1,103.6
 401910167,2026-12-22T03:00Z,2026-12-21,IND,LAL,crypto.com Arena,NBA TV,,,,,False,,reg,11.09,228.9,0.822,,,120.0,108.9
 401910168,2026-12-22T03:30Z,2026-12-21,DEN,LAC,Intuit Dome,ClipperVision,,,,,False,,reg,-2.09,228.3,0.431,,,113.1,115.2
+401910169,2026-12-23T00:00Z,2026-12-22,TOR,WSH,Capital One Arena,MNMT,,,,,False,,reg,-7.09,227.4,0.277,,,110.2,117.3
+401910170,2026-12-23T01:00Z,2026-12-22,DET,OKC,Paycom Center,NBC,,,,,False,,reg,1.37,222.1,0.546,,,111.7,110.4
+401910171,2026-12-23T03:30Z,2026-12-22,DAL,GS,Chase Center,NBC,,,,,False,,reg,4.06,226.4,0.633,,,115.2,111.2
