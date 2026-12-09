@@ -30,23 +30,23 @@ should show — but it is one week. The model leaned Under on 91 of 118 lines an
 Result for the wk 5 lines: 34 Over / 36 Under (wk 4: 27 Over / 91 Under), 9 plays.
 
 <!-- props:start -->
-## Player props — walk-forward backtest (2026-12-07)
+## Player props — walk-forward backtest (2026-12-09)
 Skill = 1 − MSE / MSE(slot-mean) for yardage/count markets; anytime TD = 1 − logloss / logloss(slot-mean rate).
 Targets: every QB/RB/WR/TE game with ≥2 prior games, 2025 wk 3 → latest 2026 week; projections use only earlier data.
 "form + matchup + game" adds the opponent-adjusted defense effect (β) and the market-implied team total (γ).
 
 | market | games | player form only | form + matchup + game | tuned |
 |---|---|---|---|---|
-| pass_yds | 995 | +6.44% | +11.42% | H=4 K=6 role-w=0.5 β=1.0 γ=0.5 |
-| pass_td | 995 | +2.68% | +7.51% | H=4 K=6 role-w=0.5 β=0.0 γ=1.0 |
-| pass_att | 995 | +5.85% | +6.34% | H=4 K=3 role-w=0.25 β=0.5 γ=0.0 |
-| completions | 995 | +7.29% | +8.71% | H=8 K=3 role-w=0.25 β=1.0 γ=0.0 |
-| interceptions | 995 | -1.34% | -1.39% | H=4 K=6 role-w=1 β=0.0 γ=0.0 |
-| rush_yds | 6347 | +13.35% | +13.68% | H=8 K=3 role-w=0.25 β=0.5 γ=0.5 |
-| rush_att | 3115 | +19.30% | +19.33% | H=4 K=1.5 role-w=0.25 β=0.0 γ=0.0 |
-| receptions | 7094 | +13.03% | +13.31% | H=8 K=3 role-w=0.5 β=0.5 γ=0.0 |
-| rec_yds | 7094 | +9.09% | +10.22% | H=16 K=6 role-w=0.25 β=0.5 γ=0.5 |
-| rush_rec_yds | 2120 | +14.61% | +15.33% | H=8 K=3 role-w=0.25 β=0.0 γ=0.5 |
-| pass_rush_yds | 995 | +5.27% | +10.56% | H=4 K=6 role-w=0.25 β=1.0 γ=0.5 |
-| anytime_td | 8089 | +1.66% | +2.37% | H=8 K=6 role-w=0.25 β=0.0 γ=1.0 c=1.0 |
+| pass_yds | 997 | +6.39% | +11.27% | H=4 K=6 role-w=0.5 β=1.0 γ=0.5 |
+| pass_td | 997 | +2.61% | +7.35% | H=4 K=6 role-w=0.5 β=0.0 γ=1.0 |
+| pass_att | 997 | +5.77% | +6.28% | H=4 K=3 role-w=0.25 β=0.5 γ=0.0 |
+| completions | 997 | +7.23% | +8.67% | H=8 K=3 role-w=0.25 β=1.0 γ=0.0 |
+| interceptions | 997 | -1.43% | -1.48% | H=4 K=6 role-w=1 β=0.0 γ=0.0 |
+| rush_yds | 6361 | +13.33% | +13.71% | H=8 K=3 role-w=0.25 β=0.5 γ=0.5 |
+| rush_att | 3123 | +19.31% | +19.34% | H=4 K=1.5 role-w=0.25 β=0.0 γ=0.0 |
+| receptions | 7109 | +12.96% | +13.25% | H=8 K=3 role-w=0.5 β=0.5 γ=0.0 |
+| rec_yds | 7109 | +9.02% | +10.10% | H=16 K=6 role-w=0.25 β=0.5 γ=0.5 |
+| rush_rec_yds | 2126 | +14.59% | +15.35% | H=8 K=3 role-w=0.25 β=0.0 γ=0.5 |
+| pass_rush_yds | 997 | +5.24% | +10.42% | H=4 K=6 role-w=0.25 β=1.0 γ=0.5 |
+| anytime_td | 8106 | +1.64% | +2.35% | H=8 K=6 role-w=0.25 β=0.0 γ=1.0 c=1.0 |
 <!-- props:end -->
