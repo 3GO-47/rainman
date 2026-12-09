@@ -22,7 +22,7 @@ Ke'Shawn Williams,ARI,WR4+,1,WR1,2,2,,0,0.0,0.0,0,Ke'Shawn Williams
 Jalen Brooks,ARI,WR4+,1,WR1,3,3,,-1,0.0,4.2,4,Jalen Brooks
 Michael Wilson,ARI,WR4+,1,WR2,2,2,,-1,0.0,9.8,9,Michael Wilson
 Kendrick Bourne,ARI,WR4+,1,WR3,2,2,,-1,0.0,5.4,7,Kendrick Bourne
-Andy Dalton,ATL,QB1,1,QB,1,2,promoted — Jr. out,0,20.0,40.0,1,Andy Dalton
+Andy Dalton,ATL,QB1,1,QB,1,0,,0,20.0,40.0,1,Andy Dalton
 Jack Strand,ATL,QB2,1,QB,2,3,promoted — Jr. out,0,0.0,15.0,1,Jack Strand
 Michael Penix Jr.,ATL,QB3,-1,QB,3,1,,-1,11.0,26.4,10,Michael Penix
 Bijan Robinson,ATL,RB1,1,RB,1,1,,0,27.5,23.8,12,Bijan Robinson
@@ -152,23 +152,23 @@ Dillon Bell,CLE,WR4+,1,WR1,3,3,,0,0.0,0.0,0,David Bell
 Malachi Corley,CLE,WR4+,0,WR2,2,2,,0,0.0,2.0,2,Malachi Corley
 Jimmy Horn Jr.,CLE,WR4+,1,WR2,3,3,,0,0.0,0.0,0,Jimmy Horn Jr.
 Isaiah Bond,CLE,WR4+,1,WR3,2,2,,0,0.0,3.0,3,Isaiah Bond
-Dak Prescott,DAL,QB1,1,QB,1,1,,0,30.5,37.3,12,Dak Prescott
-Sam Howell,DAL,QB2,1,QB,2,2,,0,0.0,0.0,0,Sam Howell
-Javonte Williams,DAL,RB1,0,RB,1,1,,1,26.5,21.1,12,Javonte Williams
+Dak Prescott,DAL,QB1,1,QB,1,1,,-1,26.0,36.3,13,Dak Prescott
+Sam Howell,DAL,QB2,1,QB,2,2,,0,1.5,3.0,1,Sam Howell
+Javonte Williams,DAL,RB1,0,RB,1,1,,0,24.5,20.8,13,Javonte Williams
 Tyler Goodson,DAL,RB2,1,RB,2,2,,-1,0.0,8.0,6,Tyler Goodson
 Malik Davis,DAL,RB3,1,RB,3,3,,0,0.0,0.0,0,Malik Davis
-Hunter Luepke,DAL,FB1,1,FB,1,1,,0,0.5,1.4,8,Hunter Luepke
-Brevyn Spann-Ford,DAL,TE1,1,TE,1,2,promoted — Ferguson out,0,1.5,2.5,11,Brevyn Spann-Ford
-Luke Schoonmaker,DAL,TE2,1,TE,2,3,promoted — Ferguson out,0,0.5,1.2,5,Luke Schoonmaker
-James Mitchell,DAL,TE3,1,TE,3,4,promoted — Ferguson out,0,1.0,2.0,1,James Mitchell
+Hunter Luepke,DAL,FB1,1,FB,1,1,,0,1.0,1.3,9,Hunter Luepke
+Brevyn Spann-Ford,DAL,TE1,1,TE,1,2,promoted — Ferguson out,0,2.0,2.5,12,Brevyn Spann-Ford
+Luke Schoonmaker,DAL,TE2,1,TE,2,3,promoted — Ferguson out,0,0.5,1.2,6,Luke Schoonmaker
+James Mitchell,DAL,TE3,1,TE,3,4,promoted — Ferguson out,0,0.0,2.0,1,James Mitchell
 Princeton Fant,DAL,TE4,1,TE,4,5,promoted — Ferguson out,0,0.0,0.0,0,Princeton Fant
 Jake Ferguson,DAL,TE5,-1,TE,5,1,,0,0.0,3.4,8,Jake Ferguson
-CeeDee Lamb,DAL,WR1,0,WR1,1,1,,0,11.0,11.9,12,CeeDee Lamb
-George Pickens,DAL,WR2,1,WR2,1,1,,0,9.5,9.0,11,George Pickens
-Ryan Flournoy,DAL,WR3,1,WR3,1,1,,-1,0.5,5.0,11,Ryan Flournoy
-KaVontae Turpin,DAL,WR4+,-1,WR1,2,2,,0,2.0,2.0,7,KaVontae Turpin
+CeeDee Lamb,DAL,WR1,0,WR1,1,1,,0,9.5,11.7,13,CeeDee Lamb
+George Pickens,DAL,WR2,1,WR2,1,1,,0,7.0,8.7,12,George Pickens
+Ryan Flournoy,DAL,WR3,1,WR3,1,1,,-1,2.5,5.0,12,Ryan Flournoy
+KaVontae Turpin,DAL,WR4+,-1,WR1,2,2,,0,1.5,2.0,7,KaVontae Turpin
 Jonathan Mingo,DAL,WR4+,-1,WR2,2,2,,0,0.0,2.2,5,Jonathan Mingo
-Camden Brown,DAL,WR4+,1,WR3,2,2,,0,0.5,1.0,1,Camden Brown
+Camden Brown,DAL,WR4+,1,WR3,2,2,,0,1.0,1.0,2,Camden Brown
 Bo Nix,DEN,QB1,1,QB,1,1,,0,33.5,32.4,12,Bo Nix
 Jarrett Stidham,DEN,QB2,1,QB,2,2,,0,1.0,2.0,1,Jarrett Stidham
 Sam Ehlinger,DEN,QB3,1,QB,3,3,,0,0.0,0.0,0,Sam Ehlinger
@@ -513,24 +513,24 @@ Ben Skowronek,PIT,WR4+,-1,WR1,3,3,,0,0.0,1.2,4,Ben Skowronek
 Roman Wilson,PIT,WR4+,1,WR2,2,2,,-1,1.0,4.1,8,Roman Wilson
 Cole Burgess,PIT,WR4+,-1,WR2,3,3,,0,0.0,0.0,0,Cole Burgess
 Kaden Wetjen,PIT,WR4+,1,WR3,2,2,,0,0.0,0.0,0,Kaden Wetjen
-Sam Darnold,SEA,QB1,1,QB,1,1,,-1,13.5,29.8,8,Sam Darnold
+Sam Darnold,SEA,QB1,1,QB,1,1,,-1,20.5,28.0,9,Sam Darnold
 Jalen Milroe,SEA,QB2,1,QB,2,2,,0,0.0,0.0,0,Jalen Milroe
 Nick Mullens,SEA,QB3,1,QB,3,3,,0,0.0,0.0,0,Nick Mullens
-Drew Lock,SEA,QB4,-1,QB,4,4,,-1,8.5,23.2,4,Drew Lock
-Zach Charbonnet,SEA,RB1,1,RB,1,1,,0,19.0,16.5,4,Zach Charbonnet
-Emanuel Wilson,SEA,RB2,1,RB,2,2,,-1,0.0,17.1,7,Emanuel Wilson
-Velus Jones Jr.,SEA,RB3,1,RB,3,3,,-1,0.0,5.0,2,Velus Jones Jr.
+Drew Lock,SEA,QB4,-1,QB,4,4,,-1,0.0,23.2,4,Drew Lock
+Zach Charbonnet,SEA,RB1,1,RB,1,1,,0,21.5,18.2,5,Zach Charbonnet
+Emanuel Wilson,SEA,RB2,1,RB,2,2,,-1,7.5,16.9,8,Emanuel Wilson
+Velus Jones Jr.,SEA,RB3,1,RB,3,3,,0,0.5,3.7,3,Velus Jones Jr.
 George Holani,SEA,RB4,-1,RB,4,4,,-1,0.0,6.5,8,George Holani
-Jadarian Price,SEA,RB5,-1,RB,5,5,,0,9.5,11.6,7,Jadarian Price
+Jadarian Price,SEA,RB5,-1,RB,5,5,,-1,4.5,11.6,7,Jadarian Price
 Brady Russell,SEA,FB1,1,FB,1,1,,0,0.0,1.5,2,Brady Russell
 Robbie Ouzts,SEA,FB2,-1,FB,2,2,,0,0.0,0.0,0,Robbie Ouzts
-AJ Barner,SEA,TE1,1,TE,1,1,,0,4.5,4.3,11,AJ Barner
+AJ Barner,SEA,TE1,1,TE,1,1,,0,4.0,4.1,12,AJ Barner
 Nick Kallerup,SEA,TE2,1,TE,2,2,,0,0.0,0.0,0,Nick Kallerup
 Eric Saubert,SEA,TE3,1,TE,3,3,,0,0.0,1.2,5,Eric Saubert
 Elijah Arroyo,SEA,TE4,-1,TE,4,4,,0,0.0,1.0,2,Elijah Arroyo
-Jaxon Smith-Njigba,SEA,WR1,1,WR1,1,1,,0,9.0,10.6,11,Jaxon Smith-Njigba
-Rashid Shaheed,SEA,WR2,1,WR2,1,1,,0,1.5,3.7,9,Rashid Shaheed
-Cooper Kupp,SEA,WR3,1,WR3,1,1,,0,3.0,3.6,11,Cooper Kupp
+Jaxon Smith-Njigba,SEA,WR1,1,WR1,1,1,,-1,5.5,10.0,12,Jaxon Smith-Njigba
+Rashid Shaheed,SEA,WR2,1,WR2,1,1,,0,2.0,3.6,10,Rashid Shaheed
+Cooper Kupp,SEA,WR3,1,WR3,1,1,,0,3.0,3.4,12,Cooper Kupp
 Tory Horton,SEA,WR4+,1,WR1,2,2,,0,0.0,3.2,6,Tory Horton
 Irv Charles,SEA,WR4+,1,WR2,2,2,,0,0.0,0.0,0,Irv Charles
 Jake Bobo,SEA,WR4+,-1,WR3,2,2,,0,0.0,0.0,0,Jake Bobo
