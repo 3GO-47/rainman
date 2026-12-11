@@ -1,57 +1,57 @@
 {
- "built": "2026-12-10",
- "rows": 5314,
+ "built": "2026-12-11",
+ "rows": 5327,
  "coverage": {
   "psi": 1.0,
   "td": 1.0,
   "sch": 1.0,
   "h2h": 0.463,
-  "atd": 1.0,
+  "atd": 0.998,
   "env": 1.0,
-  "form": 0.906
+  "form": 0.907
  },
  "single": {
   "psi": {
-   "rho": 0.0517,
-   "n": 5314,
+   "rho": 0.0519,
+   "n": 5327,
    "lift": 0.107,
-   "rho_td": 0.0231
+   "rho_td": 0.0236
   },
   "td": {
-   "rho": 0.0447,
-   "n": 5314,
-   "lift": 0.078,
-   "rho_td": 0.0216
+   "rho": 0.0451,
+   "n": 5327,
+   "lift": 0.079,
+   "rho_td": 0.022
   },
   "sch": {
-   "rho": 0.0401,
-   "n": 5314,
+   "rho": 0.0399,
+   "n": 5327,
    "lift": 0.08,
-   "rho_td": -0.0273
+   "rho_td": -0.0272
   },
   "h2h": {
-   "rho": -0.0051,
-   "n": 2462,
-   "lift": 0.002,
-   "rho_td": -0.0396
+   "rho": -0.0042,
+   "n": 2466,
+   "lift": 0.004,
+   "rho_td": -0.0384
   },
   "atd": {
    "rho": 0.0479,
    "n": 5314,
    "lift": -0.031,
-   "rho_td": 0.2212
+   "rho_td": 0.2211
   },
   "env": {
-   "rho": 0.0481,
-   "n": 5314,
-   "lift": 0.019,
-   "rho_td": 0.1178
+   "rho": 0.0484,
+   "n": 5327,
+   "lift": 0.017,
+   "rho_td": 0.1179
   },
   "form": {
-   "rho": 0.0376,
-   "n": 4817,
-   "lift": 0.063,
-   "rho_td": -0.0134
+   "rho": 0.0372,
+   "n": 4830,
+   "lift": 0.062,
+   "rho_td": -0.0133
   }
  },
  "variants": [
@@ -70,44 +70,44 @@
     "cov": true,
     "agree": true
    },
-   "n": 5314,
-   "rho": 0.0638,
-   "lift": 0.094,
-   "top3": 1.066,
-   "bot3": 0.972,
-   "over_top3": 0.45,
-   "over_bot3": 0.394,
-   "dec_top": 1.128,
-   "dec_bot": 0.918,
-   "over_dec_top": 0.47
+   "n": 5327,
+   "rho": 0.0643,
+   "lift": 0.095,
+   "top3": 1.067,
+   "bot3": 0.971,
+   "over_top3": 0.451,
+   "over_bot3": 0.392,
+   "dec_top": 1.126,
+   "dec_bot": 0.905,
+   "over_dec_top": 0.469
   },
   {
    "name": "v41 lift weights (+ENV +FORM)",
    "note": "weights from signals.json lift; ENV there was EPA-based, here it is the implied total",
    "weights": {
-    "psi": 0.116,
-    "td": 0.131,
-    "sch": 0.097,
-    "env": 0.334,
+    "psi": 0.117,
+    "td": 0.132,
+    "sch": 0.096,
+    "env": 0.335,
     "form": 0.07,
-    "h2h": 0.084,
-    "atd": 0.168
+    "h2h": 0.083,
+    "atd": 0.167
    },
    "cfg": {
     "gamma": 1.0,
     "cov": true,
     "agree": true
    },
-   "n": 5314,
-   "rho": 0.0758,
-   "lift": 0.081,
-   "top3": 1.067,
-   "bot3": 0.986,
-   "over_top3": 0.462,
-   "over_bot3": 0.392,
-   "dec_top": 1.048,
-   "dec_bot": 0.938,
-   "over_dec_top": 0.453
+   "n": 5327,
+   "rho": 0.0762,
+   "lift": 0.083,
+   "top3": 1.068,
+   "bot3": 0.985,
+   "over_top3": 0.463,
+   "over_bot3": 0.391,
+   "dec_top": 1.046,
+   "dec_bot": 0.932,
+   "over_dec_top": 0.452
   },
   {
    "name": "equal weights, 7 signals",
@@ -126,16 +126,16 @@
     "cov": true,
     "agree": true
    },
-   "n": 5314,
-   "rho": 0.0826,
-   "lift": 0.124,
+   "n": 5327,
+   "rho": 0.0831,
+   "lift": 0.125,
    "top3": 1.082,
-   "bot3": 0.958,
-   "over_top3": 0.458,
+   "bot3": 0.957,
+   "over_top3": 0.459,
    "over_bot3": 0.387,
-   "dec_top": 1.07,
-   "dec_bot": 0.898,
-   "over_dec_top": 0.461
+   "dec_top": 1.068,
+   "dec_bot": 0.894,
+   "over_dec_top": 0.46
   },
   {
    "name": "equal \u00b7 no shrink terms",
@@ -154,168 +154,168 @@
     "cov": false,
     "agree": false
    },
-   "n": 5314,
-   "rho": 0.0825,
-   "lift": 0.125,
-   "top3": 1.084,
-   "bot3": 0.959,
+   "n": 5327,
+   "rho": 0.0831,
+   "lift": 0.127,
+   "top3": 1.083,
+   "bot3": 0.956,
    "over_top3": 0.459,
-   "over_bot3": 0.388,
-   "dec_top": 1.051,
-   "dec_bot": 0.896,
-   "over_dec_top": 0.453
+   "over_bot3": 0.386,
+   "dec_top": 1.049,
+   "dec_bot": 0.894,
+   "over_dec_top": 0.454
   },
   {
    "name": "NNLS \u00b7 base \u00b7 walk-forward",
    "note": "weights refit before every test week from earlier weeks only",
    "weights": {
-    "psi": 0.379,
-    "td": 0.033,
-    "sch": 0.212,
-    "h2h": 0.049,
+    "psi": 0.331,
+    "td": 0.059,
+    "sch": 0.205,
+    "h2h": 0.061,
     "atd": 0.0,
-    "env": 0.067,
-    "form": 0.26
+    "env": 0.074,
+    "form": 0.269
    },
    "cfg": {
     "gamma": 1.0,
     "cov": true,
     "agree": true
    },
-   "n": 3682,
-   "rho": 0.0688,
-   "lift": 0.116,
-   "top3": 1.098,
-   "bot3": 0.983,
-   "over_top3": 0.454,
-   "over_bot3": 0.413,
-   "dec_top": 1.179,
-   "dec_bot": 0.901,
-   "over_dec_top": 0.474
+   "n": 3695,
+   "rho": 0.0691,
+   "lift": 0.115,
+   "top3": 1.097,
+   "bot3": 0.982,
+   "over_top3": 0.455,
+   "over_bot3": 0.412,
+   "dec_top": 1.176,
+   "dec_bot": 0.899,
+   "over_dec_top": 0.473
   },
   {
    "name": "NNLS \u00b7 no agree \u00b7 walk-forward",
    "note": "weights refit before every test week from earlier weeks only",
    "weights": {
-    "psi": 0.379,
-    "td": 0.033,
-    "sch": 0.212,
-    "h2h": 0.049,
+    "psi": 0.331,
+    "td": 0.059,
+    "sch": 0.205,
+    "h2h": 0.061,
     "atd": 0.0,
-    "env": 0.067,
-    "form": 0.26
+    "env": 0.074,
+    "form": 0.269
    },
    "cfg": {
     "gamma": 1,
     "cov": true,
     "agree": false
    },
-   "n": 3682,
-   "rho": 0.0684,
-   "lift": 0.114,
-   "top3": 1.1,
-   "bot3": 0.986,
+   "n": 3695,
+   "rho": 0.0687,
+   "lift": 0.115,
+   "top3": 1.101,
+   "bot3": 0.985,
    "over_top3": 0.455,
    "over_bot3": 0.415,
-   "dec_top": 1.163,
-   "dec_bot": 0.926,
-   "over_dec_top": 0.461
+   "dec_top": 1.16,
+   "dec_bot": 0.925,
+   "over_dec_top": 0.459
   },
   {
    "name": "NNLS \u00b7 no cov \u00b7 walk-forward",
    "note": "weights refit before every test week from earlier weeks only",
    "weights": {
-    "psi": 0.379,
-    "td": 0.033,
-    "sch": 0.212,
-    "h2h": 0.049,
+    "psi": 0.331,
+    "td": 0.059,
+    "sch": 0.205,
+    "h2h": 0.061,
     "atd": 0.0,
-    "env": 0.067,
-    "form": 0.26
+    "env": 0.074,
+    "form": 0.269
    },
    "cfg": {
     "gamma": 1,
     "cov": false,
     "agree": true
    },
-   "n": 3682,
-   "rho": 0.0687,
-   "lift": 0.115,
-   "top3": 1.1,
-   "bot3": 0.986,
-   "over_top3": 0.457,
-   "over_bot3": 0.413,
-   "dec_top": 1.18,
+   "n": 3695,
+   "rho": 0.069,
+   "lift": 0.114,
+   "top3": 1.099,
+   "bot3": 0.985,
+   "over_top3": 0.456,
+   "over_bot3": 0.412,
+   "dec_top": 1.177,
    "dec_bot": 0.928,
-   "over_dec_top": 0.466
+   "over_dec_top": 0.465
   },
   {
    "name": "NNLS \u00b7 gamma 1.5 \u00b7 walk-forward",
    "note": "weights refit before every test week from earlier weeks only",
    "weights": {
-    "psi": 0.379,
-    "td": 0.033,
-    "sch": 0.212,
-    "h2h": 0.049,
+    "psi": 0.331,
+    "td": 0.059,
+    "sch": 0.205,
+    "h2h": 0.061,
     "atd": 0.0,
-    "env": 0.067,
-    "form": 0.26
+    "env": 0.074,
+    "form": 0.269
    },
    "cfg": {
     "gamma": 1.5,
     "cov": true,
     "agree": true
    },
-   "n": 3682,
-   "rho": 0.0721,
-   "lift": 0.132,
-   "top3": 1.11,
-   "bot3": 0.978,
-   "over_top3": 0.464,
+   "n": 3695,
+   "rho": 0.0723,
+   "lift": 0.133,
+   "top3": 1.111,
+   "bot3": 0.977,
+   "over_top3": 0.465,
    "over_bot3": 0.41,
-   "dec_top": 1.189,
-   "dec_bot": 0.912,
-   "over_dec_top": 0.477
+   "dec_top": 1.186,
+   "dec_bot": 0.907,
+   "over_dec_top": 0.476
   },
   {
    "name": "NNLS \u00b7 gamma 2 \u00b7 walk-forward",
    "note": "weights refit before every test week from earlier weeks only",
    "weights": {
-    "psi": 0.379,
-    "td": 0.033,
-    "sch": 0.212,
-    "h2h": 0.049,
+    "psi": 0.331,
+    "td": 0.059,
+    "sch": 0.205,
+    "h2h": 0.061,
     "atd": 0.0,
-    "env": 0.067,
-    "form": 0.26
+    "env": 0.074,
+    "form": 0.269
    },
    "cfg": {
     "gamma": 2.0,
     "cov": true,
     "agree": true
    },
-   "n": 3682,
-   "rho": 0.0738,
-   "lift": 0.15,
-   "top3": 1.124,
-   "bot3": 0.973,
+   "n": 3695,
+   "rho": 0.0739,
+   "lift": 0.151,
+   "top3": 1.123,
+   "bot3": 0.971,
    "over_top3": 0.466,
-   "over_bot3": 0.406,
-   "dec_top": 1.196,
-   "dec_bot": 0.91,
-   "over_dec_top": 0.482
+   "over_bot3": 0.405,
+   "dec_top": 1.193,
+   "dec_bot": 0.906,
+   "over_dec_top": 0.481
   },
   {
    "name": "NNLS \u00b7 pct ranks \u00b7 walk-forward",
    "note": "weights refit before every test week from earlier weeks only",
    "weights": {
-    "psi": 0.379,
-    "td": 0.033,
-    "sch": 0.212,
-    "h2h": 0.049,
+    "psi": 0.331,
+    "td": 0.059,
+    "sch": 0.205,
+    "h2h": 0.061,
     "atd": 0.0,
-    "env": 0.067,
-    "form": 0.26
+    "env": 0.074,
+    "form": 0.269
    },
    "cfg": {
     "gamma": 1,
@@ -323,28 +323,28 @@
     "agree": true,
     "pct_rank": true
    },
-   "n": 3682,
-   "rho": 0.0704,
-   "lift": 0.128,
+   "n": 3695,
+   "rho": 0.0707,
+   "lift": 0.129,
    "top3": 1.105,
-   "bot3": 0.977,
-   "over_top3": 0.458,
+   "bot3": 0.976,
+   "over_top3": 0.459,
    "over_bot3": 0.406,
-   "dec_top": 1.166,
-   "dec_bot": 0.914,
-   "over_dec_top": 0.455
+   "dec_top": 1.164,
+   "dec_bot": 0.916,
+   "over_dec_top": 0.457
   },
   {
    "name": "NNLS \u00b7 log target \u00b7 walk-forward",
    "note": "weights refit before every test week from earlier weeks only",
    "weights": {
-    "psi": 0.253,
-    "td": 0.029,
-    "sch": 0.181,
+    "psi": 0.219,
+    "td": 0.049,
+    "sch": 0.178,
     "h2h": 0.0,
-    "atd": 0.236,
-    "env": 0.082,
-    "form": 0.22
+    "atd": 0.239,
+    "env": 0.091,
+    "form": 0.224
    },
    "cfg": {
     "gamma": 1,
@@ -352,28 +352,28 @@
     "agree": true,
     "target": "log"
    },
-   "n": 3682,
-   "rho": 0.0728,
+   "n": 3695,
+   "rho": 0.0731,
    "lift": 0.071,
-   "top3": 1.073,
-   "bot3": 1.002,
-   "over_top3": 0.447,
-   "over_bot3": 0.396,
-   "dec_top": 1.067,
-   "dec_bot": 0.948,
-   "over_dec_top": 0.45
+   "top3": 1.071,
+   "bot3": 1.0,
+   "over_top3": 0.446,
+   "over_bot3": 0.395,
+   "dec_top": 1.064,
+   "dec_bot": 0.94,
+   "over_dec_top": 0.449
   },
   {
    "name": "NNLS \u00b7 log \u00b7 gamma 1.5 \u00b7 walk-forward",
    "note": "weights refit before every test week from earlier weeks only",
    "weights": {
-    "psi": 0.253,
-    "td": 0.029,
-    "sch": 0.181,
+    "psi": 0.219,
+    "td": 0.049,
+    "sch": 0.178,
     "h2h": 0.0,
-    "atd": 0.236,
-    "env": 0.082,
-    "form": 0.22
+    "atd": 0.239,
+    "env": 0.091,
+    "form": 0.224
    },
    "cfg": {
     "gamma": 1.5,
@@ -381,28 +381,28 @@
     "agree": true,
     "target": "log"
    },
-   "n": 3682,
-   "rho": 0.0741,
-   "lift": 0.061,
-   "top3": 1.068,
-   "bot3": 1.007,
-   "over_top3": 0.443,
+   "n": 3695,
+   "rho": 0.0742,
+   "lift": 0.06,
+   "top3": 1.066,
+   "bot3": 1.006,
+   "over_top3": 0.442,
    "over_bot3": 0.4,
-   "dec_top": 1.08,
-   "dec_bot": 0.94,
-   "over_dec_top": 0.461
+   "dec_top": 1.077,
+   "dec_bot": 0.939,
+   "over_dec_top": 0.459
   },
   {
    "name": "NNLS \u00b7 ridge .02 \u00b7 walk-forward",
    "note": "weights refit before every test week from earlier weeks only",
    "weights": {
-    "psi": 0.26,
-    "td": 0.089,
-    "sch": 0.197,
-    "h2h": 0.122,
+    "psi": 0.238,
+    "td": 0.1,
+    "sch": 0.191,
+    "h2h": 0.129,
     "atd": 0.0,
-    "env": 0.098,
-    "form": 0.235
+    "env": 0.103,
+    "form": 0.24
    },
    "cfg": {
     "gamma": 1,
@@ -410,28 +410,28 @@
     "agree": true,
     "ridge": 0.02
    },
-   "n": 3682,
-   "rho": 0.0704,
-   "lift": 0.12,
-   "top3": 1.108,
-   "bot3": 0.987,
-   "over_top3": 0.463,
-   "over_bot3": 0.414,
-   "dec_top": 1.15,
-   "dec_bot": 0.895,
-   "over_dec_top": 0.453
+   "n": 3695,
+   "rho": 0.0709,
+   "lift": 0.121,
+   "top3": 1.106,
+   "bot3": 0.985,
+   "over_top3": 0.462,
+   "over_bot3": 0.412,
+   "dec_top": 1.148,
+   "dec_bot": 0.894,
+   "over_dec_top": 0.454
   },
   {
    "name": "NNLS \u00b7 ridge .02 \u00b7 gamma 1.5 \u00b7 walk-forward",
    "note": "weights refit before every test week from earlier weeks only",
    "weights": {
-    "psi": 0.26,
-    "td": 0.089,
-    "sch": 0.197,
-    "h2h": 0.122,
+    "psi": 0.238,
+    "td": 0.1,
+    "sch": 0.191,
+    "h2h": 0.129,
     "atd": 0.0,
-    "env": 0.098,
-    "form": 0.235
+    "env": 0.103,
+    "form": 0.24
    },
    "cfg": {
     "gamma": 1.5,
@@ -439,28 +439,28 @@
     "agree": true,
     "ridge": 0.02
    },
-   "n": 3682,
-   "rho": 0.0749,
-   "lift": 0.13,
-   "top3": 1.108,
-   "bot3": 0.979,
+   "n": 3695,
+   "rho": 0.0754,
+   "lift": 0.129,
+   "top3": 1.107,
+   "bot3": 0.978,
    "over_top3": 0.465,
-   "over_bot3": 0.409,
-   "dec_top": 1.177,
-   "dec_bot": 0.878,
-   "over_dec_top": 0.461
+   "over_bot3": 0.408,
+   "dec_top": 1.173,
+   "dec_bot": 0.879,
+   "over_dec_top": 0.459
   },
   {
    "name": "NNLS \u00b7 log \u00b7 ridge .02 \u00b7 gamma 1.5 \u00b7 walk-forward",
    "note": "weights refit before every test week from earlier weeks only",
    "weights": {
-    "psi": 0.188,
-    "td": 0.068,
-    "sch": 0.167,
-    "h2h": 0.074,
-    "atd": 0.199,
-    "env": 0.102,
-    "form": 0.202
+    "psi": 0.171,
+    "td": 0.076,
+    "sch": 0.165,
+    "h2h": 0.078,
+    "atd": 0.2,
+    "env": 0.107,
+    "form": 0.203
    },
    "cfg": {
     "gamma": 1.5,
@@ -469,23 +469,23 @@
     "target": "log",
     "ridge": 0.02
    },
-   "n": 3682,
-   "rho": 0.0788,
-   "lift": 0.078,
-   "top3": 1.077,
-   "bot3": 0.999,
-   "over_top3": 0.447,
+   "n": 3695,
+   "rho": 0.0792,
+   "lift": 0.077,
+   "top3": 1.075,
+   "bot3": 0.998,
+   "over_top3": 0.446,
    "over_bot3": 0.396,
-   "dec_top": 1.127,
-   "dec_bot": 0.909,
-   "over_dec_top": 0.485
+   "dec_top": 1.124,
+   "dec_bot": 0.91,
+   "over_dec_top": 0.486
   },
   {
    "name": "rho-max \u00b7 base \u00b7 walk-forward",
    "note": "weights refit before every test week from earlier weeks only",
    "weights": {
-    "psi": 0.235,
-    "td": 0.059,
+    "psi": 0.176,
+    "td": 0.118,
     "sch": 0.118,
     "h2h": 0.0,
     "atd": 0.235,
@@ -497,80 +497,80 @@
     "cov": true,
     "agree": true
    },
-   "n": 3682,
-   "rho": 0.0755,
-   "lift": 0.079,
-   "top3": 1.071,
-   "bot3": 0.991,
-   "over_top3": 0.444,
-   "over_bot3": 0.393,
-   "dec_top": 1.11,
-   "dec_bot": 0.956,
-   "over_dec_top": 0.477
+   "n": 3695,
+   "rho": 0.0744,
+   "lift": 0.078,
+   "top3": 1.072,
+   "bot3": 0.993,
+   "over_top3": 0.446,
+   "over_bot3": 0.394,
+   "dec_top": 1.093,
+   "dec_bot": 0.962,
+   "over_dec_top": 0.47
   },
   {
    "name": "rho-max \u00b7 gamma 1.5 \u00b7 walk-forward",
    "note": "weights refit before every test week from earlier weeks only",
    "weights": {
-    "psi": 0.231,
-    "td": 0.077,
-    "sch": 0.115,
-    "h2h": 0.038,
-    "atd": 0.231,
-    "env": 0.077,
-    "form": 0.231
+    "psi": 0.12,
+    "td": 0.16,
+    "sch": 0.12,
+    "h2h": 0.0,
+    "atd": 0.24,
+    "env": 0.12,
+    "form": 0.24
    },
    "cfg": {
     "gamma": 1.5,
     "cov": true,
     "agree": true
    },
-   "n": 3682,
-   "rho": 0.083,
-   "lift": 0.101,
-   "top3": 1.083,
-   "bot3": 0.982,
+   "n": 3695,
+   "rho": 0.0824,
+   "lift": 0.093,
+   "top3": 1.082,
+   "bot3": 0.989,
    "over_top3": 0.45,
-   "over_bot3": 0.388,
-   "dec_top": 1.137,
-   "dec_bot": 0.916,
-   "over_dec_top": 0.488
+   "over_bot3": 0.389,
+   "dec_top": 1.139,
+   "dec_bot": 0.923,
+   "over_dec_top": 0.486
   },
   {
    "name": "rho-max \u00b7 gamma 2 \u00b7 walk-forward",
    "note": "weights refit before every test week from earlier weeks only",
    "weights": {
-    "psi": 0.067,
-    "td": 0.2,
-    "sch": 0.133,
-    "h2h": 0.0,
-    "atd": 0.2,
-    "env": 0.133,
-    "form": 0.267
+    "psi": 0.048,
+    "td": 0.19,
+    "sch": 0.095,
+    "h2h": 0.048,
+    "atd": 0.19,
+    "env": 0.143,
+    "form": 0.286
    },
    "cfg": {
     "gamma": 2.0,
     "cov": true,
     "agree": true
    },
-   "n": 3682,
-   "rho": 0.0869,
-   "lift": 0.106,
-   "top3": 1.09,
-   "bot3": 0.983,
-   "over_top3": 0.455,
-   "over_bot3": 0.39,
-   "dec_top": 1.154,
-   "dec_bot": 0.917,
-   "over_dec_top": 0.507
+   "n": 3695,
+   "rho": 0.0866,
+   "lift": 0.107,
+   "top3": 1.087,
+   "bot3": 0.98,
+   "over_top3": 0.451,
+   "over_bot3": 0.389,
+   "dec_top": 1.147,
+   "dec_bot": 0.929,
+   "over_dec_top": 0.503
   },
   {
    "name": "NNLS \u00b7 gamma 1.5 \u00b7 forward-selected (psi+form+env) \u00b7 walk-forward",
    "note": "greedy: add the signal that lifts out-of-sample rho most, stop under +0.002",
    "weights": {
-    "psi": 0.583,
-    "form": 0.327,
-    "env": 0.089
+    "psi": 0.557,
+    "form": 0.341,
+    "env": 0.101
    },
    "cfg": {
     "gamma": 1.5,
@@ -582,16 +582,16 @@
      "env"
     ]
    },
-   "n": 3682,
+   "n": 3695,
    "rho": 0.0816,
-   "lift": 0.165,
-   "top3": 1.116,
-   "bot3": 0.951,
-   "over_top3": 0.461,
-   "over_bot3": 0.395,
-   "dec_top": 1.167,
-   "dec_bot": 0.909,
-   "over_dec_top": 0.466
+   "lift": 0.166,
+   "top3": 1.115,
+   "bot3": 0.949,
+   "over_top3": 0.462,
+   "over_bot3": 0.393,
+   "dec_top": 1.164,
+   "dec_bot": 0.906,
+   "over_dec_top": 0.465
   },
   {
    "name": "\u03a8 + FORM + ENV equal",
@@ -606,16 +606,16 @@
     "cov": true,
     "agree": true
    },
-   "n": 5314,
-   "rho": 0.0794,
+   "n": 5327,
+   "rho": 0.0795,
    "lift": 0.136,
-   "top3": 1.098,
+   "top3": 1.097,
    "bot3": 0.962,
    "over_top3": 0.466,
-   "over_bot3": 0.391,
+   "over_bot3": 0.39,
    "dec_top": 1.067,
    "dec_bot": 0.879,
-   "over_dec_top": 0.453
+   "over_dec_top": 0.454
   },
   {
    "name": "NNLS per position \u00b7 walk-forward",
@@ -623,39 +623,39 @@
    "weights": {
     "RB": {
      "psi": 0.0,
-     "td": 0.18274144921190807,
+     "td": 0.2248180107287898,
      "sch": 0.0,
-     "h2h": 0.1959690693244947,
+     "h2h": 0.20220812961450454,
      "atd": 0.0,
-     "env": 0.183357911616565,
-     "form": 0.43793156984703224
+     "env": 0.17410009611247287,
+     "form": 0.39887376354423276
     },
     "WR": {
-     "psi": 0.4482677373749937,
+     "psi": 0.3997353239583793,
      "td": 0.0,
-     "sch": 0.39579048150127216,
+     "sch": 0.40258880915398987,
      "h2h": 0.0,
-     "atd": 0.047076958787015045,
+     "atd": 0.06481345963108709,
      "env": 0.0,
-     "form": 0.10886482233671911
+     "form": 0.1328624072565437
     },
     "QB": {
-     "psi": 0.4634346974937204,
-     "td": 0.08950750742752561,
-     "sch": 0.18009879555936648,
+     "psi": 0.43677929495779594,
+     "td": 0.061962312552826276,
+     "sch": 0.17693879442047414,
      "h2h": 0.0,
      "atd": 0.0,
      "env": 0.0,
-     "form": 0.2669589995193876
+     "form": 0.32431959806890365
     },
     "TE": {
-     "psi": 0.22325845142348602,
-     "td": 0.0037286126233046597,
-     "sch": 0.12202012618565478,
-     "h2h": 0.2117218379618095,
+     "psi": 0.20438089743819232,
+     "td": 0.0,
+     "sch": 0.11554901877700365,
+     "h2h": 0.23823801519023782,
      "atd": 0.0,
-     "env": 0.2935992714639973,
-     "form": 0.1456717003417478
+     "env": 0.3095826940596634,
+     "form": 0.13224937453490299
     }
    },
    "cfg": {
@@ -663,84 +663,76 @@
     "cov": true,
     "agree": true
    },
-   "n": 3538,
-   "rho": 0.0683,
-   "lift": 0.137,
-   "top3": 1.11,
-   "bot3": 0.973,
+   "n": 3551,
+   "rho": 0.0687,
+   "lift": 0.138,
+   "top3": 1.109,
+   "bot3": 0.971,
    "over_top3": 0.453,
-   "over_bot3": 0.395,
-   "dec_top": 1.188,
+   "over_bot3": 0.394,
+   "dec_top": 1.187,
    "dec_bot": 0.913,
    "over_dec_top": 0.489
   }
  ],
  "ablation": {
   "psi": {
-   "rho_without": 0.0644,
+   "rho_without": 0.0647,
    "lift_without": 0.11
   },
   "td": {
-   "rho_without": 0.0689,
+   "rho_without": 0.0692,
    "lift_without": 0.115
   },
   "sch": {
-   "rho_without": 0.0733,
-   "lift_without": 0.148
+   "rho_without": 0.0735,
+   "lift_without": 0.149
   },
   "h2h": {
-   "rho_without": 0.0714,
+   "rho_without": 0.0716,
    "lift_without": 0.124
   },
   "atd": {
-   "rho_without": 0.069,
-   "lift_without": 0.119
+   "rho_without": 0.0694,
+   "lift_without": 0.118
   },
   "env": {
-   "rho_without": 0.066,
-   "lift_without": 0.127
+   "rho_without": 0.0662,
+   "lift_without": 0.13
   },
   "form": {
-   "rho_without": 0.0555,
-   "lift_without": 0.096
+   "rho_without": 0.0559,
+   "lift_without": 0.097
   }
  },
- "chosen": "rho-max \u00b7 gamma 2 \u00b7 walk-forward",
+ "chosen": "NNLS \u00b7 gamma 1.5 \u00b7 forward-selected (psi+form+env) \u00b7 walk-forward",
  "weights": {
-  "psi": 0.048,
-  "td": 0.19,
-  "sch": 0.095,
-  "h2h": 0.048,
-  "atd": 0.19,
-  "env": 0.143,
-  "form": 0.286
+  "psi": 0.559,
+  "form": 0.339,
+  "env": 0.102
  },
  "weights_sd": {
-  "psi": 0.18,
-  "td": 0.079,
-  "sch": 0.062,
-  "h2h": 0.046,
-  "atd": 0.099,
-  "env": 0.092,
-  "form": 0.09
+  "psi": 0.107,
+  "form": 0.085,
+  "env": 0.073
  },
  "forward": [
   {
    "add": "psi",
-   "rho": 0.0586,
-   "gain": 0.0586,
+   "rho": 0.0589,
+   "gain": 0.0589,
    "kept": true
   },
   {
    "add": "form",
-   "rho": 0.0772,
-   "gain": 0.0186,
+   "rho": 0.0771,
+   "gain": 0.0182,
    "kept": true
   },
   {
    "add": "env",
    "rho": 0.0816,
-   "gain": 0.0044,
+   "gain": 0.0045,
    "kept": true
   },
   {
@@ -759,178 +751,178 @@
   ],
   "tested_on": 2026,
   "selected": {
-   "rho": 0.0629,
-   "lift": 0.167,
-   "dec_top": 1.18,
-   "n": 2164
+   "rho": 0.0632,
+   "lift": 0.172,
+   "dec_top": 1.174,
+   "n": 2177
   },
   "all7": {
-   "rho": 0.0417,
-   "lift": 0.097,
-   "dec_top": 1.163,
-   "n": 2164
+   "rho": 0.0423,
+   "lift": 0.096,
+   "dec_top": 1.157,
+   "n": 2177
   },
   "psi_only": {
-   "rho": 0.0615,
-   "lift": 0.152,
-   "dec_top": 1.188,
-   "n": 2164
+   "rho": 0.0622,
+   "lift": 0.155,
+   "dec_top": 1.183,
+   "n": 2177
   }
  },
  "cfg": {
-  "gamma": 2.0,
+  "gamma": 1.5,
   "cov": true,
   "agree": true
  },
  "in_sample": {
-  "n": 5314,
-  "rho": 0.0948,
-  "lift": 0.131,
-  "top3": 1.091,
-  "bot3": 0.96,
-  "over_top3": 0.456,
-  "over_bot3": 0.382,
-  "dec_top": 1.087,
-  "dec_bot": 0.911,
-  "over_dec_top": 0.466
+  "n": 5327,
+  "rho": 0.0751,
+  "lift": 0.156,
+  "top3": 1.111,
+  "bot3": 0.955,
+  "over_top3": 0.457,
+  "over_bot3": 0.393,
+  "dec_top": 1.107,
+  "dec_bot": 0.912,
+  "over_dec_top": 0.448
  },
  "chosen_oos": {
-  "rho": 0.0869,
-  "lift": 0.106,
-  "dec_top": 1.154,
-  "dec_bot": 0.917,
-  "over_dec_top": 0.507,
-  "n": 3682
+  "rho": 0.0816,
+  "lift": 0.166,
+  "dec_top": 1.164,
+  "dec_bot": 0.906,
+  "over_dec_top": 0.465,
+  "n": 3695
  },
  "extra": {
-  "rho_vs_ppr": 0.202,
-  "rho_vs_td": 0.1172,
+  "rho_vs_ppr": 0.0685,
+  "rho_vs_td": 0.0331,
   "se_rho": 0.0137
  },
  "bands": [
   {
    "band": "0-35",
-   "n": 318,
-   "ratio": 0.918,
-   "over": 0.371,
-   "td": 0.17,
-   "ppr": 7.63
+   "n": 532,
+   "ratio": 0.942,
+   "over": 0.408,
+   "td": 0.237,
+   "ppr": 9.89
   },
   {
    "band": "35-45",
-   "n": 860,
-   "ratio": 0.994,
-   "over": 0.39,
-   "td": 0.216,
-   "ppr": 9.55
+   "n": 766,
+   "ratio": 0.965,
+   "over": 0.388,
+   "td": 0.247,
+   "ppr": 10.34
   },
   {
    "band": "45-55",
-   "n": 1298,
-   "ratio": 1.048,
-   "over": 0.445,
-   "td": 0.257,
-   "ppr": 11.11
+   "n": 1081,
+   "ratio": 1.04,
+   "over": 0.429,
+   "td": 0.267,
+   "ppr": 11.43
   },
   {
    "band": "55-65",
-   "n": 887,
-   "ratio": 1.078,
-   "over": 0.442,
-   "td": 0.316,
-   "ppr": 12.55
+   "n": 775,
+   "ratio": 1.105,
+   "over": 0.461,
+   "td": 0.285,
+   "ppr": 12.0
   },
   {
    "band": "65-75",
-   "n": 280,
-   "ratio": 1.153,
-   "over": 0.504,
-   "td": 0.346,
-   "ppr": 14.65
+   "n": 385,
+   "ratio": 1.159,
+   "over": 0.478,
+   "td": 0.275,
+   "ppr": 11.61
   },
   {
    "band": "75-100",
-   "n": 39,
-   "ratio": 1.086,
-   "over": 0.513,
-   "td": 0.436,
-   "ppr": 14.34
+   "n": 156,
+   "ratio": 1.109,
+   "over": 0.442,
+   "td": 0.244,
+   "ppr": 10.55
   }
  ],
  "by_pos": {
   "QB": {
-   "n": 562,
-   "rho": 0.0814,
-   "lift": 0.038,
-   "top3": 1.074,
-   "bot3": 1.036,
-   "over_top3": 0.516,
-   "over_bot3": 0.452,
-   "dec_top": 1.227,
-   "dec_bot": 1.039,
-   "over_dec_top": 0.614
+   "n": 564,
+   "rho": 0.1322,
+   "lift": 0.18,
+   "top3": 1.159,
+   "bot3": 0.979,
+   "over_top3": 0.553,
+   "over_bot3": 0.441,
+   "dec_top": 1.191,
+   "dec_bot": 0.864,
+   "over_dec_top": 0.544
   },
   "RB": {
-   "n": 1011,
-   "rho": 0.1259,
-   "lift": 0.16,
-   "top3": 1.122,
-   "bot3": 0.962,
-   "over_top3": 0.478,
-   "over_bot3": 0.335,
-   "dec_top": 1.191,
-   "dec_bot": 0.918,
-   "over_dec_top": 0.559
+   "n": 1014,
+   "rho": 0.1063,
+   "lift": 0.167,
+   "top3": 1.166,
+   "bot3": 0.999,
+   "over_top3": 0.476,
+   "over_bot3": 0.376,
+   "dec_top": 1.173,
+   "dec_bot": 0.882,
+   "over_dec_top": 0.52
   },
   "WR": {
-   "n": 1551,
-   "rho": 0.072,
-   "lift": 0.092,
-   "top3": 1.083,
-   "bot3": 0.991,
-   "over_top3": 0.427,
-   "over_bot3": 0.418,
-   "dec_top": 1.117,
-   "dec_bot": 0.914,
-   "over_dec_top": 0.462
+   "n": 1557,
+   "rho": 0.0617,
+   "lift": 0.15,
+   "top3": 1.079,
+   "bot3": 0.929,
+   "over_top3": 0.43,
+   "over_bot3": 0.408,
+   "dec_top": 1.149,
+   "dec_bot": 0.915,
+   "over_dec_top": 0.423
   },
   "TE": {
-   "n": 558,
-   "rho": 0.085,
-   "lift": 0.17,
-   "top3": 1.087,
-   "bot3": 0.917,
-   "over_top3": 0.457,
-   "over_bot3": 0.349,
-   "dec_top": 1.072,
-   "dec_bot": 0.937,
-   "over_dec_top": 0.429
+   "n": 560,
+   "rho": 0.0644,
+   "lift": 0.184,
+   "top3": 1.093,
+   "bot3": 0.909,
+   "over_top3": 0.455,
+   "over_bot3": 0.353,
+   "dec_top": 1.047,
+   "dec_bot": 0.938,
+   "over_dec_top": 0.339
   }
  },
  "by_season": {
   "2025": {
    "n": 1518,
-   "rho": 0.0998,
-   "lift": 0.081,
-   "top3": 1.06,
-   "bot3": 0.979,
-   "over_top3": 0.447,
+   "rho": 0.1078,
+   "lift": 0.166,
+   "top3": 1.122,
+   "bot3": 0.956,
+   "over_top3": 0.464,
    "over_bot3": 0.381,
-   "dec_top": 1.126,
-   "dec_bot": 0.977,
-   "over_dec_top": 0.533
+   "dec_top": 1.159,
+   "dec_bot": 0.861,
+   "over_dec_top": 0.461
   },
   "2026": {
-   "n": 2164,
-   "rho": 0.0795,
-   "lift": 0.127,
-   "top3": 1.11,
-   "bot3": 0.983,
-   "over_top3": 0.458,
-   "over_bot3": 0.398,
-   "dec_top": 1.176,
-   "dec_bot": 0.89,
-   "over_dec_top": 0.479
+   "n": 2177,
+   "rho": 0.0632,
+   "lift": 0.172,
+   "top3": 1.124,
+   "bot3": 0.952,
+   "over_top3": 0.467,
+   "over_bot3": 0.406,
+   "dec_top": 1.174,
+   "dec_bot": 0.911,
+   "over_dec_top": 0.468
   }
  },
  "notes": [
