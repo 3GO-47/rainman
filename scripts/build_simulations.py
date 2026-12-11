@@ -98,7 +98,10 @@ def backtest(n, only=None):
     pdir = f'data/processed/sim_bt_parts{tag}'; weeks = sorted(int(w) for w in cur.week.unique()); rows = []; os.makedirs(pdir, exist_ok=True)
     for w in weeks:
         part = f'{pdir}/w{w}.json'
-        if (only and w not in only) or (not only and os.path.exists(part)):
+        # a part cached while the week was still being played (Thursday's game only) is stale once more games are final: weeks
+        # 11-13 sat at 1, 4 and 1 games until 2026-12-10. Re-run a week whenever games.csv has more finished games than the part.
+        fresh = os.path.exists(part) and len(json.load(open(part))) >= int((cur.week == w).sum())
+        if (only and w not in only) or (not only and fresh):
             if os.path.exists(part): rows += json.load(open(part))
             continue
         wrows = []; prows = []
