@@ -1,10 +1,10 @@
 {
- "pulled": "2026-12-10T23:46Z",
+ "pulled": "2026-12-11T05:21Z",
  "season": 2026,
  "week": 14,
  "source": "ESPN scoreboard + summary scoringPlays",
  "games": {
-  "MIN@NE": "pre",
+  "MIN@NE": "post",
   "KC@CIN": "pre",
   "ATL@CLE": "pre",
   "TEN@DET": "pre",
@@ -22,8 +22,8 @@
  },
  "scores": {
   "MIN@NE": [
-   0,
-   0
+   10,
+   9
   ],
   "KC@CIN": [
    0,
@@ -82,5 +82,14 @@
    0
   ]
  },
- "plays": []
+ "plays": [
+  {
+   "game": "MIN@NE",
+   "q": 3,
+   "clock": "6:09",
+   "team": "MIN",
+   "player": "Jordan Mason",
+   "how": "rush"
+  }
+ ]
 }
