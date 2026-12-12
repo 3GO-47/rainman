@@ -30,7 +30,7 @@ should show — but it is one week. The model leaned Under on 91 of 118 lines an
 Result for the wk 5 lines: 34 Over / 36 Under (wk 4: 27 Over / 91 Under), 9 plays.
 
 <!-- props:start -->
-## Player props — walk-forward backtest (2026-12-11)
+## Player props — walk-forward backtest (2026-12-12)
 Skill = 1 − MSE / MSE(slot-mean) for yardage/count markets; anytime TD = 1 − logloss / logloss(slot-mean rate).
 Targets: every QB/RB/WR/TE game with ≥2 prior games, 2025 wk 3 → latest 2026 week; projections use only earlier data.
 "form + matchup + game" adds the opponent-adjusted defense effect (β) and the market-implied team total (γ).
@@ -45,7 +45,7 @@ Targets: every QB/RB/WR/TE game with ≥2 prior games, 2025 wk 3 → latest 2026
 | rush_yds | 6375 | +13.39% | +13.79% | H=8 K=3 role-w=0.25 β=0.5 γ=0.5 |
 | rush_att | 3131 | +19.43% | +19.46% | H=4 K=1.5 role-w=0.25 β=0.0 γ=0.0 |
 | receptions | 7124 | +12.98% | +13.27% | H=8 K=3 role-w=0.5 β=0.5 γ=0.0 |
-| rec_yds | 7124 | +9.03% | +10.12% | H=16 K=6 role-w=0.25 β=0.5 γ=0.5 |
+| rec_yds | 7124 | +9.03% | +10.11% | H=16 K=6 role-w=0.25 β=0.5 γ=0.5 |
 | rush_rec_yds | 2132 | +14.61% | +15.41% | H=8 K=3 role-w=0.25 β=0.0 γ=0.5 |
 | pass_rush_yds | 999 | +5.61% | +10.43% | H=4 K=6 role-w=0.5 β=1.0 γ=0.5 |
 | anytime_td | 8123 | +1.65% | +2.37% | H=8 K=6 role-w=0.25 β=0.0 γ=1.0 c=1.0 |

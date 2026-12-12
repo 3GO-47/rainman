@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11",
+ "built": "2026-12-12",
  "rows": 5327,
  "coverage": {
   "psi": 1.0,
@@ -38,8 +38,8 @@
   "atd": {
    "rho": 0.0479,
    "n": 5314,
-   "lift": -0.031,
-   "rho_td": 0.2211
+   "lift": -0.028,
+   "rho_td": 0.2215
   },
   "env": {
    "rho": 0.0484,
@@ -71,15 +71,15 @@
     "agree": true
    },
    "n": 5327,
-   "rho": 0.0643,
-   "lift": 0.095,
-   "top3": 1.067,
-   "bot3": 0.971,
+   "rho": 0.0642,
+   "lift": 0.096,
+   "top3": 1.066,
+   "bot3": 0.97,
    "over_top3": 0.451,
    "over_bot3": 0.392,
-   "dec_top": 1.126,
-   "dec_bot": 0.905,
-   "over_dec_top": 0.469
+   "dec_top": 1.127,
+   "dec_bot": 0.911,
+   "over_dec_top": 0.467
   },
   {
    "name": "v41 lift weights (+ENV +FORM)",
@@ -100,13 +100,13 @@
    },
    "n": 5327,
    "rho": 0.0762,
-   "lift": 0.083,
-   "top3": 1.068,
-   "bot3": 0.985,
-   "over_top3": 0.463,
+   "lift": 0.084,
+   "top3": 1.07,
+   "bot3": 0.986,
+   "over_top3": 0.464,
    "over_bot3": 0.391,
    "dec_top": 1.046,
-   "dec_bot": 0.932,
+   "dec_bot": 0.931,
    "over_dec_top": 0.452
   },
   {
@@ -127,15 +127,15 @@
     "agree": true
    },
    "n": 5327,
-   "rho": 0.0831,
+   "rho": 0.0832,
    "lift": 0.125,
    "top3": 1.082,
    "bot3": 0.957,
    "over_top3": 0.459,
    "over_bot3": 0.387,
-   "dec_top": 1.068,
-   "dec_bot": 0.894,
-   "over_dec_top": 0.46
+   "dec_top": 1.071,
+   "dec_bot": 0.893,
+   "over_dec_top": 0.462
   },
   {
    "name": "equal \u00b7 no shrink terms",
@@ -155,15 +155,15 @@
     "agree": false
    },
    "n": 5327,
-   "rho": 0.0831,
-   "lift": 0.127,
-   "top3": 1.083,
-   "bot3": 0.956,
-   "over_top3": 0.459,
-   "over_bot3": 0.386,
-   "dec_top": 1.049,
-   "dec_bot": 0.894,
-   "over_dec_top": 0.454
+   "rho": 0.0832,
+   "lift": 0.128,
+   "top3": 1.085,
+   "bot3": 0.957,
+   "over_top3": 0.46,
+   "over_bot3": 0.387,
+   "dec_top": 1.05,
+   "dec_bot": 0.895,
+   "over_dec_top": 0.452
   },
   {
    "name": "NNLS \u00b7 base \u00b7 walk-forward",
@@ -212,8 +212,8 @@
    },
    "n": 3695,
    "rho": 0.0687,
-   "lift": 0.115,
-   "top3": 1.101,
+   "lift": 0.114,
+   "top3": 1.098,
    "bot3": 0.985,
    "over_top3": 0.455,
    "over_bot3": 0.415,
@@ -240,10 +240,10 @@
    },
    "n": 3695,
    "rho": 0.069,
-   "lift": 0.114,
-   "top3": 1.099,
+   "lift": 0.115,
+   "top3": 1.1,
    "bot3": 0.985,
-   "over_top3": 0.456,
+   "over_top3": 0.457,
    "over_bot3": 0.412,
    "dec_top": 1.177,
    "dec_bot": 0.928,
@@ -268,14 +268,14 @@
    },
    "n": 3695,
    "rho": 0.0723,
-   "lift": 0.133,
+   "lift": 0.134,
    "top3": 1.111,
    "bot3": 0.977,
    "over_top3": 0.465,
    "over_bot3": 0.41,
-   "dec_top": 1.186,
+   "dec_top": 1.188,
    "dec_bot": 0.907,
-   "over_dec_top": 0.476
+   "over_dec_top": 0.478
   },
   {
    "name": "NNLS \u00b7 gamma 2 \u00b7 walk-forward",
@@ -343,7 +343,7 @@
     "sch": 0.178,
     "h2h": 0.0,
     "atd": 0.239,
-    "env": 0.091,
+    "env": 0.09,
     "form": 0.224
    },
    "cfg": {
@@ -353,15 +353,15 @@
     "target": "log"
    },
    "n": 3695,
-   "rho": 0.0731,
-   "lift": 0.071,
-   "top3": 1.071,
-   "bot3": 1.0,
-   "over_top3": 0.446,
-   "over_bot3": 0.395,
-   "dec_top": 1.064,
-   "dec_bot": 0.94,
-   "over_dec_top": 0.449
+   "rho": 0.0736,
+   "lift": 0.073,
+   "top3": 1.074,
+   "bot3": 1.001,
+   "over_top3": 0.448,
+   "over_bot3": 0.396,
+   "dec_top": 1.057,
+   "dec_bot": 0.955,
+   "over_dec_top": 0.443
   },
   {
    "name": "NNLS \u00b7 log \u00b7 gamma 1.5 \u00b7 walk-forward",
@@ -372,7 +372,7 @@
     "sch": 0.178,
     "h2h": 0.0,
     "atd": 0.239,
-    "env": 0.091,
+    "env": 0.09,
     "form": 0.224
    },
    "cfg": {
@@ -382,15 +382,15 @@
     "target": "log"
    },
    "n": 3695,
-   "rho": 0.0742,
-   "lift": 0.06,
-   "top3": 1.066,
-   "bot3": 1.006,
-   "over_top3": 0.442,
-   "over_bot3": 0.4,
-   "dec_top": 1.077,
-   "dec_bot": 0.939,
-   "over_dec_top": 0.459
+   "rho": 0.0745,
+   "lift": 0.066,
+   "top3": 1.069,
+   "bot3": 1.003,
+   "over_top3": 0.443,
+   "over_bot3": 0.399,
+   "dec_top": 1.074,
+   "dec_bot": 0.936,
+   "over_dec_top": 0.454
   },
   {
    "name": "NNLS \u00b7 ridge .02 \u00b7 walk-forward",
@@ -412,10 +412,10 @@
    },
    "n": 3695,
    "rho": 0.0709,
-   "lift": 0.121,
-   "top3": 1.106,
+   "lift": 0.122,
+   "top3": 1.107,
    "bot3": 0.985,
-   "over_top3": 0.462,
+   "over_top3": 0.463,
    "over_bot3": 0.412,
    "dec_top": 1.148,
    "dec_bot": 0.894,
@@ -441,8 +441,8 @@
    },
    "n": 3695,
    "rho": 0.0754,
-   "lift": 0.129,
-   "top3": 1.107,
+   "lift": 0.13,
+   "top3": 1.108,
    "bot3": 0.978,
    "over_top3": 0.465,
    "over_bot3": 0.408,
@@ -470,14 +470,14 @@
     "ridge": 0.02
    },
    "n": 3695,
-   "rho": 0.0792,
-   "lift": 0.077,
-   "top3": 1.075,
+   "rho": 0.0794,
+   "lift": 0.081,
+   "top3": 1.079,
    "bot3": 0.998,
-   "over_top3": 0.446,
-   "over_bot3": 0.396,
-   "dec_top": 1.124,
-   "dec_bot": 0.91,
+   "over_top3": 0.447,
+   "over_bot3": 0.398,
+   "dec_top": 1.131,
+   "dec_bot": 0.907,
    "over_dec_top": 0.486
   },
   {
@@ -498,15 +498,15 @@
     "agree": true
    },
    "n": 3695,
-   "rho": 0.0744,
-   "lift": 0.078,
-   "top3": 1.072,
-   "bot3": 0.993,
-   "over_top3": 0.446,
-   "over_bot3": 0.394,
-   "dec_top": 1.093,
-   "dec_bot": 0.962,
-   "over_dec_top": 0.47
+   "rho": 0.0768,
+   "lift": 0.087,
+   "top3": 1.079,
+   "bot3": 0.992,
+   "over_top3": 0.448,
+   "over_bot3": 0.39,
+   "dec_top": 1.108,
+   "dec_bot": 0.952,
+   "over_dec_top": 0.473
   },
   {
    "name": "rho-max \u00b7 gamma 1.5 \u00b7 walk-forward",
@@ -526,15 +526,15 @@
     "agree": true
    },
    "n": 3695,
-   "rho": 0.0824,
-   "lift": 0.093,
-   "top3": 1.082,
-   "bot3": 0.989,
-   "over_top3": 0.45,
-   "over_bot3": 0.389,
-   "dec_top": 1.139,
-   "dec_bot": 0.923,
-   "over_dec_top": 0.486
+   "rho": 0.0832,
+   "lift": 0.095,
+   "top3": 1.08,
+   "bot3": 0.985,
+   "over_top3": 0.451,
+   "over_bot3": 0.387,
+   "dec_top": 1.147,
+   "dec_bot": 0.927,
+   "over_dec_top": 0.492
   },
   {
    "name": "rho-max \u00b7 gamma 2 \u00b7 walk-forward",
@@ -554,15 +554,15 @@
     "agree": true
    },
    "n": 3695,
-   "rho": 0.0866,
+   "rho": 0.0852,
    "lift": 0.107,
-   "top3": 1.087,
+   "top3": 1.088,
    "bot3": 0.98,
-   "over_top3": 0.451,
-   "over_bot3": 0.389,
-   "dec_top": 1.147,
-   "dec_bot": 0.929,
-   "over_dec_top": 0.503
+   "over_top3": 0.453,
+   "over_bot3": 0.388,
+   "dec_top": 1.129,
+   "dec_bot": 0.941,
+   "over_dec_top": 0.489
   },
   {
    "name": "NNLS \u00b7 gamma 1.5 \u00b7 forward-selected (psi+form+env) \u00b7 walk-forward",
@@ -631,13 +631,13 @@
      "form": 0.39887376354423276
     },
     "WR": {
-     "psi": 0.3997353239583793,
+     "psi": 0.3990191956460255,
      "td": 0.0,
-     "sch": 0.40258880915398987,
+     "sch": 0.40219061783232884,
      "h2h": 0.0,
-     "atd": 0.06481345963108709,
+     "atd": 0.06615012166177961,
      "env": 0.0,
-     "form": 0.1328624072565437
+     "form": 0.13264006485986607
     },
     "QB": {
      "psi": 0.43677929495779594,
@@ -664,15 +664,15 @@
     "agree": true
    },
    "n": 3551,
-   "rho": 0.0687,
+   "rho": 0.0689,
    "lift": 0.138,
    "top3": 1.109,
    "bot3": 0.971,
    "over_top3": 0.453,
    "over_bot3": 0.394,
    "dec_top": 1.187,
-   "dec_bot": 0.913,
-   "over_dec_top": 0.489
+   "dec_bot": 0.908,
+   "over_dec_top": 0.486
   }
  ],
  "ablation": {
@@ -698,7 +698,7 @@
   },
   "env": {
    "rho_without": 0.0662,
-   "lift_without": 0.13
+   "lift_without": 0.128
   },
   "form": {
    "rho_without": 0.0559,
