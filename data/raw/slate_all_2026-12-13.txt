@@ -1,7 +1,4 @@
 # multi-sport slate · pulled 2026-12-13 locally (scripts/local/pull_espn.py slate) · preseason rows dropped
-G|nfl|401873118|2026-12-13T21:05Z|STATUS_IN_PROGRESS|24|LAC|Los Angeles Chargers|1-11|nfl/500/scoreboard/lac.png||13|LV|Las Vegas Raiders|5-7|nfl/500/scoreboard/lv.png||Allegiant Stadium|CBS|||14|2|0||
-G|nfl|401873120|2026-12-13T21:25Z|STATUS_IN_PROGRESS|14|LAR|Los Angeles Rams|7-5|nfl/500/scoreboard/lar.png||25|SF|San Francisco 49ers|11-1|nfl/500/scoreboard/sf.png||Levi's Stadium|Fox|||14|2|0||
-G|nfl|401873121|2026-12-13T21:25Z|STATUS_IN_PROGRESS|19|NYG|New York Giants|7-4-1|nfl/500/scoreboard/nyg.png||26|SEA|Seattle Seahawks|7-5|nfl/500/scoreboard/sea.png||Lumen Field|Fox|||14|2|0||
 G|nfl|401873119|2026-12-13T18Z|STATUS_FINAL|12|KC|Kansas City Chiefs|9-4|nfl/500/scoreboard/kc.png||4|CIN|Cincinnati Bengals|9-4|nfl/500/scoreboard/cin.png||Paycor Stadium|Fox|||14|2|0||
 G|nfl|401873110|2026-12-13T18Z|STATUS_FINAL|1|ATL|Atlanta Falcons|3-10|nfl/500/scoreboard/atl.png||5|CLE|Cleveland Browns|8-5|nfl/500/scoreboard/cle.png||Huntington Bank Field|CBS|||14|2|0||
 G|nfl|401873117|2026-12-13T18Z|STATUS_FINAL|10|TEN|Tennessee Titans|2-11|nfl/500/scoreboard/ten.png||8|DET|Detroit Lions|10-3|nfl/500/scoreboard/det.png||Ford Field|Fox|||14|2|0||
@@ -11,27 +8,30 @@ G|nfl|401873114|2026-12-13T18Z|STATUS_FINAL|11|IND|Indianapolis Colts|4-9|nfl/50
 G|nfl|401873113|2026-12-13T18Z|STATUS_FINAL|34|HOU|Houston Texans|5-8|nfl/500/scoreboard/hou.png||28|WSH|Washington Commanders|6-6-1|nfl/500/scoreboard/wsh.png||Northwest Stadium|CBS|||14|2|0||
 G|nfl|401873115|2026-12-13T18Z|STATUS_FINAL|18|NO|New Orleans Saints|3-10|nfl/500/scoreboard/no.png||29|CAR|Carolina Panthers|7-6|nfl/500/scoreboard/car.png||Bank of America Stadium|CBS|||14|2|0||
 G|nfl|401873116|2026-12-13T18Z|STATUS_FINAL|27|TB|Tampa Bay Buccaneers|5-8|nfl/500/scoreboard/tb.png||33|BAL|Baltimore Ravens|4-9|nfl/500/scoreboard/bal.png||M&T Bank Stadium|Fox|||14|2|0||
-G|nfl|401873122|2026-12-14T01:20Z|STATUS_SCHEDULED|2|BUF|Buffalo Bills|10-2|nfl/500/scoreboard/buf.png||9|GB|Green Bay Packers|7-5|nfl/500/scoreboard/gb.png||Lambeau Field|NBC|BUF -2.5|51.5|14|2|0|DraftKings|
-G|nfl|401873123|2026-12-15T01:15Z|STATUS_SCHEDULED|23|PIT|Pittsburgh Steelers|8-4|nfl/500/scoreboard/pit.png||30|JAX|Jacksonville Jaguars|8-4|nfl/500/scoreboard/jax.png||EverBank Stadium|ESPN|JAX -6.5|37.5|14|2|0|DraftKings|
-G|nfl|401873124|2026-12-18T01:15Z|STATUS_SCHEDULED|25|SF|San Francisco 49ers|11-1|nfl/500/scoreboard/sf.png||24|LAC|Los Angeles Chargers|1-11|nfl/500/scoreboard/lac.png||SoFi Stadium|Prime Video|SF -12.5|47.5|15|2|0|DraftKings|
-G|nfl|401873125|2026-12-19T22Z|STATUS_SCHEDULED|26|SEA|Seattle Seahawks|7-5|nfl/500/scoreboard/sea.png||21|PHI|Philadelphia Eagles|4-9|nfl/500/scoreboard/phi.png||Lincoln Financial Field|Fox|SEA -8.5|38.5|15|2|0|DraftKings|
-G|nfl|401873126|2026-12-20T01:20Z|STATUS_SCHEDULED|3|CHI|Chicago Bears|11-2|nfl/500/scoreboard/chi.png||2|BUF|Buffalo Bills|10-2|nfl/500/scoreboard/buf.png||Highmark Stadium|CBS|BUF -2.5|53.5|15|2|0|DraftKings|
-G|nfl|401873133|2026-12-20T18Z|STATUS_SCHEDULED|15|MIA|Miami Dolphins|1-12|nfl/500/scoreboard/mia.png||9|GB|Green Bay Packers|7-5|nfl/500/scoreboard/gb.png||Lambeau Field|Fox|GB -13.5|43.5|15|2|0|DraftKings|
-G|nfl|401873131|2026-12-20T18Z|STATUS_SCHEDULED|11|IND|Indianapolis Colts|4-9|nfl/500/scoreboard/ind.png||10|TEN|Tennessee Titans|2-11|nfl/500/scoreboard/ten.png||Nissan Stadium|CBS|TEN -1.5|46.5|15|2|0|DraftKings|
-G|nfl|401873130|2026-12-20T18Z|STATUS_SCHEDULED|5|CLE|Cleveland Browns|8-5|nfl/500/scoreboard/cle.png||19|NYG|New York Giants|7-4-1|nfl/500/scoreboard/nyg.png||MetLife Stadium|CBS|NYG -3|37.5|15|2|0|DraftKings|
+G|nfl|401873118|2026-12-13T21:05Z|STATUS_FINAL|24|LAC|Los Angeles Chargers|2-11|nfl/500/scoreboard/lac.png||13|LV|Las Vegas Raiders|5-8|nfl/500/scoreboard/lv.png||Allegiant Stadium|CBS|||14|2|0||
+G|nfl|401873120|2026-12-13T21:25Z|STATUS_FINAL|14|LAR|Los Angeles Rams|7-6|nfl/500/scoreboard/lar.png||25|SF|San Francisco 49ers|12-1|nfl/500/scoreboard/sf.png||Levi's Stadium|Fox|||14|2|0||
+G|nfl|401873121|2026-12-13T21:25Z|STATUS_FINAL|19|NYG|New York Giants|7-5-1|nfl/500/scoreboard/nyg.png||26|SEA|Seattle Seahawks|8-5|nfl/500/scoreboard/sea.png||Lumen Field|Fox|||14|2|0||
+G|nfl|401873122|2026-12-14T01:20Z|STATUS_FINAL|2|BUF|Buffalo Bills|11-2|nfl/500/scoreboard/buf.png||9|GB|Green Bay Packers|7-6|nfl/500/scoreboard/gb.png||Lambeau Field|NBC|||14|2|0||
+G|nfl|401873123|2026-12-15T01:15Z|STATUS_SCHEDULED|23|PIT|Pittsburgh Steelers|8-4|nfl/500/scoreboard/pit.png||30|JAX|Jacksonville Jaguars|8-4|nfl/500/scoreboard/jax.png||EverBank Stadium|ESPN|JAX -6|37.5|14|2|0|DraftKings|
+G|nfl|401873124|2026-12-18T01:15Z|STATUS_SCHEDULED|25|SF|San Francisco 49ers|12-1|nfl/500/scoreboard/sf.png||24|LAC|Los Angeles Chargers|2-11|nfl/500/scoreboard/lac.png||SoFi Stadium|Prime Video|SF -12.5|47.5|15|2|0|DraftKings|
+G|nfl|401873125|2026-12-19T22Z|STATUS_SCHEDULED|26|SEA|Seattle Seahawks|8-5|nfl/500/scoreboard/sea.png||21|PHI|Philadelphia Eagles|4-9|nfl/500/scoreboard/phi.png||Lincoln Financial Field|Fox|SEA -10|38.5|15|2|0|DraftKings|
+G|nfl|401873126|2026-12-20T01:20Z|STATUS_SCHEDULED|3|CHI|Chicago Bears|11-2|nfl/500/scoreboard/chi.png||2|BUF|Buffalo Bills|11-2|nfl/500/scoreboard/buf.png||Highmark Stadium|CBS|BUF -2.5|53.5|15|2|0|DraftKings|
+G|nfl|401873133|2026-12-20T18Z|STATUS_SCHEDULED|15|MIA|Miami Dolphins|1-12|nfl/500/scoreboard/mia.png||9|GB|Green Bay Packers|7-6|nfl/500/scoreboard/gb.png||Lambeau Field|Fox|GB -14|43.5|15|2|0|DraftKings|
+G|nfl|401873131|2026-12-20T18Z|STATUS_SCHEDULED|11|IND|Indianapolis Colts|4-9|nfl/500/scoreboard/ind.png||10|TEN|Tennessee Titans|2-11|nfl/500/scoreboard/ten.png||Nissan Stadium|CBS|TEN -1.5|47.5|15|2|0|DraftKings|
+G|nfl|401873130|2026-12-20T18Z|STATUS_SCHEDULED|5|CLE|Cleveland Browns|8-5|nfl/500/scoreboard/cle.png||19|NYG|New York Giants|7-5-1|nfl/500/scoreboard/nyg.png||MetLife Stadium|CBS|NYG -2.5|38.5|15|2|0|DraftKings|
 G|nfl|401873128|2026-12-20T18Z|STATUS_SCHEDULED|33|BAL|Baltimore Ravens|4-9|nfl/500/scoreboard/bal.png||23|PIT|Pittsburgh Steelers|8-4|nfl/500/scoreboard/pit.png||Acrisure Stadium|CBS|PIT -3|40.5|15|2|0|DraftKings|
 G|nfl|401873134|2026-12-20T18Z|STATUS_SCHEDULED|18|NO|New Orleans Saints|3-10|nfl/500/scoreboard/no.png||27|TB|Tampa Bay Buccaneers|5-8|nfl/500/scoreboard/tb.png||Raymond James Stadium|Fox|TB -6.5|44.5|15|2|0|DraftKings|
-G|nfl|401873127|2026-12-20T18Z|STATUS_SCHEDULED|1|ATL|Atlanta Falcons|3-10|nfl/500/scoreboard/atl.png||28|WSH|Washington Commanders|6-6-1|nfl/500/scoreboard/wsh.png||Northwest Stadium|Fox|WSH -5.5|40.5|15|2|0|DraftKings|
-G|nfl|401873129|2026-12-20T18Z|STATUS_SCHEDULED|4|CIN|Cincinnati Bengals|9-4|nfl/500/scoreboard/cin.png||29|CAR|Carolina Panthers|7-6|nfl/500/scoreboard/car.png||Bank of America Stadium|Fox|CIN -3|52.5|15|2|0|DraftKings|
-G|nfl|401873132|2026-12-20T18Z|STATUS_SCHEDULED|30|JAX|Jacksonville Jaguars|8-4|nfl/500/scoreboard/jax.png||34|HOU|Houston Texans|5-8|nfl/500/scoreboard/hou.png||Reliant Stadium|CBS|JAX -1.5|47.5|15|2|0|DraftKings|
-G|nfl|401873135|2026-12-20T21:05Z|STATUS_SCHEDULED|20|NYJ|New York Jets|4-9|nfl/500/scoreboard/nyj.png||22|ARI|Arizona Cardinals|4-9|nfl/500/scoreboard/ari.png||State Farm Stadium|Fox|NYJ -3|45.5|15|2|0|DraftKings|
-G|nfl|401873137|2026-12-20T21:25Z|STATUS_SCHEDULED|7|DEN|Denver Broncos|10-3|nfl/500/scoreboard/den.png||13|LV|Las Vegas Raiders|5-7|nfl/500/scoreboard/lv.png||Allegiant Stadium|CBS|DEN -4.5|44.5|15|2|0|DraftKings|
-G|nfl|401873136|2026-12-20T21:25Z|STATUS_SCHEDULED|6|DAL|Dallas Cowboys|5-8|nfl/500/scoreboard/dal.png||14|LAR|Los Angeles Rams|7-5|nfl/500/scoreboard/lar.png||SoFi Stadium|CBS|LAR -6|51.5|15|2|0|DraftKings|
-G|nfl|401873138|2026-12-21T01:20Z|STATUS_SCHEDULED|8|DET|Detroit Lions|10-3|nfl/500/scoreboard/det.png||16|MIN|Minnesota Vikings|10-3|nfl/500/scoreboard/min.png||U.S. Bank Stadium|NBC|MIN -2.5|46.5|15|2|0|DraftKings|
+G|nfl|401873127|2026-12-20T18Z|STATUS_SCHEDULED|1|ATL|Atlanta Falcons|3-10|nfl/500/scoreboard/atl.png||28|WSH|Washington Commanders|6-6-1|nfl/500/scoreboard/wsh.png||Northwest Stadium|Fox|WSH -6|40.5|15|2|0|DraftKings|
+G|nfl|401873129|2026-12-20T18Z|STATUS_SCHEDULED|4|CIN|Cincinnati Bengals|9-4|nfl/500/scoreboard/cin.png||29|CAR|Carolina Panthers|7-6|nfl/500/scoreboard/car.png||Bank of America Stadium|Fox|CIN -3.5|52.5|15|2|0|DraftKings|
+G|nfl|401873132|2026-12-20T18Z|STATUS_SCHEDULED|30|JAX|Jacksonville Jaguars|8-4|nfl/500/scoreboard/jax.png||34|HOU|Houston Texans|5-8|nfl/500/scoreboard/hou.png||Reliant Stadium|CBS|JAX -2.5|47.5|15|2|0|DraftKings|
+G|nfl|401873135|2026-12-20T21:05Z|STATUS_SCHEDULED|20|NYJ|New York Jets|4-9|nfl/500/scoreboard/nyj.png||22|ARI|Arizona Cardinals|4-9|nfl/500/scoreboard/ari.png||State Farm Stadium|Fox|NYJ -3.5|45.5|15|2|0|DraftKings|
+G|nfl|401873137|2026-12-20T21:25Z|STATUS_SCHEDULED|7|DEN|Denver Broncos|10-3|nfl/500/scoreboard/den.png||13|LV|Las Vegas Raiders|5-8|nfl/500/scoreboard/lv.png||Allegiant Stadium|CBS|DEN -5.5|44.5|15|2|0|DraftKings|
+G|nfl|401873136|2026-12-20T21:25Z|STATUS_SCHEDULED|6|DAL|Dallas Cowboys|5-8|nfl/500/scoreboard/dal.png||14|LAR|Los Angeles Rams|7-6|nfl/500/scoreboard/lar.png||SoFi Stadium|CBS|LAR -5.5|51.5|15|2|0|DraftKings|
+G|nfl|401873138|2026-12-21T01:20Z|STATUS_SCHEDULED|8|DET|Detroit Lions|10-3|nfl/500/scoreboard/det.png||16|MIN|Minnesota Vikings|10-3|nfl/500/scoreboard/min.png||U.S. Bank Stadium|NBC|MIN -3.5|46.5|15|2|0|DraftKings|
 G|cfb|401874403|2026-12-15T22:30Z|STATUS_SCHEDULED|338|KENN|Kennesaw State Owls|6-6|ncaa/500/338.png||202|TLSA|Tulsa Golden Hurricane|7-5|ncaa/500/202.png||Cramton Bowl|ESPN|TLSA -6.5|53.5|1|3|1|DraftKings|IS4S Salute to Veterans Bowl
 G|cfb|401874404|2026-12-16T02Z|STATUS_SCHEDULED|2084|BUFF|Buffalo Bulls|9-4|ncaa/500/2084.png||249|UNT|North Texas Mean Green|8-5|ncaa/500/249.png||Ford Center At The Star|ESPN|UNT -11.5|57.5|1|3|1|DraftKings|Frisco Football Classic
 G|cfb|401932016|2026-12-17T00:30Z|STATUS_SCHEDULED|6|USA|South Alabama Jaguars|7-5|ncaa/500/6.png||278|FRES|Fresno State Bulldogs|6-6|ncaa/500/278.png||Hiram Bithorn Stadium|CBSSN|FRES -4|55.5|1|3|1|DraftKings|TransPerfect San Juan Bowl
-G|cfb|401874405|2026-12-18T16Z|STATUS_SCHEDULED|41|CONN|UConn Huskies|7-5|ncaa/500/41.png||2226|FAU|Florida Atlantic Owls|8-4|ncaa/500/2226.png||Flagler Credit Union Stadium|ESPN|CONN -3|65.5|1|3|0|DraftKings|CURE Auto Insurance Boca Raton Bowl
+G|cfb|401874405|2026-12-18T16Z|STATUS_SCHEDULED|41|CONN|UConn Huskies|7-5|ncaa/500/41.png||2226|FAU|Florida Atlantic Owls|8-4|ncaa/500/2226.png||Flagler Credit Union Stadium|ESPN|CONN -2.5|65.5|1|3|0|DraftKings|CURE Auto Insurance Boca Raton Bowl
 G|cfb|401874406|2026-12-18T19:30Z|STATUS_SCHEDULED|2132|CIN|Cincinnati Bearcats|6-6|ncaa/500/2132.png||333|ALA|Alabama Crimson Tide|9-3|ncaa/500/333.png|13|Raymond James Stadium|ESPN|ALA -14|54.5|1|3|1|DraftKings|Union Home Mortgage Gasparilla Bowl
 G|cfb|401874295|2026-12-19T01Z|STATUS_SCHEDULED|84|IU|Indiana Hoosiers|11-2|ncaa/500/84.png|9|252|BYU|BYU Cougars|10-2|ncaa/500/252.png|8|LaVell Edwards Stadium|ESPN|BYU -1.5|44.5|1|3|0|DraftKings|College Football Playoff First Round Game
 G|cfb|401874296|2026-12-19T17Z|STATUS_SCHEDULED|2294|IOWA|Iowa Hawkeyes|10-2|ncaa/500/2294.png|11|2633|TENN|Tennessee Volunteers|10-2|ncaa/500/2633.png|6|Neyland Stadium|ABC,ESPN|TENN -4|36.5|1|3|0|DraftKings|College Football Playoff First Round Game
@@ -41,7 +41,7 @@ G|cfb|401874407|2026-12-21T16Z|STATUS_SCHEDULED|2026|APP|App State Mountaineers|
 G|cfb|401874408|2026-12-21T19:30Z|STATUS_SCHEDULED|2711|WMU|Western Michigan Broncos|8-4|ncaa/500/2711.png||326|TXST|Texas State Bobcats|7-5|ncaa/500/326.png||Albertsons Stadium|ESPN|TXST -12.5|56.5|1|3|1|DraftKings|Famous Idaho Potato Bowl
 G|cfb|401874409|2026-12-22T18:30Z|STATUS_SCHEDULED|48|DEL|Delaware Blue Hens|6-6|ncaa/500/48.png||193|M-OH|Miami (OH) RedHawks|8-4|ncaa/500/193.png||Juan Ramón Loubriel Stadium|ESPN|DEL -3|55.5|1|3|1|DraftKings|Sanders Grossman Law Puerto Rico Bowl
 G|cfb|401874410|2026-12-22T22Z|STATUS_SCHEDULED|2649|TOL|Toledo Rockets|11-2|ncaa/500/2649.png||290|GASO|Georgia Southern Eagles|9-4|ncaa/500/290.png||Acrisure Bounce House|ESPN|GASO -7.5|51.5|1|3|1|DraftKings|StaffDNA Cure Bowl
-G|cfb|401874411|2026-12-23T01:30Z|STATUS_SCHEDULED|9|ASU|Arizona State Sun Devils|6-6|ncaa/500/9.png||264|WASH|Washington Huskies|8-4|ncaa/500/264.png|22|Independence Stadium|ESPN|WASH -5.5|49.5|1|3|1|DraftKings|Radiance Technologies Independence Bowl
+G|cfb|401874411|2026-12-23T01:30Z|STATUS_SCHEDULED|9|ASU|Arizona State Sun Devils|6-6|ncaa/500/9.png||264|WASH|Washington Huskies|8-4|ncaa/500/264.png|22|Independence Stadium|ESPN|WASH -6|49.5|1|3|1|DraftKings|Radiance Technologies Independence Bowl
 G|cfb|401874412|2026-12-23T19Z|STATUS_SCHEDULED|309|UL|Louisiana Ragin' Cajuns|9-3|ncaa/500/309.png||55|JXST|Jacksonville State Gamecocks|10-3|ncaa/500/55.png||Caesars Superdome|ESPN|UL -2.5|50.5|1|3|1|DraftKings|AWM New Orleans Bowl
 G|cfb|401874413|2026-12-23T22:30Z|STATUS_SCHEDULED|2636|UTSA|UTSA Roadrunners|11-2|ncaa/500/2636.png||2005|AFA|Air Force Falcons|9-3|ncaa/500/2005.png||Amon G. Carter Stadium|ESPN|AF -8.5|53.5|1|3|1|DraftKings|Lockheed Martin Armed Forces Bowl
 G|cfb|401915245|2026-12-24T00:30Z|STATUS_SCHEDULED|24|STAN|Stanford Cardinal|7-5|ncaa/500/24.png||204|ORST|Oregon State Beavers|7-5|ncaa/500/204.png||Snapdragon Stadium|CW|ORST -2.5|65.5|1|3|1|DraftKings|San Diego County Credit Union Poinsettia Bowl
@@ -77,37 +77,37 @@ G|cfb|401874301|2027-01-16T00:30Z|STATUS_SCHEDULED|-2|TBD|TBD||||-1|TBD|TBD||||C
 G|cfb|401874322|2027-01-26T00:30Z|STATUS_SCHEDULED|-2|TBD|TBD||||-1|TBD|TBD||||Allegiant Stadium|ABC,ESPN|||1|3|1||College Football Playoff National Championship Presented by AT&T
 G|nba|401910098|2026-12-13T20Z|STATUS_FINAL|2|BOS|Boston Celtics|17-8|nba/500/scoreboard/bos.png||17|BKN|Brooklyn Nets|8-16|nba/500/scoreboard/bkn.png||Barclays Center|DAZN (YES)||||2|0||
 G|nba|401910099|2026-12-13T20:30Z|STATUS_FINAL|28|TOR|Toronto Raptors|10-14|nba/500/scoreboard/tor.png||25|OKC|Oklahoma City Thunder|13-12|nba/500/scoreboard/okc.png||Paycom Center|KSBI,Thunder App||||2|0||
-G|nba|401910100|2026-12-13T22Z|STATUS_IN_PROGRESS|8|DET|Detroit Pistons|15-8|nba/500/scoreboard/det.png||11|IND|Indiana Pacers|9-15|nba/500/scoreboard/ind.png||Gainbridge Fieldhouse|DAZN IND||||2|0||
-G|nba|401910101|2026-12-13T23Z|STATUS_HALFTIME|10|HOU|Houston Rockets|19-5|nba/500/scoreboard/hou.png||4|CHI|Chicago Bulls|9-14|nba/500/scoreboard/chi.png||United Center|||||2|0||
-G|nba|401910102|2026-12-14T00Z|STATUS_SCHEDULED|12|LAC|LA Clippers|5-18|nba/500/scoreboard/lac.png||24|SA|San Antonio Spurs|20-5|nba/500/scoreboard/sa.png||Frost Bank Center|DAZN SAS,ClipperVision|SA -9.5|217.5||2|0|DraftKings|
-G|nba|401910103|2026-12-14T02Z|STATUS_SCHEDULED|3|NO|New Orleans Pelicans|7-18|nba/500/scoreboard/no.png||23|SAC|Sacramento Kings|3-20|nba/500/scoreboard/sac.png||Golden 1 Center|GCSEN,Pelicans.com|NO -4.5|230.5||2|0|DraftKings|
-G|nba|401910104|2026-12-15T00Z|STATUS_SCHEDULED|28|TOR|Toronto Raptors|10-14|nba/500/scoreboard/tor.png||30|CHA|Charlotte Hornets|6-17|nba/500/scoreboard/cha.png||Spectrum Center|||||2|0||
-G|nba|401910105|2026-12-15T00Z|STATUS_SCHEDULED|17|BKN|Brooklyn Nets|8-16|nba/500/scoreboard/bkn.png||8|DET|Detroit Pistons|15-8|nba/500/scoreboard/det.png||Little Caesars Arena|DAZN (YES)||||2|0||
-G|nba|401910106|2026-12-15T00Z|STATUS_SCHEDULED|20|PHI|Philadelphia 76ers|18-8|nba/500/scoreboard/phi.png||19|ORL|Orlando Magic|12-11|nba/500/scoreboard/orl.png||Kia Center|NBCSN|PHI -2.5|209.5||2|0|DraftKings|
-G|nba|401910107|2026-12-15T00:30Z|STATUS_SCHEDULED|27|WSH|Washington Wizards|9-16|nba/500/scoreboard/wsh.png||2|BOS|Boston Celtics|17-8|nba/500/scoreboard/bos.png||TD Garden|MNMT||||2|0||
-G|nba|401910108|2026-12-15T01Z|STATUS_SCHEDULED|14|MIA|Miami Heat|16-8|nba/500/scoreboard/mia.png||4|CHI|Chicago Bulls|9-14|nba/500/scoreboard/chi.png||United Center|||||2|0||
-G|nba|401910109|2026-12-15T01Z|STATUS_SCHEDULED|15|MIL|Milwaukee Bucks|5-21|nba/500/scoreboard/mil.png||6|DAL|Dallas Mavericks|13-10|nba/500/scoreboard/dal.png||American Airlines Center|KFAA-TV,MavsTV,MyMi,Bucks App||||2|0||
-G|nba|401910110|2026-12-15T01Z|STATUS_SCHEDULED|9|GS|Golden State Warriors|14-10|nba/500/scoreboard/gs.png||29|MEM|Memphis Grizzlies|17-9|nba/500/scoreboard/mem.png||FedExForum|DAZN MEM||||2|0||
-G|nba|401910111|2026-12-15T01:30Z|STATUS_SCHEDULED|18|NY|New York Knicks|13-12|nba/500/scoreboard/ny.png||10|HOU|Houston Rockets|19-5|nba/500/scoreboard/hou.png||Toyota Center (Houston)|||||2|0||
-G|nba|401910112|2026-12-15T02Z|STATUS_SCHEDULED|1|ATL|Atlanta Hawks|15-9|nba/500/scoreboard/atl.png||21|PHX|Phoenix Suns|10-14|nba/500/scoreboard/phx.png||Mortgage Matchup Center|Suns Live,Arizona's Family 3TV||||2|0||
-G|nba|401910113|2026-12-15T02Z|STATUS_SCHEDULED|16|MIN|Minnesota Timberwolves|19-7|nba/500/scoreboard/min.png||26|UTAH|Utah Jazz|7-19|nba/500/scoreboard/utah.png||Delta Center|KJZZ-TV,Jazz+,DAZN MIN||||2|0||
-G|nba|401910114|2026-12-15T03Z|STATUS_SCHEDULED|3|NO|New Orleans Pelicans|7-18|nba/500/scoreboard/no.png||13|LAL|Los Angeles Lakers|18-6|nba/500/scoreboard/lal.png||crypto.com Arena|NBA TV,Spectrum Sports Net,Spectrum Sports Net +,GCSEN,Pelicans.com||||2|0||
-G|nba|401910115|2026-12-16T01Z|STATUS_SCHEDULED|24|SA|San Antonio Spurs|20-5|nba/500/scoreboard/sa.png||5|CLE|Cleveland Cavaliers|10-15|nba/500/scoreboard/cle.png||Rocket Arena|NBC||||2|0||
+G|nba|401910100|2026-12-13T22Z|STATUS_FINAL|8|DET|Detroit Pistons|15-9|nba/500/scoreboard/det.png||11|IND|Indiana Pacers|10-15|nba/500/scoreboard/ind.png||Gainbridge Fieldhouse|DAZN IND||||2|0||
+G|nba|401910101|2026-12-13T23Z|STATUS_FINAL|10|HOU|Houston Rockets|19-6|nba/500/scoreboard/hou.png||4|CHI|Chicago Bulls|10-14|nba/500/scoreboard/chi.png||United Center|||||2|0||
+G|nba|401910102|2026-12-14T00Z|STATUS_FINAL|12|LAC|LA Clippers|5-19|nba/500/scoreboard/lac.png||24|SA|San Antonio Spurs|21-5|nba/500/scoreboard/sa.png||Frost Bank Center|DAZN SAS,ClipperVision||||2|0||
+G|nba|401910103|2026-12-14T02Z|STATUS_FINAL|3|NO|New Orleans Pelicans|8-18|nba/500/scoreboard/no.png||23|SAC|Sacramento Kings|3-21|nba/500/scoreboard/sac.png||Golden 1 Center|GCSEN,Pelicans.com||||2|0||
+G|nba|401910104|2026-12-15T00Z|STATUS_SCHEDULED|28|TOR|Toronto Raptors|10-14|nba/500/scoreboard/tor.png||30|CHA|Charlotte Hornets|6-17|nba/500/scoreboard/cha.png||Spectrum Center||TOR -1.5|210.5||2|0|DraftKings|
+G|nba|401910105|2026-12-15T00Z|STATUS_SCHEDULED|17|BKN|Brooklyn Nets|8-16|nba/500/scoreboard/bkn.png||8|DET|Detroit Pistons|15-9|nba/500/scoreboard/det.png||Little Caesars Arena|DAZN (YES)|DET -8.5|212.5||2|0|DraftKings|
+G|nba|401910106|2026-12-15T00Z|STATUS_SCHEDULED|20|PHI|Philadelphia 76ers|18-8|nba/500/scoreboard/phi.png||19|ORL|Orlando Magic|12-11|nba/500/scoreboard/orl.png||Kia Center|NBCSN|PHI -2.5|210.5||2|0|DraftKings|
+G|nba|401910107|2026-12-15T00:30Z|STATUS_SCHEDULED|27|WSH|Washington Wizards|9-16|nba/500/scoreboard/wsh.png||2|BOS|Boston Celtics|17-8|nba/500/scoreboard/bos.png||TD Garden|MNMT|BOS -10.5|212.5||2|0|DraftKings|
+G|nba|401910108|2026-12-15T01Z|STATUS_SCHEDULED|14|MIA|Miami Heat|16-8|nba/500/scoreboard/mia.png||4|CHI|Chicago Bulls|10-14|nba/500/scoreboard/chi.png||United Center||MIA -7.5|235.5||2|0|DraftKings|
+G|nba|401910109|2026-12-15T01Z|STATUS_SCHEDULED|15|MIL|Milwaukee Bucks|5-21|nba/500/scoreboard/mil.png||6|DAL|Dallas Mavericks|13-10|nba/500/scoreboard/dal.png||American Airlines Center|KFAA-TV,MavsTV,MyMi,Bucks App|DAL -7.5|231.5||2|0|DraftKings|
+G|nba|401910110|2026-12-15T01Z|STATUS_SCHEDULED|9|GS|Golden State Warriors|14-10|nba/500/scoreboard/gs.png||29|MEM|Memphis Grizzlies|17-9|nba/500/scoreboard/mem.png||FedExForum|DAZN MEM|GS -1.5|223.5||2|0|DraftKings|
+G|nba|401910111|2026-12-15T01:30Z|STATUS_SCHEDULED|18|NY|New York Knicks|13-12|nba/500/scoreboard/ny.png||10|HOU|Houston Rockets|19-6|nba/500/scoreboard/hou.png||Toyota Center (Houston)||HOU -4.5|212.5||2|0|DraftKings|
+G|nba|401910112|2026-12-15T02Z|STATUS_SCHEDULED|1|ATL|Atlanta Hawks|15-9|nba/500/scoreboard/atl.png||21|PHX|Phoenix Suns|10-14|nba/500/scoreboard/phx.png||Mortgage Matchup Center|Suns Live,Arizona's Family 3TV|PHX -2.5|222.5||2|0|DraftKings|
+G|nba|401910113|2026-12-15T02Z|STATUS_SCHEDULED|16|MIN|Minnesota Timberwolves|19-7|nba/500/scoreboard/min.png||26|UTAH|Utah Jazz|7-19|nba/500/scoreboard/utah.png||Delta Center|KJZZ-TV,Jazz+,DAZN MIN|MIN -5.5|222.5||2|0|DraftKings|
+G|nba|401910114|2026-12-15T03Z|STATUS_SCHEDULED|3|NO|New Orleans Pelicans|8-18|nba/500/scoreboard/no.png||13|LAL|Los Angeles Lakers|18-6|nba/500/scoreboard/lal.png||crypto.com Arena|NBA TV,Spectrum Sports Net,Spectrum Sports Net +,GCSEN,Pelicans.com|LAL -6.5|228.5||2|0|DraftKings|
+G|nba|401910115|2026-12-16T01Z|STATUS_SCHEDULED|24|SA|San Antonio Spurs|21-5|nba/500/scoreboard/sa.png||5|CLE|Cleveland Cavaliers|10-15|nba/500/scoreboard/cle.png||Rocket Arena|NBC||||2|0||
 G|nba|401910116|2026-12-16T04Z|STATUS_SCHEDULED|7|DEN|Denver Nuggets|13-10|nba/500/scoreboard/den.png||22|POR|Portland Trail Blazers|15-10|nba/500/scoreboard/por.png||Moda Center|NBC||||2|0||
 G|nba|401910117|2026-12-17T00Z|STATUS_SCHEDULED|27|WSH|Washington Wizards|9-16|nba/500/scoreboard/wsh.png||2|BOS|Boston Celtics|17-8|nba/500/scoreboard/bos.png||TD Garden|ESPN,MNMT||||2|0||
-G|nba|401910118|2026-12-17T00Z|STATUS_SCHEDULED|12|LAC|LA Clippers|5-18|nba/500/scoreboard/lac.png||30|CHA|Charlotte Hornets|6-17|nba/500/scoreboard/cha.png||Spectrum Center|ClipperVision||||2|0||
-G|nba|401910119|2026-12-17T00Z|STATUS_SCHEDULED|21|PHX|Phoenix Suns|10-14|nba/500/scoreboard/phx.png||8|DET|Detroit Pistons|15-8|nba/500/scoreboard/det.png||Little Caesars Arena|Suns Live,Arizona's Family 3TV||||2|0||
-G|nba|401910120|2026-12-17T00Z|STATUS_SCHEDULED|9|GS|Golden State Warriors|14-10|nba/500/scoreboard/gs.png||11|IND|Indiana Pacers|9-15|nba/500/scoreboard/ind.png||Gainbridge Fieldhouse|DAZN IND||||2|0||
+G|nba|401910118|2026-12-17T00Z|STATUS_SCHEDULED|12|LAC|LA Clippers|5-19|nba/500/scoreboard/lac.png||30|CHA|Charlotte Hornets|6-17|nba/500/scoreboard/cha.png||Spectrum Center|ClipperVision||||2|0||
+G|nba|401910119|2026-12-17T00Z|STATUS_SCHEDULED|21|PHX|Phoenix Suns|10-14|nba/500/scoreboard/phx.png||8|DET|Detroit Pistons|15-9|nba/500/scoreboard/det.png||Little Caesars Arena|Suns Live,Arizona's Family 3TV||||2|0||
+G|nba|401910120|2026-12-17T00Z|STATUS_SCHEDULED|9|GS|Golden State Warriors|14-10|nba/500/scoreboard/gs.png||11|IND|Indiana Pacers|10-15|nba/500/scoreboard/ind.png||Gainbridge Fieldhouse|DAZN IND||||2|0||
 G|nba|401910121|2026-12-17T00Z|STATUS_SCHEDULED|5|CLE|Cleveland Cavaliers|10-15|nba/500/scoreboard/cle.png||19|ORL|Orlando Magic|12-11|nba/500/scoreboard/orl.png||Kia Center|DAZN CLE||||2|0||
 G|nba|401910122|2026-12-17T00:30Z|STATUS_SCHEDULED|6|DAL|Dallas Mavericks|13-10|nba/500/scoreboard/dal.png||17|BKN|Brooklyn Nets|8-16|nba/500/scoreboard/bkn.png||Barclays Center|DAZN (YES),KFAA-TV,MavsTV||||2|0||
-G|nba|401910123|2026-12-17T00:30Z|STATUS_SCHEDULED|24|SA|San Antonio Spurs|20-5|nba/500/scoreboard/sa.png||28|TOR|Toronto Raptors|10-14|nba/500/scoreboard/tor.png||Scotiabank Arena|DAZN SAS||||2|0||
-G|nba|401910124|2026-12-17T01Z|STATUS_SCHEDULED|26|UTAH|Utah Jazz|7-19|nba/500/scoreboard/utah.png||4|CHI|Chicago Bulls|9-14|nba/500/scoreboard/chi.png||United Center|KJZZ-TV,Jazz+||||2|0||
+G|nba|401910123|2026-12-17T00:30Z|STATUS_SCHEDULED|24|SA|San Antonio Spurs|21-5|nba/500/scoreboard/sa.png||28|TOR|Toronto Raptors|10-14|nba/500/scoreboard/tor.png||Scotiabank Arena|DAZN SAS||||2|0||
+G|nba|401910124|2026-12-17T01Z|STATUS_SCHEDULED|26|UTAH|Utah Jazz|7-19|nba/500/scoreboard/utah.png||4|CHI|Chicago Bulls|10-14|nba/500/scoreboard/chi.png||United Center|KJZZ-TV,Jazz+||||2|0||
 G|nba|401910125|2026-12-17T01Z|STATUS_SCHEDULED|14|MIA|Miami Heat|16-8|nba/500/scoreboard/mia.png||29|MEM|Memphis Grizzlies|17-9|nba/500/scoreboard/mem.png||FedExForum|||||2|0||
-G|nba|401910126|2026-12-17T01Z|STATUS_SCHEDULED|18|NY|New York Knicks|13-12|nba/500/scoreboard/ny.png||3|NO|New Orleans Pelicans|7-18|nba/500/scoreboard/no.png||Smoothie King Center|GCSEN,Pelicans.com||||2|0||
-G|nba|401910127|2026-12-17T01Z|STATUS_SCHEDULED|23|SAC|Sacramento Kings|3-20|nba/500/scoreboard/sac.png||25|OKC|Oklahoma City Thunder|13-12|nba/500/scoreboard/okc.png||Paycom Center|KSBI,Thunder App||||2|0||
-G|nba|401910128|2026-12-17T01:30Z|STATUS_SCHEDULED|15|MIL|Milwaukee Bucks|5-21|nba/500/scoreboard/mil.png||10|HOU|Houston Rockets|19-5|nba/500/scoreboard/hou.png||Toyota Center (Houston)|MyMi,Bucks App||||2|0||
+G|nba|401910126|2026-12-17T01Z|STATUS_SCHEDULED|18|NY|New York Knicks|13-12|nba/500/scoreboard/ny.png||3|NO|New Orleans Pelicans|8-18|nba/500/scoreboard/no.png||Smoothie King Center|GCSEN,Pelicans.com||||2|0||
+G|nba|401910127|2026-12-17T01Z|STATUS_SCHEDULED|23|SAC|Sacramento Kings|3-21|nba/500/scoreboard/sac.png||25|OKC|Oklahoma City Thunder|13-12|nba/500/scoreboard/okc.png||Paycom Center|KSBI,Thunder App||||2|0||
+G|nba|401910128|2026-12-17T01:30Z|STATUS_SCHEDULED|15|MIL|Milwaukee Bucks|5-21|nba/500/scoreboard/mil.png||10|HOU|Houston Rockets|19-6|nba/500/scoreboard/hou.png||Toyota Center (Houston)|MyMi,Bucks App||||2|0||
 G|nba|401910129|2026-12-17T02:30Z|STATUS_SCHEDULED|13|LAL|Los Angeles Lakers|18-6|nba/500/scoreboard/lal.png||16|MIN|Minnesota Timberwolves|19-7|nba/500/scoreboard/min.png||Target Center|ESPN,Spectrum Sports Net,Spectrum Sports Net +,DAZN MIN||||2|0||
-G|nba|401910130|2026-12-18T00Z|STATUS_SCHEDULED|22|POR|Portland Trail Blazers|15-10|nba/500/scoreboard/por.png||11|IND|Indiana Pacers|9-15|nba/500/scoreboard/ind.png||Gainbridge Fieldhouse|BlazerVision||||2|0||
+G|nba|401910130|2026-12-18T00Z|STATUS_SCHEDULED|22|POR|Portland Trail Blazers|15-10|nba/500/scoreboard/por.png||11|IND|Indiana Pacers|10-15|nba/500/scoreboard/ind.png||Gainbridge Fieldhouse|BlazerVision||||2|0||
 G|nba|401910131|2026-12-18T00Z|STATUS_SCHEDULED|6|DAL|Dallas Mavericks|13-10|nba/500/scoreboard/dal.png||20|PHI|Philadelphia 76ers|18-8|nba/500/scoreboard/phi.png||Xfinity Mobile Arena|NBA TV,KFAA-TV,MavsTV||||2|0||
 G|nba|401910132|2026-12-18T02Z|STATUS_SCHEDULED|1|ATL|Atlanta Hawks|15-9|nba/500/scoreboard/atl.png||7|DEN|Denver Nuggets|13-10|nba/500/scoreboard/den.png||Ball Arena|||||2|0||
 G|nba|401910133|2026-12-19T00Z|STATUS_SCHEDULED|25|OKC|Oklahoma City Thunder|13-12|nba/500/scoreboard/okc.png||30|CHA|Charlotte Hornets|6-17|nba/500/scoreboard/cha.png||Spectrum Center|KSBI,Thunder App||||2|0||
@@ -115,34 +115,31 @@ G|nba|401910135|2026-12-19T00Z|STATUS_SCHEDULED|18|NY|New York Knicks|13-12|nba/
 G|nba|401910139|2026-12-19T00Z|STATUS_SCHEDULED|9|GS|Golden State Warriors|14-10|nba/500/scoreboard/gs.png||28|TOR|Toronto Raptors|10-14|nba/500/scoreboard/tor.png||Scotiabank Arena|Prime Video||||2|0||
 G|nba|401910136|2026-12-19T00:30Z|STATUS_SCHEDULED|26|UTAH|Utah Jazz|7-19|nba/500/scoreboard/utah.png||2|BOS|Boston Celtics|17-8|nba/500/scoreboard/bos.png||TD Garden|KJZZ-TV,Jazz+||||2|0||
 G|nba|401910137|2026-12-19T00:30Z|STATUS_SCHEDULED|19|ORL|Orlando Magic|12-11|nba/500/scoreboard/orl.png||17|BKN|Brooklyn Nets|8-16|nba/500/scoreboard/bkn.png||Barclays Center|DAZN (YES)||||2|0||
-G|nba|401910138|2026-12-19T00:30Z|STATUS_SCHEDULED|5|CLE|Cleveland Cavaliers|10-15|nba/500/scoreboard/cle.png||8|DET|Detroit Pistons|15-8|nba/500/scoreboard/det.png||Little Caesars Arena|||||2|0||
-G|nba|401910134|2026-12-19T01Z|STATUS_SCHEDULED|12|LAC|LA Clippers|5-18|nba/500/scoreboard/lac.png||14|MIA|Miami Heat|16-8|nba/500/scoreboard/mia.png||Kaseya Center|ClipperVision||||2|0||
-G|nba|401910140|2026-12-19T01Z|STATUS_SCHEDULED|10|HOU|Houston Rockets|19-5|nba/500/scoreboard/hou.png||29|MEM|Memphis Grizzlies|17-9|nba/500/scoreboard/mem.png||FedExForum|DAZN MEM||||2|0||
+G|nba|401910138|2026-12-19T00:30Z|STATUS_SCHEDULED|5|CLE|Cleveland Cavaliers|10-15|nba/500/scoreboard/cle.png||8|DET|Detroit Pistons|15-9|nba/500/scoreboard/det.png||Little Caesars Arena|||||2|0||
+G|nba|401910134|2026-12-19T01Z|STATUS_SCHEDULED|12|LAC|LA Clippers|5-19|nba/500/scoreboard/lac.png||14|MIA|Miami Heat|16-8|nba/500/scoreboard/mia.png||Kaseya Center|ClipperVision||||2|0||
+G|nba|401910140|2026-12-19T01Z|STATUS_SCHEDULED|10|HOU|Houston Rockets|19-6|nba/500/scoreboard/hou.png||29|MEM|Memphis Grizzlies|17-9|nba/500/scoreboard/mem.png||FedExForum|DAZN MEM||||2|0||
 G|nba|401910141|2026-12-19T01Z|STATUS_SCHEDULED|21|PHX|Phoenix Suns|10-14|nba/500/scoreboard/phx.png||15|MIL|Milwaukee Bucks|5-21|nba/500/scoreboard/mil.png||Fiserv Forum|Suns Live,Arizona's Family 3TV,MyMi,Bucks App||||2|0||
 G|nba|401910142|2026-12-19T01Z|STATUS_SCHEDULED|13|LAL|Los Angeles Lakers|18-6|nba/500/scoreboard/lal.png||16|MIN|Minnesota Timberwolves|19-7|nba/500/scoreboard/min.png||Target Center|Spectrum Sports Net,Spectrum Sports Net +||||2|0||
-G|nba|401910143|2026-12-19T01Z|STATUS_SCHEDULED|23|SAC|Sacramento Kings|3-20|nba/500/scoreboard/sac.png||3|NO|New Orleans Pelicans|7-18|nba/500/scoreboard/no.png||Smoothie King Center|GCSEN,Pelicans.com||||2|0||
-G|nba|401910144|2026-12-19T01Z|STATUS_SCHEDULED|4|CHI|Chicago Bulls|9-14|nba/500/scoreboard/chi.png||24|SA|San Antonio Spurs|20-5|nba/500/scoreboard/sa.png||Frost Bank Center|DAZN SAS||||2|0||
+G|nba|401910143|2026-12-19T01Z|STATUS_SCHEDULED|23|SAC|Sacramento Kings|3-21|nba/500/scoreboard/sac.png||3|NO|New Orleans Pelicans|8-18|nba/500/scoreboard/no.png||Smoothie King Center|GCSEN,Pelicans.com||||2|0||
+G|nba|401910144|2026-12-19T01Z|STATUS_SCHEDULED|4|CHI|Chicago Bulls|10-14|nba/500/scoreboard/chi.png||24|SA|San Antonio Spurs|21-5|nba/500/scoreboard/sa.png||Frost Bank Center|DAZN SAS||||2|0||
 G|nba|401910145|2026-12-19T23Z|STATUS_SCHEDULED|22|POR|Portland Trail Blazers|15-10|nba/500/scoreboard/por.png||30|CHA|Charlotte Hornets|6-17|nba/500/scoreboard/cha.png||Spectrum Center|KUNP 16,BlazerVision||||2|0||
 G|nba|401910146|2026-12-20T00Z|STATUS_SCHEDULED|19|ORL|Orlando Magic|12-11|nba/500/scoreboard/orl.png||1|ATL|Atlanta Hawks|15-9|nba/500/scoreboard/atl.png||State Farm Arena|||||2|0||
-G|nba|401910147|2026-12-20T01Z|STATUS_SCHEDULED|4|CHI|Chicago Bulls|9-14|nba/500/scoreboard/chi.png||6|DAL|Dallas Mavericks|13-10|nba/500/scoreboard/dal.png||American Airlines Center|KFAA-TV,MavsTV||||2|0||
+G|nba|401910147|2026-12-20T01Z|STATUS_SCHEDULED|4|CHI|Chicago Bulls|10-14|nba/500/scoreboard/chi.png||6|DAL|Dallas Mavericks|13-10|nba/500/scoreboard/dal.png||American Airlines Center|KFAA-TV,MavsTV||||2|0||
 G|nba|401910148|2026-12-20T02Z|STATUS_SCHEDULED|13|LAL|Los Angeles Lakers|18-6|nba/500/scoreboard/lal.png||7|DEN|Denver Nuggets|13-10|nba/500/scoreboard/den.png||Ball Arena|NBA TV,Spectrum Sports Net,Spectrum Sports Net +||||2|0||
 G|nba|401910149|2026-12-20T20Z|STATUS_SCHEDULED|27|WSH|Washington Wizards|9-16|nba/500/scoreboard/wsh.png||17|BKN|Brooklyn Nets|8-16|nba/500/scoreboard/bkn.png||Barclays Center|DAZN (YES),MNMT||||2|0||
-G|nba|401910150|2026-12-20T20:30Z|STATUS_SCHEDULED|10|HOU|Houston Rockets|19-5|nba/500/scoreboard/hou.png||28|TOR|Toronto Raptors|10-14|nba/500/scoreboard/tor.png||Scotiabank Arena|||||2|0||
+G|nba|401910150|2026-12-20T20:30Z|STATUS_SCHEDULED|10|HOU|Houston Rockets|19-6|nba/500/scoreboard/hou.png||28|TOR|Toronto Raptors|10-14|nba/500/scoreboard/tor.png||Scotiabank Arena|||||2|0||
 G|nba|401910151|2026-12-20T21Z|STATUS_SCHEDULED|21|PHX|Phoenix Suns|10-14|nba/500/scoreboard/phx.png||29|MEM|Memphis Grizzlies|17-9|nba/500/scoreboard/mem.png||FedExForum|Suns Live,Arizona's Family 3TV,DAZN MEM||||2|0||
 G|nba|401910152|2026-12-20T23Z|STATUS_SCHEDULED|26|UTAH|Utah Jazz|7-19|nba/500/scoreboard/utah.png||5|CLE|Cleveland Cavaliers|10-15|nba/500/scoreboard/cle.png||Rocket Arena|DAZN CLE,KJZZ-TV,Jazz+||||2|0||
-G|nba|401910153|2026-12-20T23Z|STATUS_SCHEDULED|23|SAC|Sacramento Kings|3-20|nba/500/scoreboard/sac.png||14|MIA|Miami Heat|16-8|nba/500/scoreboard/mia.png||Kaseya Center|||||2|0||
+G|nba|401910153|2026-12-20T23Z|STATUS_SCHEDULED|23|SAC|Sacramento Kings|3-21|nba/500/scoreboard/sac.png||14|MIA|Miami Heat|16-8|nba/500/scoreboard/mia.png||Kaseya Center|||||2|0||
 G|nba|401910154|2026-12-21T00Z|STATUS_SCHEDULED|25|OKC|Oklahoma City Thunder|13-12|nba/500/scoreboard/okc.png||1|ATL|Atlanta Hawks|15-9|nba/500/scoreboard/atl.png||State Farm Arena|KSBI,Thunder App||||2|0||
-G|nba|401910155|2026-12-21T00Z|STATUS_SCHEDULED|24|SA|San Antonio Spurs|20-5|nba/500/scoreboard/sa.png||3|NO|New Orleans Pelicans|7-18|nba/500/scoreboard/no.png||Smoothie King Center|GCSEN,Pelicans.com,DAZN SAS||||2|0||
-G|nba|401910156|2026-12-21T01Z|STATUS_SCHEDULED|8|DET|Detroit Pistons|15-8|nba/500/scoreboard/det.png||2|BOS|Boston Celtics|17-8|nba/500/scoreboard/bos.png||TD Garden|||||2|0||
+G|nba|401910155|2026-12-21T00Z|STATUS_SCHEDULED|24|SA|San Antonio Spurs|21-5|nba/500/scoreboard/sa.png||3|NO|New Orleans Pelicans|8-18|nba/500/scoreboard/no.png||Smoothie King Center|GCSEN,Pelicans.com,DAZN SAS||||2|0||
+G|nba|401910156|2026-12-21T01Z|STATUS_SCHEDULED|8|DET|Detroit Pistons|15-9|nba/500/scoreboard/det.png||2|BOS|Boston Celtics|17-8|nba/500/scoreboard/bos.png||TD Garden|||||2|0||
 G|nba|401910157|2026-12-21T01Z|STATUS_SCHEDULED|9|GS|Golden State Warriors|14-10|nba/500/scoreboard/gs.png||15|MIL|Milwaukee Bucks|5-21|nba/500/scoreboard/mil.png||Fiserv Forum|MyMi,Bucks App||||2|0||
-G|nba|401910158|2026-12-21T03Z|STATUS_SCHEDULED|11|IND|Indiana Pacers|9-15|nba/500/scoreboard/ind.png||12|LAC|LA Clippers|5-18|nba/500/scoreboard/lac.png||Intuit Dome|ClipperVision,DAZN IND||||2|0||
-G|ncaab|401929360|2026-12-13T22Z|STATUS_FINAL|250|UTA|UT Arlington Mavericks|6-5|ncaa/500/250.png||8|ARK|Arkansas Razorbacks|8-3|ncaa/500/8.png||Bud Walton Arena|SECN+||||2|0||
-G|ncaab|401920352|2026-12-13T22Z|STATUS_FINAL|2492|PEPP|Pepperdine Waves|9-4|ncaa/500/2492.png||16|SAC|Sacramento State Hornets|2-7|ncaa/500/16.png||Hornet Pavilion|ESPN+||||2|0||
-G|ncaab|401920729|2026-12-13T23Z|STATUS_IN_PROGRESS|2710|WIU|Western Illinois Leathernecks|3-10|ncaa/500/2710.png||2294|IOWA|Iowa Hawkeyes|6-4|ncaa/500/2294.png||Carver-Hawkeye Arena|BTN||||2|0||
-G|ncaab|401909779|2026-12-13T23Z|STATUS_IN_PROGRESS|2428|NCCU|North Carolina Central Eagles|3-9|ncaa/500/2428.png||66|ISU|Iowa State Cyclones|7-3|ncaa/500/66.png||Hilton Coliseum|ESPN+||||2|0||
+G|nba|401910158|2026-12-21T03Z|STATUS_SCHEDULED|11|IND|Indiana Pacers|10-15|nba/500/scoreboard/ind.png||12|LAC|LA Clippers|5-19|nba/500/scoreboard/lac.png||Intuit Dome|ClipperVision,DAZN IND||||2|0||
 G|ncaab|401921705|2026-12-13T20:30Z|STATUS_FINAL|99|LSU|LSU Tigers|11-0|ncaa/500/99.png|14|248|HOU|Houston Cougars|11-1|ncaa/500/248.png|1|Toyota Center (Houston)|ESPN||||2|1||Houston Hoopfest
 G|ncaab|401921136|2026-12-13T19Z|STATUS_FINAL|30|USC|USC Trojans|11-1|ncaa/500/30.png|22|2641|TTU|Texas Tech Red Raiders|8-2|ncaa/500/2641.png|8|Ariat Arena|ESPN2||||2|1||USLBM Coast to Coast Challenge
 G|ncaab|401920432|2026-12-13T17Z|STATUS_FINAL|2717|WCU|Western Carolina Catamounts|6-6|ncaa/500/2717.png||258|UVA|Virginia Cavaliers|11-1|ncaa/500/258.png|11|John Paul Jones Arena|CW||||2|0||
+G|ncaab|401921890|2026-12-14T01Z|STATUS_FINAL|26|UCLA|UCLA Bruins|10-1|ncaa/500/26.png|12|264|WASH|Washington Huskies|7-5|ncaa/500/264.png||Alaska Airlines Arena|BTN||||2|0||
 G|ncaab|401922214|2026-12-13T17Z|STATUS_FINAL|2016|ALCN|Alcorn State Braves|0-11|ncaa/500/2016.png||526|FGCU|Florida Gulf Coast Eagles|5-7|ncaa/500/526.png||Alico Arena|ESPN+||||2|0||
 G|ncaab|401921246|2026-12-13T18Z|STATUS_FINAL|2426|NAVY|Navy Midshipmen|7-6|ncaa/500/2426.png||2697|UWF|West Florida Argonauts|4-8|ncaa/500/2697.png||UWF Field House|ESPN+,Patriot League TV||||2|0||
 G|ncaab|401920386|2026-12-13T18Z|STATUS_FINAL|2515|RAD|Radford Highlanders|5-7|ncaa/500/2515.png||259|VT|Virginia Tech Hokies|9-3|ncaa/500/259.png||Cassell Coliseum|ACCNX||||2|0||
@@ -167,27 +164,30 @@ G|ncaab|401920712|2026-12-13T21Z|STATUS_FINAL|288|LIP|Lipscomb Bisons|5-8|ncaa/5
 G|ncaab|401920698|2026-12-13T21Z|STATUS_FINAL|111|NE|Northeastern Huskies|5-7|ncaa/500/111.png||261|UVM|Vermont Catamounts|4-10|ncaa/500/261.png||Patrick Gymnasium|ESPN+||||2|0||
 G|ncaab|401917572|2026-12-13T21Z|STATUS_FINAL|331|EWU|Eastern Washington Eagles|4-8|ncaa/500/331.png||2501|PORT|Portland Pilots|6-6|ncaa/500/2501.png||Chiles Center|ESPN+||||2|0||
 G|ncaab|401921421|2026-12-13T21:30Z|STATUS_FINAL|326|TXST|Texas State Bobcats|13-1|ncaa/500/326.png||249|UNT|North Texas Mean Green|7-4|ncaa/500/249.png||Ariat Arena|ESPN2||||2|1||USLBM Coast to Coast Challenge
+G|ncaab|401929360|2026-12-13T22Z|STATUS_FINAL|250|UTA|UT Arlington Mavericks|6-5|ncaa/500/250.png||8|ARK|Arkansas Razorbacks|8-3|ncaa/500/8.png||Bud Walton Arena|SECN+||||2|0||
 G|ncaab|401927376|2026-12-13T22Z|STATUS_FINAL|2449|NDSU|North Dakota State Bison|4-11|ncaa/500/2449.png||2287|ILST|Illinois State Redbirds|7-5|ncaa/500/2287.png||CEFCU Arena|ESPN+||||2|0||
 G|ncaab|401921270|2026-12-13T22Z|STATUS_FINAL|2115|CCSU|Central Connecticut Blue Devils|6-5|ncaa/500/2115.png||2352|L-MD|Loyola Maryland Greyhounds|4-7|ncaa/500/2352.png||Reitz Arena|ESPN+,Patriot League TV||||2|0||
+G|ncaab|401920352|2026-12-13T22Z|STATUS_FINAL|2492|PEPP|Pepperdine Waves|9-4|ncaa/500/2492.png||16|SAC|Sacramento State Hornets|2-7|ncaa/500/16.png||Hornet Pavilion|ESPN+||||2|0||
 G|ncaab|401919789|2026-12-13T22Z|STATUS_FINAL|2330|LEM|Le Moyne Dolphins|4-9|ncaa/500/2330.png||2217|FAIR|Fairfield Stags|8-4|ncaa/500/2217.png||Leo D. Mahoney Arena|ESPN+||||2|0||
-G|ncaab|401917571|2026-12-14T00Z|STATUS_IN_PROGRESS|2377|MCN|McNeese Cowboys|7-2|ncaa/500/2377.png||2351|LMU|Loyola Marymount Lions|6-6|ncaa/500/2351.png||Lee's Family Forum|BallerTV||||2|1||Jack Jones Classic
-G|ncaab|401921890|2026-12-14T01Z|STATUS_SCHEDULED|26|UCLA|UCLA Bruins|9-1|ncaa/500/26.png|12|264|WASH|Washington Huskies|7-4|ncaa/500/264.png||Alaska Airlines Arena|BTN|UCLA -9.5|145.5||2|0|DraftKings|
-G|ncaab|401922235|2026-12-14T16Z|STATUS_SCHEDULED|2511|QUC|Queens University Royals|5-7|ncaa/500/2511.png||2529|SHU|Sacred Heart Pioneers|4-6|ncaa/500/2529.png||William H. Pitt Center|ESPN+|QUC -5.5|167.5||2|0|DraftKings|
+G|ncaab|401920729|2026-12-13T23Z|STATUS_FINAL|2710|WIU|Western Illinois Leathernecks|3-11|ncaa/500/2710.png||2294|IOWA|Iowa Hawkeyes|7-4|ncaa/500/2294.png||Carver-Hawkeye Arena|BTN||||2|0||
+G|ncaab|401909779|2026-12-13T23Z|STATUS_FINAL|2428|NCCU|North Carolina Central Eagles|3-10|ncaa/500/2428.png||66|ISU|Iowa State Cyclones|8-3|ncaa/500/66.png||Hilton Coliseum|ESPN+||||2|0||
+G|ncaab|401917571|2026-12-14T00Z|STATUS_FINAL|2377|MCN|McNeese Cowboys|8-2|ncaa/500/2377.png||2351|LMU|Loyola Marymount Lions|6-7|ncaa/500/2351.png||Lee's Family Forum|BallerTV||||2|1||Jack Jones Classic
+G|ncaab|401922235|2026-12-14T16Z|STATUS_SCHEDULED|2511|QUC|Queens University Royals|5-7|ncaa/500/2511.png||2529|SHU|Sacred Heart Pioneers|4-6|ncaa/500/2529.png||William H. Pitt Center|ESPN+|QUC -5.5|166.5||2|0|DraftKings|
 G|ncaab|401927869|2026-12-14T17Z|STATUS_SCHEDULED|130183|JUS|Justice Lions||https://a.espncdn.com/guid/593f7eb2-a40e-34c5-9f07-a4e8d4da61b7/logos/default.png||2464|NAU|Northern Arizona Lumberjacks|4-6|ncaa/500/2464.png||Rolle Activity Center|ESPN+||||2|0||
 G|ncaab|401919833|2026-12-14T17Z|STATUS_SCHEDULED|111943|MTAL|Mount Aloysius Mounties||||2385|MERC|Mercyhurst Lakers|6-7|ncaa/500/2385.png||Mercyhurst Athletic Center|NEC Front Row||||2|0||
-G|ncaab|401926860|2026-12-15T00Z|STATUS_SCHEDULED|119|TOW|Towson Tigers|6-4|ncaa/500/119.png||47|HOW|Howard Bison|6-5|ncaa/500/47.png||Burr Gymnasium|||||2|0||
-G|ncaab|401926737|2026-12-15T00Z|STATUS_SCHEDULED|2466|NWST|Northwestern State Demons|4-6|ncaa/500/2466.png||2630|UTM|UT Martin Skyhawks|8-4|ncaa/500/2630.png||Kathleen and Tom Elam Center|ESPN+|UTM -10.5|129.5||2|0|DraftKings|
+G|ncaab|401926860|2026-12-15T00Z|STATUS_SCHEDULED|119|TOW|Towson Tigers|6-4|ncaa/500/119.png||47|HOW|Howard Bison|6-5|ncaa/500/47.png||Burr Gymnasium||TOW -1.5|137.5||2|0|DraftKings|
+G|ncaab|401926737|2026-12-15T00Z|STATUS_SCHEDULED|2466|NWST|Northwestern State Demons|4-6|ncaa/500/2466.png||2630|UTM|UT Martin Skyhawks|8-4|ncaa/500/2630.png||Kathleen and Tom Elam Center|ESPN+|UTM -9.5|129.5||2|0|DraftKings|
 G|ncaab|401921750|2026-12-15T00Z|STATUS_SCHEDULED|56|STET|Stetson Hatters|3-7|ncaa/500/56.png||2132|CIN|Cincinnati Bearcats|9-1|ncaa/500/2132.png||Fifth Third Arena (OH)|ESPN+|CIN -30.5|147.5||2|0|DraftKings|
-G|ncaab|401920764|2026-12-15T00:30Z|STATUS_SCHEDULED|232|COFC|Charleston Cougars|7-4|ncaa/500/232.png||2057|BEL|Belmont Bruins|7-4|ncaa/500/2057.png||Curb Event Center Arena|ESPN+|BEL -1.5|155.5||2|0|DraftKings|
+G|ncaab|401920764|2026-12-15T00:30Z|STATUS_SCHEDULED|232|COFC|Charleston Cougars|7-4|ncaa/500/232.png||2057|BEL|Belmont Bruins|7-4|ncaa/500/2057.png||Curb Event Center Arena|ESPN+|COFC -1.5|154.5||2|0|DraftKings|
 G|ncaab|401919036|2026-12-15T00:30Z|STATUS_SCHEDULED|2096|CAMR|Cameron Aggies||https://a.espncdn.com/guid/82202073-0002-a3ba-570a-f0e2b941a1bc/logos/default.png||2724|WICH|Wichita State Shockers|9-2|ncaa/500/2724.png||Charles Koch Arena|ESPN+||||2|0||
 G|ncaab|401929443|2026-12-15T01Z|STATUS_SCHEDULED|2657|TUSK|Tuskegee Golden Tigers||ncaa/500/2657.png||2572|USM|Southern Miss Golden Eagles|5-7|ncaa/500/2572.png||Reed Green Coliseum|ESPN+||||2|0||
 G|ncaab|401929435|2026-12-15T01Z|STATUS_SCHEDULED|63|BVU|Buena Vista Beavers||ncaa/500/63.png||2571|SDST|South Dakota State Jackrabbits|8-4|ncaa/500/2571.png||First Bank & Trust Arena|Summit League Network,Midco Sports Plus||||2|0||
-G|ncaab|401924924|2026-12-15T01:30Z|STATUS_SCHEDULED|2737|WIN|Winthrop Eagles|3-9|ncaa/500/2737.png||2751|WYO|Wyoming Cowboys|8-3|ncaa/500/2751.png||Arena-Auditorium|MW+|WYO -20.5|159.5||2|0|DraftKings|
-G|ncaab|401925945|2026-12-15T02Z|STATUS_SCHEDULED|2172|DEN|Denver Pioneers|4-8|ncaa/500/2172.png||3101|UTU|Utah Tech Trailblazers|5-6|ncaa/500/3101.png||Burns Arena|ESPN+|UTU -2.5|146.5||2|0|DraftKings|
-G|ncaab|401917573|2026-12-15T02Z|STATUS_SCHEDULED|2541|SCU|Santa Clara Broncos|8-4|ncaa/500/2541.png||2377|MCN|McNeese Cowboys|7-2|ncaa/500/2377.png||Lee's Family Forum|BallerTV|SCU -4.5|153.5||2|1|DraftKings|Jack Jones Classic
-G|ncaab|401911527|2026-12-15T02Z|STATUS_SCHEDULED|2856|CBU|California Baptist Lancers|5-5|ncaa/500/2856.png||302|UCD|UC Davis Aggies|6-4|ncaa/500/302.png||University Credit Union Center|MW+|UCD -2.5|140.5||2|0|DraftKings|
-G|ncaab|401921737|2026-12-15T03Z|STATUS_SCHEDULED|9|ASU|Arizona State Sun Devils|8-2|ncaa/500/9.png||204|ORST|Oregon State Beavers|11-0|ncaa/500/204.png||Gill Coliseum|CBSSN|ASU -1.5|154.5||2|0|DraftKings|
-G|ncaab|401921730|2026-12-15T03Z|STATUS_SCHEDULED|2458|UNCO|Northern Colorado Bears|6-5|ncaa/500/2458.png||24|STAN|Stanford Cardinal|7-4|ncaa/500/24.png||Maples Pavilion|ACCNX|STAN -22.5|139.5||2|0|DraftKings|
+G|ncaab|401924924|2026-12-15T01:30Z|STATUS_SCHEDULED|2737|WIN|Winthrop Eagles|3-9|ncaa/500/2737.png||2751|WYO|Wyoming Cowboys|8-3|ncaa/500/2751.png||Arena-Auditorium|MW+|WYO -21.5|160.5||2|0|DraftKings|
+G|ncaab|401925945|2026-12-15T02Z|STATUS_SCHEDULED|2172|DEN|Denver Pioneers|4-8|ncaa/500/2172.png||3101|UTU|Utah Tech Trailblazers|5-6|ncaa/500/3101.png||Burns Arena|ESPN+|UTU -1.5|146.5||2|0|DraftKings|
+G|ncaab|401917573|2026-12-15T02Z|STATUS_SCHEDULED|2541|SCU|Santa Clara Broncos|8-4|ncaa/500/2541.png||2377|MCN|McNeese Cowboys|8-2|ncaa/500/2377.png||Lee's Family Forum|BallerTV|SCU -4.5|153.5||2|1|DraftKings|Jack Jones Classic
+G|ncaab|401911527|2026-12-15T02Z|STATUS_SCHEDULED|2856|CBU|California Baptist Lancers|5-5|ncaa/500/2856.png||302|UCD|UC Davis Aggies|6-4|ncaa/500/302.png||University Credit Union Center|MW+|UCD -3.5|142.5||2|0|DraftKings|
+G|ncaab|401921737|2026-12-15T03Z|STATUS_SCHEDULED|9|ASU|Arizona State Sun Devils|8-2|ncaa/500/9.png||204|ORST|Oregon State Beavers|11-0|ncaa/500/204.png||Gill Coliseum|CBSSN|ORST -1.5|154.5||2|0|DraftKings|
+G|ncaab|401921730|2026-12-15T03Z|STATUS_SCHEDULED|2458|UNCO|Northern Colorado Bears|6-5|ncaa/500/2458.png||24|STAN|Stanford Cardinal|7-4|ncaa/500/24.png||Maples Pavilion|ACCNX|STAN -22.5|140.5||2|0|DraftKings|
 G|ncaab|401919854|2026-12-15T16Z|STATUS_SCHEDULED|2517|RGIS|Regis College Pride||||284|STO|Stonehill Skyhawks|5-6|ncaa/500/284.png||Merkert Gymnasium|NESN,NEC Front Row||||2|0||
 G|ncaab|401929361|2026-12-15T17Z|STATUS_SCHEDULED|2326|LETU|LeTourneau Yellow Jackets||ncaa/500/2326.png||250|UTA|UT Arlington Mavericks|6-5|ncaa/500/250.png||College Park Center|ESPN+||||2|0||
 G|ncaab|401928349|2026-12-15T17Z|STATUS_SCHEDULED|2019|ALNU|Allen Yellow Jackets||ncaa/500/2019.png||2506|PRES|Presbyterian Blue Hose|4-7|ncaa/500/2506.png||Templeton Center|ESPN+||||2|0||
@@ -208,7 +208,7 @@ G|ncaab|401921290|2026-12-16T00Z|STATUS_SCHEDULED|477|LESL|Lesley Lynx||https://
 G|ncaab|401921195|2026-12-16T00Z|STATUS_SCHEDULED|314|IONA|Iona Gaels|6-6|ncaa/500/314.png||2429|CLT|Charlotte 49ers|9-2|ncaa/500/2429.png||Halton Arena|ESPN+||||2|0||
 G|ncaab|401920909|2026-12-16T00Z|STATUS_SCHEDULED|48|DEL|Delaware Blue Hens|7-4|ncaa/500/48.png||2184|DUQ|Duquesne Dukes|8-3|ncaa/500/2184.png||UPMC Cooper Fieldhouse|ESPN+||||2|0||
 G|ncaab|401920892|2026-12-16T00Z|STATUS_SCHEDULED|2430|UNCG|UNC Greensboro Spartans|4-7|ncaa/500/2430.png||2550|HALL|Seton Hall Pirates|10-1|ncaa/500/2550.png||Prudential Center|ESPN+||||2|0||
-G|ncaab|401920418|2026-12-16T00Z|STATUS_SCHEDULED|2428|NCCU|North Carolina Central Eagles|3-9|ncaa/500/2428.png||2272|HPU|High Point Panthers|12-0|ncaa/500/2272.png||Qubein Center|ESPN+||||2|0||
+G|ncaab|401920418|2026-12-16T00Z|STATUS_SCHEDULED|2428|NCCU|North Carolina Central Eagles|3-10|ncaa/500/2428.png||2272|HPU|High Point Panthers|12-0|ncaa/500/2272.png||Qubein Center|ESPN+||||2|0||
 G|ncaab|401920206|2026-12-16T00Z|STATUS_SCHEDULED|2115|CCSU|Central Connecticut Blue Devils|6-5|ncaa/500/2115.png||2670|VCU|VCU Rams|8-2|ncaa/500/2670.png||Siegel Center|ESPN+,MASN||||2|0||
 G|ncaab|401912713|2026-12-16T00Z|STATUS_SCHEDULED|153|UNC|North Carolina Tar Heels|7-3|ncaa/500/153.png||152|NCSU|NC State Wolfpack|9-2|ncaa/500/152.png||First Horizon Coliseum|ESPN2||||2|1||Old Dominion Freight Line Tobacco Road Classic
 G|ncaab|401911192|2026-12-16T00Z|STATUS_SCHEDULED|292|RGV|UT Rio Grande Valley Vaqueros|6-4|ncaa/500/292.png||2168|DAY|Dayton Flyers|5-6|ncaa/500/2168.png||UD Arena|ESPN+||||2|0||
@@ -299,7 +299,7 @@ G|ncaab|401921163|2026-12-18T01Z|STATUS_SCHEDULED|2448|NCAT|North Carolina A&T A
 G|ncaab|401928792|2026-12-18T01:30Z|STATUS_SCHEDULED|3154|USW|Southwest Mustangs||||166|NMSU|New Mexico State Aggies|2-8|ncaa/500/166.png||Pan American Center|ESPN+||||2|0||
 G|ncaab|401924957|2026-12-18T01:30Z|STATUS_SCHEDULED|2447|NICH|Nicholls Colonels|2-9|ncaa/500/2447.png||2277|HCU|Houston Christian Huskies|7-3|ncaa/500/2277.png||Sharp Gymnasium|ESPN+||||2|0||
 G|ncaab|401917944|2026-12-18T01:30Z|STATUS_SCHEDULED|3134|CHCC|Champion Christian Tigers||||2110|CARK|Central Arkansas Bears|7-4|ncaa/500/2110.png||Farris Center|ESPN+||||2|0||
-G|ncaab|401920730|2026-12-18T02Z|STATUS_SCHEDULED|2065|BCU|Bethune-Cookman Wildcats|1-9|ncaa/500/2065.png||2294|IOWA|Iowa Hawkeyes|6-4|ncaa/500/2294.png||Carver-Hawkeye Arena|BTN||||2|0||
+G|ncaab|401920730|2026-12-18T02Z|STATUS_SCHEDULED|2065|BCU|Bethune-Cookman Wildcats|1-9|ncaa/500/2065.png||2294|IOWA|Iowa Hawkeyes|7-4|ncaa/500/2294.png||Carver-Hawkeye Arena|BTN||||2|0||
 G|ncaab|401920724|2026-12-18T02Z|STATUS_SCHEDULED|2548|SEAP|Seattle Pacific Falcons||ncaa/500/2548.png||331|EWU|Eastern Washington Eagles|4-8|ncaa/500/331.png||Reese Court|ESPN+||||2|0||
 G|ncaab|401911528|2026-12-18T02Z|STATUS_SCHEDULED|304|IDST|Idaho State Bengals|4-7|ncaa/500/304.png||302|UCD|UC Davis Aggies|6-4|ncaa/500/302.png||University Credit Union Center|MW+||||2|0||
 G|ncaab|401906812|2026-12-18T02Z|STATUS_SCHEDULED|2296|JKST|Jackson State Tigers|2-7|ncaa/500/2296.png||201|OU|Oklahoma Sooners|7-4|ncaa/500/201.png||Lloyd Noble Center|SEC Network||||2|0||
@@ -340,7 +340,7 @@ G|ncaab|401911342|2026-12-19T01:30Z|STATUS_SCHEDULED|2011|ALST|Alabama State Hor
 G|ncaab|401925952|2026-12-19T02Z|STATUS_SCHEDULED|2692|WEB|Weber State Wildcats|4-7|ncaa/500/2692.png||2540|UCSB|UC Santa Barbara Gauchos|9-1|ncaa/500/2540.png||The Thunderdome|ESPN+||||2|0||
 G|ncaab|401922267|2026-12-19T02Z|STATUS_SCHEDULED|3218|NWIC|Northwest Indian RedHawks||ncaa/500/3218.png||70|IDHO|Idaho Vandals|5-7|ncaa/500/70.png||ICCU Arena|ESPN+||||2|0||
 G|ncaab|401922035|2026-12-19T02Z|STATUS_SCHEDULED|2492|PEPP|Pepperdine Waves|9-4|ncaa/500/2492.png||149|MONT|Montana Grizzlies|5-6|ncaa/500/149.png||Dahlberg Arena|ESPN+||||2|0||
-G|ncaab|401909780|2026-12-19T02:30Z|STATUS_SCHEDULED|66|ISU|Iowa State Cyclones|7-3|ncaa/500/66.png||2623|MOST|Missouri State Bears|5-5|ncaa/500/2623.png||T-Mobile Center|CBSSN||||2|1||NABC Hall of Fame Classic
+G|ncaab|401909780|2026-12-19T02:30Z|STATUS_SCHEDULED|66|ISU|Iowa State Cyclones|8-3|ncaa/500/66.png||2623|MOST|Missouri State Bears|5-5|ncaa/500/2623.png||T-Mobile Center|CBSSN||||2|1||NABC Hall of Fame Classic
 G|ncaab|401929626|2026-12-19T03Z|STATUS_SCHEDULED|167|UNM|New Mexico Lobos|7-2|ncaa/500/167.png||300|UCI|UC Irvine Anteaters|7-3|ncaa/500/300.png||Bren Events Center|ESPN+||||2|0||
 G|ncaab|401917577|2026-12-19T03Z|STATUS_SCHEDULED|314|IONA|Iona Gaels|6-6|ncaa/500/314.png||2608|SMC|Saint Mary's Gaels|9-4|ncaa/500/2608.png||University Credit Union Pavilion|ESPN+||||2|0||
 G|ncaab|401911477|2026-12-19T03Z|STATUS_SCHEDULED|23|SJSU|San José State Spartans|7-4|ncaa/500/23.png||24|STAN|Stanford Cardinal|7-4|ncaa/500/24.png||Maples Pavilion|ACCNX||||2|0||
@@ -396,14 +396,14 @@ G|ncaab|401911955|2026-12-19T21Z|STATUS_SCHEDULED|276|MRSH|Marshall Thundering H
 G|ncaab|401911951|2026-12-19T21Z|STATUS_SCHEDULED|2026|APP|App State Mountaineers|8-4|ncaa/500/2026.png||2348|LT|Louisiana Tech Bulldogs|8-4|ncaa/500/2348.png||Thomas Assembly Center|ESPN+||||2|0||
 G|ncaab|401911827|2026-12-19T21Z|STATUS_SCHEDULED|2717|WCU|Western Carolina Catamounts|6-6|ncaa/500/2717.png||231|FUR|Furman Paladins|10-2|ncaa/500/231.png||Timmons Arena|ESPN+||||2|0||
 G|ncaab|401911826|2026-12-19T21Z|STATUS_SCHEDULED|2430|UNCG|UNC Greensboro Spartans|4-7|ncaa/500/2430.png||2193|ETSU|East Tennessee State Buccaneers|7-5|ncaa/500/2193.png||Freedom Hall (TN)|||||2|0||
-G|ncaab|401924862|2026-12-19T21:30Z|STATUS_SCHEDULED|2514|QUIN|Quinnipiac Bobcats|4-7|ncaa/500/2514.png||26|UCLA|UCLA Bruins|9-1|ncaa/500/26.png|12|Pauley Pavilion|NBCSN||||2|0||
+G|ncaab|401924862|2026-12-19T21:30Z|STATUS_SCHEDULED|2514|QUIN|Quinnipiac Bobcats|4-7|ncaa/500/2514.png||26|UCLA|UCLA Bruins|10-1|ncaa/500/26.png|12|Pauley Pavilion|NBCSN||||2|0||
 G|ncaab|401920883|2026-12-19T21:30Z|STATUS_SCHEDULED|294|JAX|Jacksonville Dolphins|4-8|ncaa/500/294.png||30|USC|USC Trojans|11-1|ncaa/500/30.png|22|Galen Center|Peacock||||2|0||
-G|ncaab|401925035|2026-12-19T21:30Z|STATUS_SCHEDULED|2377|MCN|McNeese Cowboys|7-2|ncaa/500/2377.png||2466|NWST|Northwestern State Demons|4-6|ncaa/500/2466.png||Prather Coliseum|ESPN+||||2|0||
+G|ncaab|401925035|2026-12-19T21:30Z|STATUS_SCHEDULED|2377|MCN|McNeese Cowboys|8-2|ncaa/500/2377.png||2466|NWST|Northwestern State Demons|4-6|ncaa/500/2466.png||Prather Coliseum|ESPN+||||2|0||
 G|ncaab|401925017|2026-12-19T21:30Z|STATUS_SCHEDULED|2320|LAM|Lamar Cardinals|6-5|ncaa/500/2320.png||357|AMCC|Texas A&M-Corpus Christi Islanders|5-6|ncaa/500/357.png||Hilliard Center|ESPN+||||2|0||
 G|ncaab|401924958|2026-12-19T21:30Z|STATUS_SCHEDULED|2443|NOLA|LSU New Orleans Privateers|3-8|ncaa/500/2443.png||2277|HCU|Houston Christian Huskies|7-3|ncaa/500/2277.png||Sharp Gymnasium|ESPN+||||2|0||
 G|ncaab|401920969|2026-12-19T21:30Z|STATUS_SCHEDULED|2413|MORE|Morehead State Eagles|4-7|ncaa/500/2413.png||2427|UNCA|UNC Asheville Bulldogs|5-7|ncaa/500/2427.png||Kimmel Arena|ESPN+||||2|0||
 G|ncaab|401920407|2026-12-19T21:30Z|STATUS_SCHEDULED|259|VT|Virginia Tech Hokies|9-3|ncaa/500/259.png||2116|UCF|UCF Knights|7-4|ncaa/500/2116.png||Don Taft University Center|||||2|1||
-G|ncaab|401920353|2026-12-19T21:30Z|STATUS_SCHEDULED|16|SAC|Sacramento State Hornets|2-6|ncaa/500/16.png||278|FRES|Fresno State Bulldogs|8-4|ncaa/500/278.png||Save Mart Center|USA Net||||2|0||
+G|ncaab|401920353|2026-12-19T21:30Z|STATUS_SCHEDULED|16|SAC|Sacramento State Hornets|2-7|ncaa/500/16.png||278|FRES|Fresno State Bulldogs|8-4|ncaa/500/278.png||Save Mart Center|USA Net||||2|0||
 G|ncaab|401911952|2026-12-19T21:30Z|STATUS_SCHEDULED|324|CCU|Coastal Carolina Chanticleers|6-6|ncaa/500/324.png||2653|TROY|Troy Trojans|5-6|ncaa/500/2653.png||Trojan Arena|ESPN+||||2|0||
 G|ncaab|401921675|2026-12-19T22Z|STATUS_SCHEDULED|2250|GONZ|Gonzaga Bulldogs|7-4|ncaa/500/2250.png||127|MSU|Michigan State Spartans|10-1|ncaa/500/127.png|4|Acrisure Arena|CBS||||2|1||Acrisure Series
 G|ncaab|401924995|2026-12-19T22Z|STATUS_SCHEDULED|2447|NICH|Nicholls Colonels|2-9|ncaa/500/2447.png||2916|UIW|Incarnate Word Cardinals|1-10|ncaa/500/2916.png||McDermott Center|ESPN+||||2|0||
@@ -430,10 +430,10 @@ G|ncaab|401911953|2026-12-20T01Z|STATUS_SCHEDULED|290|GASO|Georgia Southern Eagl
 G|ncaab|401920466|2026-12-20T01:30Z|STATUS_SCHEDULED|305|DEP|DePaul Blue Demons|8-3|ncaa/500/305.png||2599|SJU|St. John's Red Storm|10-2|ncaa/500/2599.png|7|Madison Square Garden|Peacock||||2|0||
 G|ncaab|401925870|2026-12-20T01:30Z|STATUS_SCHEDULED|328|USU|Utah State Aggies|10-1|ncaa/500/328.png|25|202|TLSA|Tulsa Golden Hurricane|8-3|ncaa/500/202.png||Fifth Third Arena (TX)|CBSSN||||2|1||Texas Legends Classic
 G|ncaab|401918081|2026-12-20T02Z|STATUS_SCHEDULED|228|CLEM|Clemson Tigers|5-6|ncaa/500/228.png||2132|CIN|Cincinnati Bearcats|9-1|ncaa/500/2132.png||Heritage Bank Center|ESPNU||||2|1||Cincinnati Clash
-G|ncaab|401917581|2026-12-20T02Z|STATUS_SCHEDULED|2934|CSUB|Cal State Bakersfield Roadrunners|6-4|ncaa/500/2934.png||2351|LMU|Loyola Marymount Lions|6-6|ncaa/500/2351.png||Gersten Pavilion|ESPN+||||2|0||
+G|ncaab|401917581|2026-12-20T02Z|STATUS_SCHEDULED|2934|CSUB|Cal State Bakersfield Roadrunners|6-4|ncaa/500/2934.png||2351|LMU|Loyola Marymount Lions|6-7|ncaa/500/2351.png||Gersten Pavilion|ESPN+||||2|0||
 G|ncaab|401921677|2026-12-20T03Z|STATUS_SCHEDULED|252|BYU|BYU Cougars|9-2|ncaa/500/252.png|19|21|SDSU|San Diego State Aztecs|8-2|ncaa/500/21.png||Acrisure Arena|USA Net||||2|1||Acrisure Series
 G|ncaab|401920302|2026-12-20T03Z|STATUS_SCHEDULED|3167|LSIU|La Sierra Golden Eagles||||2463|CSUN|Cal State Northridge Matadors|5-5|ncaa/500/2463.png||Premier America Credit Union Arena|ESPN+||||2|0||
-G|ncaab|401909756|2026-12-20T03Z|STATUS_SCHEDULED|239|BAY|Baylor Bears|7-3|ncaa/500/239.png||264|WASH|Washington Huskies|7-4|ncaa/500/264.png||Alaska Airlines Arena|FS1||||2|0||
+G|ncaab|401909756|2026-12-20T03Z|STATUS_SCHEDULED|239|BAY|Baylor Bears|7-3|ncaa/500/239.png||264|WASH|Washington Huskies|7-5|ncaa/500/264.png||Alaska Airlines Arena|FS1||||2|0||
 G|ncaab|401920928|2026-12-20T17Z|STATUS_SCHEDULED|3164|CPC|Central Penn Knights||||116|MSM|Mount St. Mary's Mountaineers|3-7|ncaa/500/116.png||Knott Arena|ESPN+||||2|0||
 G|ncaab|401920779|2026-12-20T17Z|STATUS_SCHEDULED|2561|SIE|Siena Saints|9-3|ncaa/500/2561.png||2142|COLG|Colgate Raiders|6-6|ncaa/500/2142.png||Cotterell Court|ESPN+||||2|0||
 G|ncaab|401912237|2026-12-20T17Z|STATUS_SCHEDULED|349|ARMY|Army Black Knights|6-7|ncaa/500/349.png||164|RUTG|Rutgers Scarlet Knights|6-4|ncaa/500/164.png||Jersey Mike’s Arena|BTN||||2|0||
@@ -472,9 +472,9 @@ G|ncaab|401911236|2026-12-21T01:30Z|STATUS_SCHEDULED|2440|NEV|Nevada Wolf Pack|9
 G|ncaab|401930158|2026-12-21T02Z|STATUS_SCHEDULED|47|HOW|Howard Bison|6-5|ncaa/500/47.png||2638|UTEP|UTEP Miners|6-3|ncaa/500/2638.png||Don Haskins Center|MW+||||2|0||Sun Bowl Invitational
 G|ncaab|401929008|2026-12-21T03Z|STATUS_SCHEDULED|300|UCI|UC Irvine Anteaters|7-3|ncaa/500/300.png||62|HAW|Hawai'i Rainbow Warriors|7-3|ncaa/500/62.png||Stan Sheriff Center|MW+||||2|0||
 G|nhl|401892922|2026-12-13T18Z|STATUS_FINAL|1|BOS|Boston Bruins||nhl/500/scoreboard/bos.png||7|CAR|Carolina Hurricanes||nhl/500/scoreboard/car.png||Lenovo Center|CARNHL,NHL Net,NESN||||2|0||
-G|nhl|401892923|2026-12-13T23Z|STATUS_END_PERIOD|29|CBJ|Columbus Blue Jackets|14-15-1|nhl/500/scoreboard/cbj.png||13|NYR|New York Rangers|16-14-2|nhl/500/scoreboard/nyr.png||Madison Square Garden|ESPN+,MSG,CBJNHL||||2|0||
-G|nhl|401892924|2026-12-14T00Z|STATUS_SCHEDULED|25|ANA|Anaheim Ducks|15-16-3|nhl/500/scoreboard/ana.png||21|TOR|Toronto Maple Leafs|12-16-5|nhl/500/scoreboard/tor.png||Scotiabank Arena|ESPN+,KCOP,Prime Video (Local),Fox 11 Plus|TOR -135|6.5||2|0|DraftKings|
-G|nhl|401892925|2026-12-14T01Z|STATUS_SCHEDULED|20|TB|Tampa Bay Lightning|17-10-4|nhl/500/scoreboard/tb.png||19|STL|St. Louis Blues|17-13-3|nhl/500/scoreboard/stl.png||Enterprise Center|ESPN+,The Spot - MTN,Blues App,BN+|TB -120|5.5||2|0|DraftKings|
+G|nhl|401892923|2026-12-13T23Z|STATUS_FINAL|29|CBJ|Columbus Blue Jackets||nhl/500/scoreboard/cbj.png||13|NYR|New York Rangers||nhl/500/scoreboard/nyr.png||Madison Square Garden|ESPN+,MSG,CBJNHL||||2|0||
+G|nhl|401892924|2026-12-14T00Z|STATUS_FINAL|25|ANA|Anaheim Ducks||nhl/500/scoreboard/ana.png||21|TOR|Toronto Maple Leafs||nhl/500/scoreboard/tor.png||Scotiabank Arena|ESPN+,KCOP,Prime Video (Local),Fox 11 Plus||||2|0||
+G|nhl|401892925|2026-12-14T01Z|STATUS_FINAL|20|TB|Tampa Bay Lightning||nhl/500/scoreboard/tb.png||19|STL|St. Louis Blues||nhl/500/scoreboard/stl.png||Enterprise Center|ESPN+,The Spot - MTN,Blues App,BN+||||2|0||
 G|nhl|401892926|2026-12-14T19Z|STATUS_SCHEDULED|2|BUF|Buffalo Sabres|14-13-5|nhl/500/scoreboard/buf.png||14|OTT|Ottawa Senators|22-9-4|nhl/500/scoreboard/ott.png||Canadian Tire Centre|ESPN+,NHL Net,MSGB|OTT -175|5.5||2|0|DraftKings|
 G|nhl|401892927|2026-12-15T00Z|STATUS_SCHEDULED|26|FLA|Florida Panthers|20-10-3|nhl/500/scoreboard/fla.png||15|PHI|Philadelphia Flyers|11-17-6|nhl/500/scoreboard/phi.png||Xfinity Mobile Arena|ESPN+,Scripps Sports,NBC Sports Phil|FLA -135|5.5||2|0|DraftKings|
 G|nhl|401892928|2026-12-15T00:30Z|STATUS_SCHEDULED|6|EDM|Edmonton Oilers|24-7-4|nhl/500/scoreboard/edm.png||10|MTL|Montreal Canadiens|16-12-6|nhl/500/scoreboard/mtl.png||Bell Centre|ESPN+|MTL -122|6.5||2|0|DraftKings|
@@ -482,61 +482,53 @@ G|nhl|401892929|2026-12-15T02Z|STATUS_SCHEDULED|129764|UTA|Utah Mammoth|18-13-3|
 G|nhl|401892930|2026-12-15T03Z|STATUS_SCHEDULED|22|VAN|Vancouver Canucks|7-26-2|nhl/500/scoreboard/van.png||18|SJ|San Jose Sharks|15-18-3|nhl/500/scoreboard/sj.png||SAP Center at San Jose|ESPN+,NBC Sports BA|SJ -218|6.5||2|0|DraftKings|
 G|nhl|401892931|2026-12-16T00Z|STATUS_SCHEDULED|26|FLA|Florida Panthers|20-10-3|nhl/500/scoreboard/fla.png||1|BOS|Boston Bruins|18-13-1|nhl/500/scoreboard/bos.png||TD Garden|TNT||||2|0||
 G|nhl|401892932|2026-12-16T00Z|STATUS_SCHEDULED|3|CGY|Calgary Flames|14-18-2|nhl/500/scoreboard/cgy.png||2|BUF|Buffalo Sabres|14-13-5|nhl/500/scoreboard/buf.png||KeyBank Center|ESPN+,MSGB||||2|0||
-G|nhl|401892934|2026-12-16T00Z|STATUS_SCHEDULED|13|NYR|New York Rangers|16-14-2|nhl/500/scoreboard/nyr.png||11|NJ|New Jersey Devils|25-8-0|nhl/500/scoreboard/nj.png||Prudential Center|ESPN+,MSG,MSG2||||2|0||
-G|nhl|401892935|2026-12-16T00Z|STATUS_SCHEDULED|20|TB|Tampa Bay Lightning|17-10-4|nhl/500/scoreboard/tb.png||16|PIT|Pittsburgh Penguins|13-18-2|nhl/500/scoreboard/pit.png||PPG Paints Arena|ESPN+,The Spot - MTN||||2|0||
-G|nhl|401892936|2026-12-16T00Z|STATUS_SCHEDULED|7|CAR|Carolina Hurricanes|25-4-3|nhl/500/scoreboard/car.png||29|CBJ|Columbus Blue Jackets|14-15-1|nhl/500/scoreboard/cbj.png||Nationwide Arena|ESPN+,CARNHL,CBJNHL||||2|0||
+G|nhl|401892934|2026-12-16T00Z|STATUS_SCHEDULED|13|NYR|New York Rangers|17-14-2|nhl/500/scoreboard/nyr.png||11|NJ|New Jersey Devils|25-8-0|nhl/500/scoreboard/nj.png||Prudential Center|ESPN+,MSG,MSG2||||2|0||
+G|nhl|401892935|2026-12-16T00Z|STATUS_SCHEDULED|20|TB|Tampa Bay Lightning|18-10-4|nhl/500/scoreboard/tb.png||16|PIT|Pittsburgh Penguins|13-18-2|nhl/500/scoreboard/pit.png||PPG Paints Arena|ESPN+,The Spot - MTN||||2|0||
+G|nhl|401892936|2026-12-16T00Z|STATUS_SCHEDULED|7|CAR|Carolina Hurricanes|25-4-3|nhl/500/scoreboard/car.png||29|CBJ|Columbus Blue Jackets|14-16-1|nhl/500/scoreboard/cbj.png||Nationwide Arena|ESPN+,CARNHL,CBJNHL||||2|0||
 G|nhl|401892933|2026-12-16T00:30Z|STATUS_SCHEDULED|8|LA|Los Angeles Kings|13-15-2|nhl/500/scoreboard/la.png||5|DET|Detroit Red Wings|10-17-5|nhl/500/scoreboard/det.png||Little Caesars Arena|Disney+,ESPN+,Hulu||||2|0||
-G|nhl|401892937|2026-12-16T01Z|STATUS_SCHEDULED|28|WPG|Winnipeg Jets|16-14-5|nhl/500/scoreboard/wpg.png||19|STL|St. Louis Blues|17-13-3|nhl/500/scoreboard/stl.png||Enterprise Center|ESPN+,Blues App,BN+||||2|0||
+G|nhl|401892937|2026-12-16T01Z|STATUS_SCHEDULED|28|WPG|Winnipeg Jets|16-14-5|nhl/500/scoreboard/wpg.png||19|STL|St. Louis Blues|17-14-3|nhl/500/scoreboard/stl.png||Enterprise Center|ESPN+,Blues App,BN+||||2|0||
 G|nhl|401892938|2026-12-16T01Z|STATUS_SCHEDULED|124292|SEA|Seattle Kraken|14-13-4|nhl/500/scoreboard/sea.png||27|NSH|Nashville Predators|17-9-7|nhl/500/scoreboard/nsh.png||Bridgestone Arena|ESPN+,Scripps Sports,KONG,Prime Video (Local)||||2|0||
-G|nhl|401892939|2026-12-16T01Z|STATUS_SCHEDULED|21|TOR|Toronto Maple Leafs|12-16-5|nhl/500/scoreboard/tor.png||30|MIN|Minnesota Wild|22-7-6|nhl/500/scoreboard/min.png||Grand Casino Arena|ESPN+,MINNHL||||2|0||
+G|nhl|401892939|2026-12-16T01Z|STATUS_SCHEDULED|21|TOR|Toronto Maple Leafs|12-17-5|nhl/500/scoreboard/tor.png||30|MIN|Minnesota Wild|22-7-6|nhl/500/scoreboard/min.png||Grand Casino Arena|ESPN+,MINNHL||||2|0||
 G|nhl|401892940|2026-12-16T02Z|STATUS_SCHEDULED|12|NYI|New York Islanders|14-11-7|nhl/500/scoreboard/nyi.png||129764|UTA|Utah Mammoth|18-13-3|nhl/500/scoreboard/uta.png||Delta Center|ESPN+,MSGSN,Utah 16,Mammoth+||||2|0||
 G|nhl|401892941|2026-12-16T02:30Z|STATUS_SCHEDULED|23|WSH|Washington Capitals|17-13-0|nhl/500/scoreboard/wsh.png||9|DAL|Dallas Stars|20-9-2|nhl/500/scoreboard/dal.png||American Airlines Center|TNT,truTV,MNMT||||2|0||
-G|nhl|401892942|2026-12-17T00:30Z|STATUS_SCHEDULED|13|NYR|New York Rangers|16-14-2|nhl/500/scoreboard/nyr.png||15|PHI|Philadelphia Flyers|11-17-6|nhl/500/scoreboard/phi.png||Xfinity Mobile Arena|TNT,truTV||||2|0||
+G|nhl|401892942|2026-12-17T00:30Z|STATUS_SCHEDULED|13|NYR|New York Rangers|17-14-2|nhl/500/scoreboard/nyr.png||15|PHI|Philadelphia Flyers|11-17-6|nhl/500/scoreboard/phi.png||Xfinity Mobile Arena|TNT,truTV||||2|0||
 G|nhl|401892943|2026-12-17T02Z|STATUS_SCHEDULED|12|NYI|New York Islanders|14-11-7|nhl/500/scoreboard/nyi.png||17|COL|Colorado Avalanche|20-9-3|nhl/500/scoreboard/col.png||Ball Arena|ESPN+,MSGSN,Altitude Sports,KTVD-TV (My20),KUSA-TV (9NEWS)||||2|0||
-G|nhl|401892944|2026-12-17T02Z|STATUS_SCHEDULED|22|VAN|Vancouver Canucks|7-26-2|nhl/500/scoreboard/van.png||25|ANA|Anaheim Ducks|15-16-3|nhl/500/scoreboard/ana.png||Honda Center|ESPN+,KCOP,Prime Video (Local),Fox 11 Plus||||2|0||
+G|nhl|401892944|2026-12-17T02Z|STATUS_SCHEDULED|22|VAN|Vancouver Canucks|7-26-2|nhl/500/scoreboard/van.png||25|ANA|Anaheim Ducks|16-16-3|nhl/500/scoreboard/ana.png||Honda Center|ESPN+,KCOP,Prime Video (Local),Fox 11 Plus||||2|0||
 G|nhl|401892945|2026-12-17T03Z|STATUS_SCHEDULED|18|SJ|San Jose Sharks|15-18-3|nhl/500/scoreboard/sj.png||37|VGK|Vegas Golden Knights|19-8-7|nhl/500/scoreboard/vgk.png||T-Mobile Arena|TNT,truTV||||2|0||
-G|nhl|401892946|2026-12-18T00Z|STATUS_SCHEDULED|19|STL|St. Louis Blues|17-13-3|nhl/500/scoreboard/stl.png||1|BOS|Boston Bruins|18-13-1|nhl/500/scoreboard/bos.png||TD Garden|ESPN+,Blues App,BN+,ABC32,NESN||||2|0||
-G|nhl|401892947|2026-12-18T00Z|STATUS_SCHEDULED|3|CGY|Calgary Flames|14-18-2|nhl/500/scoreboard/cgy.png||20|TB|Tampa Bay Lightning|17-10-4|nhl/500/scoreboard/tb.png||Benchmark International Arena|ESPN+,The Spot - MTN||||2|0||
+G|nhl|401892946|2026-12-18T00Z|STATUS_SCHEDULED|19|STL|St. Louis Blues|17-14-3|nhl/500/scoreboard/stl.png||1|BOS|Boston Bruins|18-13-1|nhl/500/scoreboard/bos.png||TD Garden|ESPN+,Blues App,BN+,ABC32,NESN||||2|0||
+G|nhl|401892947|2026-12-18T00Z|STATUS_SCHEDULED|3|CGY|Calgary Flames|14-18-2|nhl/500/scoreboard/cgy.png||20|TB|Tampa Bay Lightning|18-10-4|nhl/500/scoreboard/tb.png||Benchmark International Arena|ESPN+,The Spot - MTN||||2|0||
 G|nhl|401892949|2026-12-18T00Z|STATUS_SCHEDULED|8|LA|Los Angeles Kings|13-15-2|nhl/500/scoreboard/la.png||16|PIT|Pittsburgh Penguins|13-18-2|nhl/500/scoreboard/pit.png||PPG Paints Arena|ESPN+,ABTV||||2|0||
 G|nhl|401892950|2026-12-18T00Z|STATUS_SCHEDULED|5|DET|Detroit Red Wings|10-17-5|nhl/500/scoreboard/det.png||23|WSH|Washington Capitals|17-13-0|nhl/500/scoreboard/wsh.png||Capital One Arena|ESPN+,DSN,MNMT||||2|0||
-G|nhl|401892951|2026-12-18T00Z|STATUS_SCHEDULED|124292|SEA|Seattle Kraken|14-13-4|nhl/500/scoreboard/sea.png||29|CBJ|Columbus Blue Jackets|14-15-1|nhl/500/scoreboard/cbj.png||Nationwide Arena|ESPN+,CBJNHL,KONG,Prime Video (Local)||||2|0||
-G|nhl|401892948|2026-12-18T00:30Z|STATUS_SCHEDULED|21|TOR|Toronto Maple Leafs|12-16-5|nhl/500/scoreboard/tor.png||11|NJ|New Jersey Devils|25-8-0|nhl/500/scoreboard/nj.png||Prudential Center|Disney+,ESPN+,Hulu||||2|0||
+G|nhl|401892951|2026-12-18T00Z|STATUS_SCHEDULED|124292|SEA|Seattle Kraken|14-13-4|nhl/500/scoreboard/sea.png||29|CBJ|Columbus Blue Jackets|14-16-1|nhl/500/scoreboard/cbj.png||Nationwide Arena|ESPN+,CBJNHL,KONG,Prime Video (Local)||||2|0||
+G|nhl|401892948|2026-12-18T00:30Z|STATUS_SCHEDULED|21|TOR|Toronto Maple Leafs|12-17-5|nhl/500/scoreboard/tor.png||11|NJ|New Jersey Devils|25-8-0|nhl/500/scoreboard/nj.png||Prudential Center|Disney+,ESPN+,Hulu||||2|0||
 G|nhl|401892952|2026-12-18T01Z|STATUS_SCHEDULED|9|DAL|Dallas Stars|20-9-2|nhl/500/scoreboard/dal.png||6|EDM|Edmonton Oilers|24-7-4|nhl/500/scoreboard/edm.png||Rogers Place|ESPN+,Prime Video (Local)||||2|0||
 G|nhl|401892953|2026-12-18T02Z|STATUS_SCHEDULED|7|CAR|Carolina Hurricanes|25-4-3|nhl/500/scoreboard/car.png||129764|UTA|Utah Mammoth|18-13-3|nhl/500/scoreboard/uta.png||Delta Center|ESPN+,CARNHL,Utah 16,Mammoth+||||2|0||
 G|nhl|401891810|2026-12-18T18Z|STATUS_SCHEDULED|4|CHI|Chicago Blackhawks|12-20-2|nhl/500/scoreboard/chi.png||14|OTT|Ottawa Senators|22-9-4|nhl/500/scoreboard/ott.png||PSD Bank Dome|ESPN+,NHL Net,CHSN||||2|1||NHL Global Series
-G|nhl|401892955|2026-12-19T00Z|STATUS_SCHEDULED|27|NSH|Nashville Predators|17-9-7|nhl/500/scoreboard/nsh.png||13|NYR|New York Rangers|16-14-2|nhl/500/scoreboard/nyr.png||Madison Square Garden|ESPN+,Scripps Sports,MSG2,MSGSN||||2|0||
+G|nhl|401892955|2026-12-19T00Z|STATUS_SCHEDULED|27|NSH|Nashville Predators|17-9-7|nhl/500/scoreboard/nsh.png||13|NYR|New York Rangers|17-14-2|nhl/500/scoreboard/nyr.png||Madison Square Garden|ESPN+,Scripps Sports,MSG2,MSGSN||||2|0||
 G|nhl|401892956|2026-12-19T00Z|STATUS_SCHEDULED|5|DET|Detroit Red Wings|10-17-5|nhl/500/scoreboard/det.png||15|PHI|Philadelphia Flyers|11-17-6|nhl/500/scoreboard/phi.png||Xfinity Mobile Arena|ESPN+,NBC Sports Phil,DSN||||2|0||
 G|nhl|401892957|2026-12-19T00Z|STATUS_SCHEDULED|124292|SEA|Seattle Kraken|14-13-4|nhl/500/scoreboard/sea.png||16|PIT|Pittsburgh Penguins|13-18-2|nhl/500/scoreboard/pit.png||PPG Paints Arena|ESPN+,KONG,Prime Video (Local)||||2|0||
 G|nhl|401892954|2026-12-19T00:30Z|STATUS_SCHEDULED|10|MTL|Montreal Canadiens|16-12-6|nhl/500/scoreboard/mtl.png||2|BUF|Buffalo Sabres|14-13-5|nhl/500/scoreboard/buf.png||KeyBank Center|Disney+,ESPN+,Hulu||||2|0||
-G|nhl|401892958|2026-12-19T01Z|STATUS_SCHEDULED|25|ANA|Anaheim Ducks|15-16-3|nhl/500/scoreboard/ana.png||30|MIN|Minnesota Wild|22-7-6|nhl/500/scoreboard/min.png||Grand Casino Arena|ESPN+,KCOP,Prime Video (Local),Fox 11 Plus,MINNHL,KSTP||||2|0||
+G|nhl|401892958|2026-12-19T01Z|STATUS_SCHEDULED|25|ANA|Anaheim Ducks|16-16-3|nhl/500/scoreboard/ana.png||30|MIN|Minnesota Wild|22-7-6|nhl/500/scoreboard/min.png||Grand Casino Arena|ESPN+,KCOP,Prime Video (Local),Fox 11 Plus,MINNHL,KSTP||||2|0||
 G|nhl|401892959|2026-12-19T02Z|STATUS_SCHEDULED|7|CAR|Carolina Hurricanes|25-4-3|nhl/500/scoreboard/car.png||17|COL|Colorado Avalanche|20-9-3|nhl/500/scoreboard/col.png||Ball Arena|ESPN+,CARNHL,Altitude Sports||||2|0||
 G|nhl|401892960|2026-12-19T03Z|STATUS_SCHEDULED|12|NYI|New York Islanders|14-11-7|nhl/500/scoreboard/nyi.png||37|VGK|Vegas Golden Knights|19-8-7|nhl/500/scoreboard/vgk.png||T-Mobile Arena|ESPN+,MSGSN,Scripps Sports||||2|0||
 G|nhl|401892961|2026-12-19T17Z|STATUS_SCHEDULED|1|BOS|Boston Bruins|18-13-1|nhl/500/scoreboard/bos.png||11|NJ|New Jersey Devils|25-8-0|nhl/500/scoreboard/nj.png||Prudential Center|ESPN+,MSGSN,NESN||||2|0||
 G|nhl|401892962|2026-12-19T18Z|STATUS_SCHEDULED|3|CGY|Calgary Flames|14-18-2|nhl/500/scoreboard/cgy.png||26|FLA|Florida Panthers|20-10-3|nhl/500/scoreboard/fla.png||Amerant Bank Arena|Scripps Sports,NHL Net||||2|0||
 G|nhl|401892963|2026-12-19T20:30Z|STATUS_SCHEDULED|129764|UTA|Utah Mammoth|18-13-3|nhl/500/scoreboard/uta.png||6|EDM|Edmonton Oilers|24-7-4|nhl/500/scoreboard/edm.png||Rogers Place|ESPN+,Utah 16,Mammoth+||||2|0||
-G|nhl|401892964|2026-12-20T00Z|STATUS_SCHEDULED|20|TB|Tampa Bay Lightning|17-10-4|nhl/500/scoreboard/tb.png||21|TOR|Toronto Maple Leafs|12-16-5|nhl/500/scoreboard/tor.png||Scotiabank Arena|ESPN+,The Spot - MTN||||2|0||
-G|nhl|401892965|2026-12-20T00Z|STATUS_SCHEDULED|19|STL|St. Louis Blues|17-13-3|nhl/500/scoreboard/stl.png||23|WSH|Washington Capitals|17-13-0|nhl/500/scoreboard/wsh.png||Capital One Arena|ESPN+,Blues App,BN+,MNMT||||2|0||
-G|nhl|401892966|2026-12-20T00Z|STATUS_SCHEDULED|8|LA|Los Angeles Kings|13-15-2|nhl/500/scoreboard/la.png||29|CBJ|Columbus Blue Jackets|14-15-1|nhl/500/scoreboard/cbj.png||Nationwide Arena|ESPN+,ABTV,CBJNHL||||2|0||
+G|nhl|401892964|2026-12-20T00Z|STATUS_SCHEDULED|20|TB|Tampa Bay Lightning|18-10-4|nhl/500/scoreboard/tb.png||21|TOR|Toronto Maple Leafs|12-17-5|nhl/500/scoreboard/tor.png||Scotiabank Arena|ESPN+,The Spot - MTN||||2|0||
+G|nhl|401892965|2026-12-20T00Z|STATUS_SCHEDULED|19|STL|St. Louis Blues|17-14-3|nhl/500/scoreboard/stl.png||23|WSH|Washington Capitals|17-13-0|nhl/500/scoreboard/wsh.png||Capital One Arena|ESPN+,Blues App,BN+,MNMT||||2|0||
+G|nhl|401892966|2026-12-20T00Z|STATUS_SCHEDULED|8|LA|Los Angeles Kings|13-15-2|nhl/500/scoreboard/la.png||29|CBJ|Columbus Blue Jackets|14-16-1|nhl/500/scoreboard/cbj.png||Nationwide Arena|ESPN+,ABTV,CBJNHL||||2|0||
 G|nhl|401892967|2026-12-20T00Z|STATUS_SCHEDULED|10|MTL|Montreal Canadiens|16-12-6|nhl/500/scoreboard/mtl.png||30|MIN|Minnesota Wild|22-7-6|nhl/500/scoreboard/min.png||Grand Casino Arena|ESPN+,MINNHL||||2|0||
 G|nhl|401892968|2026-12-20T00Z|STATUS_SCHEDULED|9|DAL|Dallas Stars|20-9-2|nhl/500/scoreboard/dal.png||28|WPG|Winnipeg Jets|16-14-5|nhl/500/scoreboard/wpg.png||Canada Life Centre|ESPN+,Prime Video (Local)||||2|0||
 G|nhl|401892969|2026-12-20T03Z|STATUS_SCHEDULED|18|SJ|San Jose Sharks|15-18-3|nhl/500/scoreboard/sj.png||22|VAN|Vancouver Canucks|7-26-2|nhl/500/scoreboard/van.png||Rogers Arena|ESPN+,NBC Sports BA||||2|0||
 G|nhl|401891811|2026-12-20T13Z|STATUS_SCHEDULED|4|CHI|Chicago Blackhawks|12-20-2|nhl/500/scoreboard/chi.png||14|OTT|Ottawa Senators|22-9-4|nhl/500/scoreboard/ott.png||PSD Bank Dome|ESPN+,NHL Net,CHSN||||2|1||NHL Global Series
 G|nhl|401892970|2026-12-20T18Z|STATUS_SCHEDULED|15|PHI|Philadelphia Flyers|11-17-6|nhl/500/scoreboard/phi.png||1|BOS|Boston Bruins|18-13-1|nhl/500/scoreboard/bos.png||TD Garden|ESPN+,NBC Sports Phil,NESN||||2|0||
-G|nhl|401892971|2026-12-20T22Z|STATUS_SCHEDULED|20|TB|Tampa Bay Lightning|17-10-4|nhl/500/scoreboard/tb.png||5|DET|Detroit Red Wings|10-17-5|nhl/500/scoreboard/det.png||Little Caesars Arena|ESPN+,The Spot - MTN,DSN||||2|0||
+G|nhl|401892971|2026-12-20T22Z|STATUS_SCHEDULED|20|TB|Tampa Bay Lightning|18-10-4|nhl/500/scoreboard/tb.png||5|DET|Detroit Red Wings|10-17-5|nhl/500/scoreboard/det.png||Little Caesars Arena|ESPN+,The Spot - MTN,DSN||||2|0||
 G|nhl|401892973|2026-12-20T22Z|STATUS_SCHEDULED|9|DAL|Dallas Stars|20-9-2|nhl/500/scoreboard/dal.png||28|WPG|Winnipeg Jets|16-14-5|nhl/500/scoreboard/wpg.png||Canada Life Centre|ESPN+,Prime Video (Local)||||2|0||
 G|nhl|401892972|2026-12-20T23Z|STATUS_SCHEDULED|8|LA|Los Angeles Kings|13-15-2|nhl/500/scoreboard/la.png||2|BUF|Buffalo Sabres|14-13-5|nhl/500/scoreboard/buf.png||KeyBank Center|MSGB,ABTV,NHL Net||||2|0||
 G|nhl|401892974|2026-12-21T00Z|STATUS_SCHEDULED|27|NSH|Nashville Predators|17-9-7|nhl/500/scoreboard/nsh.png||11|NJ|New Jersey Devils|25-8-0|nhl/500/scoreboard/nj.png||Prudential Center|ESPN+,Scripps Sports,MSGSN||||2|0||
-G|nhl|401892975|2026-12-21T00Z|STATUS_SCHEDULED|13|NYR|New York Rangers|16-14-2|nhl/500/scoreboard/nyr.png||12|NYI|New York Islanders|14-11-7|nhl/500/scoreboard/nyi.png||UBS Arena|ESPN+,MSG,MSG2||||2|0||
-G|nhl|401892976|2026-12-21T00Z|STATUS_SCHEDULED|25|ANA|Anaheim Ducks|15-16-3|nhl/500/scoreboard/ana.png||6|EDM|Edmonton Oilers|24-7-4|nhl/500/scoreboard/edm.png||Rogers Place|ESPN+,KCOP,Prime Video (Local),Fox 11 Plus||||2|0||
+G|nhl|401892975|2026-12-21T00Z|STATUS_SCHEDULED|13|NYR|New York Rangers|17-14-2|nhl/500/scoreboard/nyr.png||12|NYI|New York Islanders|14-11-7|nhl/500/scoreboard/nyi.png||UBS Arena|ESPN+,MSG,MSG2||||2|0||
+G|nhl|401892976|2026-12-21T00Z|STATUS_SCHEDULED|25|ANA|Anaheim Ducks|16-16-3|nhl/500/scoreboard/ana.png||6|EDM|Edmonton Oilers|24-7-4|nhl/500/scoreboard/edm.png||Rogers Place|ESPN+,KCOP,Prime Video (Local),Fox 11 Plus||||2|0||
 G|nhl|401892977|2026-12-21T01Z|STATUS_SCHEDULED|124292|SEA|Seattle Kraken|14-13-4|nhl/500/scoreboard/sea.png||17|COL|Colorado Avalanche|20-9-3|nhl/500/scoreboard/col.png||Ball Arena|ESPN+,Altitude Sports,KONG,Prime Video (Local)||||2|0||
-G|ncaaw|401928283|2026-12-13T22Z|STATUS_IN_PROGRESS|2755|GRAM|Grambling Lady Tigers|2-9|ncaa/500/2755.png||278|FRES|Fresno State Bulldogs|9-1|ncaa/500/278.png||Save Mart Center|YouTube||||2|0||
-G|ncaaw|401921526|2026-12-13T22Z|STATUS_FINAL|2172|DEN|Denver Pioneers|4-7|ncaa/500/2172.png||2239|CSUF|Cal State Fullerton Titans|6-3|ncaa/500/2239.png||Titan Gym|ESPN+||||2|0||
-G|ncaaw|401920471|2026-12-13T22Z|STATUS_FINAL|149|MONT|Montana Lady Griz|6-4|ncaa/500/149.png||302|UCD|UC Davis Aggies|6-6|ncaa/500/302.png||University Credit Union Center|MW+||||2|0||
-G|ncaaw|401917754|2026-12-13T22Z|STATUS_FINAL|2351|LMU|Loyola Marymount Lions|9-3|ncaa/500/2351.png||299|LBSU|Long Beach State Beach|1-9|ncaa/500/299.png||LBS Financial Credit Union Pyramid|ESPN+||||2|0||
-G|ncaaw|401919707|2026-12-13T23Z|STATUS_HALFTIME|282|INST|Indiana State Sycamores|6-5|ncaa/500/282.png||2086|BTLR|Butler Bulldogs|12-0|ncaa/500/2086.png||Hinkle Fieldhouse|ESPN+||||2|0||
-G|ncaaw|401918261|2026-12-13T23Z|STATUS_IN_PROGRESS|152|NCSU|NC State Wolfpack|9-3|ncaa/500/152.png||153|UNC|North Carolina Tar Heels|9-3|ncaa/500/153.png||Carmichael Arena|ESPN||||2|0||
-G|ncaaw|401916011|2026-12-13T23Z|STATUS_IN_PROGRESS|2426|NAVY|Navy Midshipmen|6-5|ncaa/500/2426.png||258|UVA|Virginia Cavaliers|8-4|ncaa/500/258.png||John Paul Jones Arena|ACC Network||||2|0||
-G|ncaaw|401916090|2026-12-13T23:30Z|STATUS_END_PERIOD|9|ASU|Arizona State Sun Devils|12-0|ncaa/500/9.png||36|CSU|Colorado State Rams|8-3|ncaa/500/36.png||Jenny Craig Pavilion|||||2|1||
 G|ncaaw|401918847|2026-12-13T20Z|STATUS_FINAL|292|RGV|UT Rio Grande Valley Vaqueros|2-10|ncaa/500/292.png||251|TEX|Texas Longhorns|12-0|ncaa/500/251.png|3|Moody Center|SECN+||||2|0||
 G|ncaaw|401927110|2026-12-13T22Z|STATUS_FINAL|2754|YSU|Youngstown State Penguins|5-5|ncaa/500/2754.png||30|USC|USC Trojans|10-1|ncaa/500/30.png|4|Galen Center|B1G+||||2|0||
 G|ncaaw|401918260|2026-12-13T19Z|STATUS_FINAL|2390|MIA|Miami Hurricanes|10-2|ncaa/500/2390.png||97|LOU|Louisville Cardinals|13-2|ncaa/500/97.png|5|KFC Yum! Center|CW||||2|0||
@@ -609,8 +601,16 @@ G|ncaaw|401918263|2026-12-13T21Z|STATUS_FINAL|24|STAN|Stanford Cardinal|6-6|ncaa
 G|ncaaw|401917753|2026-12-13T21Z|STATUS_FINAL|2541|SCU|Santa Clara Broncos|9-2|ncaa/500/2541.png||68|BOIS|Boise State Broncos|5-7|ncaa/500/68.png||ExtraMile Arena|YouTube||||2|0||
 G|ncaaw|401913064|2026-12-13T21Z|STATUS_FINAL|2464|NAU|Northern Arizona Lumberjacks|1-8|ncaa/500/2464.png||12|ARIZ|Arizona Wildcats|9-2|ncaa/500/12.png||McKale Center at ALKEME Arena|ESPN+||||2|0||
 G|ncaaw|401903564|2026-12-13T21:30Z|STATUS_FINAL|265|WSU|Washington State Cougars|4-8|ncaa/500/265.png||301|USD|San Diego Toreros|7-5|ncaa/500/301.png||Jenny Craig Pavilion|ESPN+||||2|0||
+G|ncaaw|401928283|2026-12-13T22Z|STATUS_FINAL|2755|GRAM|Grambling Lady Tigers|2-10|ncaa/500/2755.png||278|FRES|Fresno State Bulldogs|10-1|ncaa/500/278.png||Save Mart Center|YouTube||||2|0||
 G|ncaaw|401927003|2026-12-13T22Z|STATUS_FINAL|2848|WORU|Western Oregon Wolves||ncaa/500/2848.png||2502|PRST|Portland State Vikings|1-10|ncaa/500/2502.png||Viking Pavilion|ESPN+||||2|0||
-G|ncaaw|401928068|2026-12-14T00Z|STATUS_SCHEDULED|2124|CHAM|Chaminade Silverswords||ncaa/500/2124.png||62|HAW|Hawai'i Rainbow Wahine|2-7|ncaa/500/62.png||Stan Sheriff Center|MW+||||2|0||
+G|ncaaw|401921526|2026-12-13T22Z|STATUS_FINAL|2172|DEN|Denver Pioneers|5-7|ncaa/500/2172.png||2239|CSUF|Cal State Fullerton Titans|6-4|ncaa/500/2239.png||Titan Gym|ESPN+||||2|0||
+G|ncaaw|401920471|2026-12-13T22Z|STATUS_FINAL|149|MONT|Montana Lady Griz|6-4|ncaa/500/149.png||302|UCD|UC Davis Aggies|6-6|ncaa/500/302.png||University Credit Union Center|MW+||||2|0||
+G|ncaaw|401917754|2026-12-13T22Z|STATUS_FINAL|2351|LMU|Loyola Marymount Lions|9-3|ncaa/500/2351.png||299|LBSU|Long Beach State Beach|1-9|ncaa/500/299.png||LBS Financial Credit Union Pyramid|ESPN+||||2|0||
+G|ncaaw|401919707|2026-12-13T23Z|STATUS_FINAL|282|INST|Indiana State Sycamores|6-6|ncaa/500/282.png||2086|BTLR|Butler Bulldogs|13-0|ncaa/500/2086.png||Hinkle Fieldhouse|ESPN+||||2|0||
+G|ncaaw|401918261|2026-12-13T23Z|STATUS_FINAL|152|NCSU|NC State Wolfpack|9-4|ncaa/500/152.png||153|UNC|North Carolina Tar Heels|10-3|ncaa/500/153.png||Carmichael Arena|ESPN||||2|0||
+G|ncaaw|401916011|2026-12-13T23Z|STATUS_FINAL|2426|NAVY|Navy Midshipmen|6-6|ncaa/500/2426.png||258|UVA|Virginia Cavaliers|9-4|ncaa/500/258.png||John Paul Jones Arena|ACC Network||||2|0||
+G|ncaaw|401916090|2026-12-13T23:30Z|STATUS_FINAL|9|ASU|Arizona State Sun Devils|13-0|ncaa/500/9.png||36|CSU|Colorado State Rams|8-4|ncaa/500/36.png||Jenny Craig Pavilion|||||2|1||
+G|ncaaw|401928068|2026-12-14T00Z|STATUS_FINAL|2124|CHAM|Chaminade Silverswords||ncaa/500/2124.png||62|HAW|Hawai'i Rainbow Wahine|3-7|ncaa/500/62.png||Stan Sheriff Center|MW+||||2|0||
 G|ncaaw|401912984|2026-12-14T16Z|STATUS_SCHEDULED|2569|SCST|South Carolina State Lady Bulldogs|5-8|ncaa/500/2569.png||61|UGA|Georgia Lady Bulldogs|8-3|ncaa/500/61.png||Stegeman Coliseum|SECN+||||2|0||
 G|ncaaw|401920012|2026-12-14T17Z|STATUS_SCHEDULED|195|OHIO|Ohio Bobcats|4-3|ncaa/500/195.png||79|SIU|Southern Illinois Salukis|7-4|ncaa/500/79.png||Banterra Center|ESPN+||||2|0||
 G|ncaaw|401912999|2026-12-14T17Z|STATUS_SCHEDULED|2698|WGA|West Georgia Wolves|7-2|ncaa/500/2698.png||333|ALA|Alabama Crimson Tide|10-2|ncaa/500/333.png||Coleman Coliseum|SECN+||||2|0||
@@ -666,7 +666,7 @@ G|ncaaw|401912071|2026-12-16T16Z|STATUS_SCHEDULED|2026|APP|App State Mountaineer
 G|ncaaw|401911499|2026-12-16T16Z|STATUS_SCHEDULED|2635|TNTC|Tennessee Tech Golden Eagles|5-6|ncaa/500/2635.png||2241|GWEB|Gardner-Webb Runnin' Bulldogs|1-9|ncaa/500/2241.png||Paul Porter Arena|ESPN+||||2|0||
 G|ncaaw|401909678|2026-12-16T16Z|STATUS_SCHEDULED|2737|WIN|Winthrop Eagles|5-7|ncaa/500/2737.png||2429|CLT|Charlotte 49ers|3-6|ncaa/500/2429.png||Halton Arena|ESPN+||||2|0||
 G|ncaaw|401918848|2026-12-16T17Z|STATUS_SCHEDULED|2031|LR|Little Rock Trojans|3-8|ncaa/500/2031.png||251|TEX|Texas Longhorns|12-0|ncaa/500/251.png|3|Moody Center|SECN+||||2|0||
-G|ncaaw|401932956|2026-12-16T17Z|STATUS_SCHEDULED|2027|ARBA|Arkansas Baptist Buffaloes||||2755|GRAM|Grambling Lady Tigers|2-9|ncaa/500/2755.png||Fredrick C. Hobdy Assembly Center|||||2|0||
+G|ncaaw|401932956|2026-12-16T17Z|STATUS_SCHEDULED|2027|ARBA|Arkansas Baptist Buffaloes||||2755|GRAM|Grambling Lady Tigers|2-10|ncaa/500/2755.png||Fredrick C. Hobdy Assembly Center|||||2|0||
 G|ncaaw|401911763|2026-12-16T17Z|STATUS_SCHEDULED|77|NU|Northwestern Wildcats|7-5|ncaa/500/77.png||2350|LUC|Loyola Chicago Ramblers|4-7|ncaa/500/2350.png||Gentile Arena|ESPN+||||2|0||
 G|ncaaw|401918946|2026-12-16T17:30Z|STATUS_SCHEDULED|2454|UNF|North Florida Ospreys|8-4|ncaa/500/2454.png||2641|TTU|Texas Tech Lady Raiders|8-3|ncaa/500/2641.png||United Supermarkets Arena|ESPN+||||2|0||
 G|ncaaw|401938019|2026-12-16T19Z|STATUS_SCHEDULED|548|LGC|LaGrange Panthers||ncaa/500/548.png||2698|WGA|West Georgia Wolves|7-2|ncaa/500/2698.png||The Coliseum|ESPN+||||2|0||
@@ -722,8 +722,8 @@ G|ncaaw|401940406|2026-12-17T23Z|STATUS_SCHEDULED|2358|LYON|Lyon Scots||||2110|C
 G|ncaaw|401923122|2026-12-17T23Z|STATUS_SCHEDULED|131806|PSBW|Penn State Brandywine Nittany Lions||||322|LAF|Lafayette Leopards|1-8|ncaa/500/322.png||Kirby Sports Center|ESPN+||||2|0||
 G|ncaaw|401922661|2026-12-17T23Z|STATUS_SCHEDULED|2447|NICH|Nicholls Colonels|5-5|ncaa/500/2447.png||2277|HCU|Houston Christian Huskies|2-10|ncaa/500/2277.png||Sharp Gymnasium|ESPN+||||2|0||
 G|ncaaw|401918616|2026-12-17T23Z|STATUS_SCHEDULED|2011|ALST|Alabama State Lady Hornets|2-6|ncaa/500/2011.png||2569|SCST|South Carolina State Lady Bulldogs|5-8|ncaa/500/2569.png||Smith-Hammond-Middleton Memorial Center|||||2|0||
-G|ncaaw|401918265|2026-12-17T23Z|STATUS_SCHEDULED|152|NCSU|NC State Wolfpack|9-3|ncaa/500/152.png||52|FSU|Florida State Seminoles|10-2|ncaa/500/52.png||Donald L. Tucker Center|ACCNX||||2|0||
-G|ncaaw|401918264|2026-12-17T23Z|STATUS_SCHEDULED|59|GT|Georgia Tech Yellow Jackets|6-6|ncaa/500/59.png||153|UNC|North Carolina Tar Heels|9-3|ncaa/500/153.png||Carmichael Arena|ACC Network||||2|0||
+G|ncaaw|401918265|2026-12-17T23Z|STATUS_SCHEDULED|152|NCSU|NC State Wolfpack|9-4|ncaa/500/152.png||52|FSU|Florida State Seminoles|10-2|ncaa/500/52.png||Donald L. Tucker Center|ACCNX||||2|0||
+G|ncaaw|401918264|2026-12-17T23Z|STATUS_SCHEDULED|59|GT|Georgia Tech Yellow Jackets|6-6|ncaa/500/59.png||153|UNC|North Carolina Tar Heels|10-3|ncaa/500/153.png||Carmichael Arena|ACC Network||||2|0||
 G|ncaaw|401915773|2026-12-17T23Z|STATUS_SCHEDULED|2184|DUQ|Duquesne Dukes|12-1|ncaa/500/2184.png||2006|AKR|Akron Zips|3-7|ncaa/500/2006.png||James A. Rhodes Arena|ESPN+||||2|0||
 G|ncaaw|401906899|2026-12-17T23Z|STATUS_SCHEDULED|2450|NORF|Norfolk State Spartans|6-6|ncaa/500/2450.png||57|FLA|Florida Gators|6-4|ncaa/500/57.png||Tower Hill Arena|SECN+||||2|0||
 G|ncaaw|401931636|2026-12-17T23:30Z|STATUS_SCHEDULED|2645|THMU|Thomas Night Hawks||||50|FAMU|Florida A&M Rattlers|1-7|ncaa/500/50.png||Al Lawson Center|SWAC TV||||2|0||
@@ -740,10 +740,10 @@ G|ncaaw|401920173|2026-12-18T00:30Z|STATUS_SCHEDULED|2377|MCN|McNeese Cowgirls|4
 G|ncaaw|401920093|2026-12-18T00:30Z|STATUS_SCHEDULED|2320|LAM|Lamar Cardinals|4-6|ncaa/500/2320.png||292|RGV|UT Rio Grande Valley Vaqueros|2-10|ncaa/500/292.png||UTRGV Fieldhouse|ESPN+||||2|0||
 G|ncaaw|401920472|2026-12-18T01Z|STATUS_SCHEDULED|302|UCD|UC Davis Aggies|6-6|ncaa/500/302.png||3084|UVU|Utah Valley Wolverines|5-5|ncaa/500/3084.png||UCCU Center|ESPN+||||2|0||
 G|ncaaw|401920444|2026-12-18T01Z|STATUS_SCHEDULED|2617|SFA|Stephen F. Austin Ladyjacks|4-5|ncaa/500/2617.png||357|AMCC|Texas A&M-Corpus Christi Islanders|4-4|ncaa/500/357.png||Dugan Wellness Center|ESPN+||||2|0||
-G|ncaaw|401918825|2026-12-18T01Z|STATUS_SCHEDULED|2172|DEN|Denver Pioneers|4-7|ncaa/500/2172.png||140|KC|Kansas City Roos|4-9|ncaa/500/140.png||Swinney Center|Summit League Network,Midco Sports Plus||||2|0||
+G|ncaaw|401918825|2026-12-18T01Z|STATUS_SCHEDULED|2172|DEN|Denver Pioneers|5-7|ncaa/500/2172.png||140|KC|Kansas City Roos|4-9|ncaa/500/140.png||Swinney Center|Summit League Network,Midco Sports Plus||||2|0||
 G|ncaaw|401928024|2026-12-18T02Z|STATUS_SCHEDULED|166|NMSU|New Mexico State Aggies|6-4|ncaa/500/166.png||27|UCR|UC Riverside Highlanders|2-7|ncaa/500/27.png||SRC Arena|ESPN+||||2|0||
 G|ncaaw|401917757|2026-12-18T03Z|STATUS_SCHEDULED|2541|SCU|Santa Clara Broncos|9-2|ncaa/500/2541.png||264|WASH|Washington Huskies|10-1|ncaa/500/264.png|16|Alaska Airlines Arena|B1G+||||2|0||
-G|ncaaw|401915988|2026-12-18T03Z|STATUS_SCHEDULED|9|ASU|Arizona State Sun Devils|12-0|ncaa/500/9.png||24|STAN|Stanford Cardinal|6-6|ncaa/500/24.png||Maples Pavilion|ACCNX||||2|0||
+G|ncaaw|401915988|2026-12-18T03Z|STATUS_SCHEDULED|9|ASU|Arizona State Sun Devils|13-0|ncaa/500/9.png||24|STAN|Stanford Cardinal|6-6|ncaa/500/24.png||Maples Pavilion|ACCNX||||2|0||
 G|ncaaw|401919880|2026-12-18T15Z|STATUS_SCHEDULED|331|EWU|Eastern Washington Eagles|7-4|ncaa/500/331.png||2130|CHST|Chicago State Cougars|2-11|ncaa/500/2130.png||Ruben Rodriguez Coliseum|||||2|1||Puerto Rico Clasico
 G|ncaaw|401919538|2026-12-18T15Z|STATUS_SCHEDULED|2083|BUCK|Bucknell Bison|4-7|ncaa/500/2083.png||183|SYR|Syracuse Orange|9-1|ncaa/500/183.png||JMA Wireless Dome|ACCNX||||2|0||
 G|ncaaw|401916042|2026-12-18T16Z|STATUS_SCHEDULED|2378|UMBC|UMBC Retrievers|7-5|ncaa/500/2378.png||120|MD|Maryland Terrapins|9-3|ncaa/500/120.png|16|XFINITY Center|B1G+||||2|0||
@@ -755,7 +755,7 @@ G|ncaaw|401925628|2026-12-18T18:30Z|STATUS_SCHEDULED|2261|HAMP|Hampton Lady Pira
 G|ncaaw|401921584|2026-12-18T21Z|STATUS_SCHEDULED|47|HOW|Howard Bison|4-9|ncaa/500/47.png||2856|CBU|California Baptist Lancers|7-4|ncaa/500/2856.png||Dale E. and Sarah Ann Fowler Events Center|ESPN+||||2|0||
 G|ncaaw|401912962|2026-12-18T23Z|STATUS_SCHEDULED|239|BAY|Baylor Bears|11-1|ncaa/500/239.png|24|2633|TENN|Tennessee Lady Volunteers|10-3|ncaa/500/2633_ncw.png||Bridgestone Arena|ESPN2||||2|1||Bad Boy Mowers Series
 G|ncaaw|401928196|2026-12-18T23Z|STATUS_SCHEDULED|2634|TNST|Tennessee State Lady Tigers|5-7|ncaa/500/2634.png||236|UTC|Chattanooga Mocs|8-3|ncaa/500/236.png||McKenzie Arena|ESPN+||||2|0||
-G|ncaaw|401922352|2026-12-18T23Z|STATUS_SCHEDULED|93|MUR|Murray State Racers|7-4|ncaa/500/93.png||282|INST|Indiana State Sycamores|6-5|ncaa/500/282.png||Hulman Center|ESPN+||||2|0||
+G|ncaaw|401922352|2026-12-18T23Z|STATUS_SCHEDULED|93|MUR|Murray State Racers|7-4|ncaa/500/93.png||282|INST|Indiana State Sycamores|6-6|ncaa/500/282.png||Hulman Center|ESPN+||||2|0||
 G|ncaaw|401915780|2026-12-18T23Z|STATUS_SCHEDULED|159|DART|Dartmouth Big Green|7-4|ncaa/500/159.png||227|URI|Rhode Island Rams|7-5|ncaa/500/227.png||Thomas M. Ryan Center|ESPN+||||2|0||
 G|ncaaw|401927065|2026-12-19T00Z|STATUS_SCHEDULED|2710|WIU|Western Illinois Leathernecks|8-4|ncaa/500/2710.png||356|ILL|Illinois Fighting Illini|10-0|ncaa/500/356.png|19|State Farm Center|B1G+||||2|0||
 G|ncaaw|401929304|2026-12-19T00Z|STATUS_SCHEDULED|2568|SAR|Southern Arkansas Muleriders||ncaa/500/2568.png||2630|UTM|UT Martin Skyhawks|4-8|ncaa/500/2630.png||Kathleen and Tom Elam Center|ESPN+||||2|0||
@@ -766,7 +766,7 @@ G|ncaaw|401923439|2026-12-19T00:30Z|STATUS_SCHEDULED|2016|ALCN|Alcorn State Lady
 G|ncaaw|401915969|2026-12-19T00:30Z|STATUS_SCHEDULED|2154|COPP|Coppin State Eagles|3-11|ncaa/500/2154.png||2567|SMU|SMU Mustangs|8-5|ncaa/500/2567.png||Moody Coliseum (Dallas)|ACCNX||||2|0||
 G|ncaaw|401917759|2026-12-19T01Z|STATUS_SCHEDULED|2440|NEV|Nevada Wolf Pack|3-9|ncaa/500/2440.png||279|PAC|Pacific Tigers|4-6|ncaa/500/279.png||Alex G. Spanos Center|ESPN+||||2|0||
 G|ncaaw|401918837|2026-12-19T01:30Z|STATUS_SCHEDULED|2057|BEL|Belmont Bruins|4-7|ncaa/500/2057.png||238|VAN|Vanderbilt Commodores|10-2|ncaa/500/238.png|13|Bridgestone Arena|ESPNU||||2|1||Bad Boy Mowers Series
-G|ncaaw|401921527|2026-12-19T01:30Z|STATUS_SCHEDULED|2239|CSUF|Cal State Fullerton Titans|6-3|ncaa/500/2239.png||253|SUU|Southern Utah Thunderbirds|6-6|ncaa/500/253.png||America First Event Center|ESPN+||||2|0||
+G|ncaaw|401921527|2026-12-19T01:30Z|STATUS_SCHEDULED|2239|CSUF|Cal State Fullerton Titans|6-4|ncaa/500/2239.png||253|SUU|Southern Utah Thunderbirds|6-6|ncaa/500/253.png||America First Event Center|ESPN+||||2|0||
 G|ncaaw|401920278|2026-12-19T02Z|STATUS_SCHEDULED|300|UCI|UC Irvine Anteaters|6-3|ncaa/500/300.png||167|UNM|New Mexico Lobos|3-6|ncaa/500/167.png||The Pit|MW+||||2|0||
 G|ncaaw|401920249|2026-12-19T02Z|STATUS_SCHEDULED|2005|AF|Air Force Falcons|5-6|ncaa/500/2005.png||2492|PEPP|Pepperdine Waves|6-5|ncaa/500/2492.png||The Mountain at Mullin Park|ESPN+||||2|0||
 G|ncaaw|401917758|2026-12-19T02Z|STATUS_SCHEDULED|2502|PRST|Portland State Vikings|1-10|ncaa/500/2502.png||2547|SEA|Seattle U Redhawks|6-5|ncaa/500/2547.png||Redhawk Center|ESPN+||||2|0||
@@ -777,7 +777,7 @@ G|ncaaw|401925629|2026-12-19T16Z|STATUS_SCHEDULED|2428|NCCU|North Carolina Centr
 G|ncaaw|401915894|2026-12-19T16Z|STATUS_SCHEDULED|2571|SDST|South Dakota State Jackrabbits|7-5|ncaa/500/2571.png||85|IUIN|IU Indianapolis Jaguars|4-7|ncaa/500/85.png||Rubin Arena|BallerTV||||2|1||West Palm Beach Classic
 G|ncaaw|401928018|2026-12-19T17Z|STATUS_SCHEDULED|2309|KENT|Kent State Golden Flashes|2-8|ncaa/500/2309.png||2565|SIUE|SIU Edwardsville Cougars|6-6|ncaa/500/2565.png||Abessinio Court at Eleanor R. Baldwin Arena|FloSports||||2|1||
 G|ncaaw|401927102|2026-12-19T17Z|STATUS_SCHEDULED|2908|UPST|South Carolina Upstate Spartans|8-4|ncaa/500/2908.png||2097|CAM|Campbell Fighting Camels|2-9|ncaa/500/2097.png||John W. Pope Jr. Convocation Center|FloSports||||2|0||
-G|ncaaw|401920256|2026-12-19T17Z|STATUS_SCHEDULED|2750|WRST|Wright State Raiders|3-7|ncaa/500/2750.png||2086|BTLR|Butler Bulldogs|12-0|ncaa/500/2086.png||Hinkle Fieldhouse|ESPN+||||2|0||
+G|ncaaw|401920256|2026-12-19T17Z|STATUS_SCHEDULED|2750|WRST|Wright State Raiders|3-7|ncaa/500/2750.png||2086|BTLR|Butler Bulldogs|13-0|ncaa/500/2086.png||Hinkle Fieldhouse|ESPN+||||2|0||
 G|ncaaw|401911500|2026-12-19T17Z|STATUS_SCHEDULED|2241|GWEB|Gardner-Webb Runnin' Bulldogs|1-9|ncaa/500/2241.png||2747|WOF|Wofford Terriers|6-6|ncaa/500/2747.png||Jerry Richardson Indoor Stadium|ESPN+||||2|0||
 G|ncaaw|401929098|2026-12-19T18Z|STATUS_SCHEDULED|2473|OAK|Oakland Golden Grizzlies|6-4|ncaa/500/2473.png||2711|WMU|Western Michigan Broncos|4-5|ncaa/500/2711.png||University Arena (MI)|ESPN+||||2|0||
 G|ncaaw|401928538|2026-12-19T18Z|STATUS_SCHEDULED|109600|ALBM|Albertus Magnus ALBERTUS||||2441|NHVN|New Haven Chargers|3-8|ncaa/500/2441.png||Jeffery P. Hazell Athletics Center|||||2|0||
@@ -823,7 +823,7 @@ G|ncaaw|401911515|2026-12-19T19Z|STATUS_SCHEDULED|2148|CONC|Concord Mountain Lio
 G|ncaaw|401909679|2026-12-19T19Z|STATUS_SCHEDULED|2737|WIN|Winthrop Eagles|5-7|ncaa/500/2737.png||2382|MER|Mercer Bears|9-2|ncaa/500/2382.png||Hawkins Arena|ESPN+||||2|0||
 G|ncaaw|401916077|2026-12-19T19:30Z|STATUS_SCHEDULED|2198|EKU|Eastern Kentucky Colonels|9-3|ncaa/500/2198.png||288|LIP|Lipscomb Bisons|2-7|ncaa/500/288.png||Allen Arena|ESPN+||||2|0||
 G|ncaaw|401928021|2026-12-19T20Z|STATUS_SCHEDULED|2623|MOST|Missouri State Lady Bears|7-4|ncaa/500/2623.png||8|ARK|Arkansas Razorbacks|9-1|ncaa/500/8.png||Bud Walton Arena|SECN+||||2|0||
-G|ncaaw|401926998|2026-12-19T20Z|STATUS_SCHEDULED|2458|UNCO|Northern Colorado Bears|7-4|ncaa/500/2458.png||36|CSU|Colorado State Rams|8-3|ncaa/500/36.png||Moby Arena|YouTube||||2|0||
+G|ncaaw|401926998|2026-12-19T20Z|STATUS_SCHEDULED|2458|UNCO|Northern Colorado Bears|7-4|ncaa/500/2458.png||36|CSU|Colorado State Rams|8-4|ncaa/500/36.png||Moby Arena|YouTube||||2|0||
 G|ncaaw|401923337|2026-12-19T20Z|STATUS_SCHEDULED|526|FGCU|Florida Gulf Coast Eagles|6-5|ncaa/500/526.png||250|UTA|UT Arlington Mavericks|5-4|ncaa/500/250.png||College Park Center|ESPN+||||2|0||
 G|ncaaw|401922846|2026-12-19T20Z|STATUS_SCHEDULED|2617|SFA|Stephen F. Austin Ladyjacks|4-5|ncaa/500/2617.png||292|RGV|UT Rio Grande Valley Vaqueros|2-10|ncaa/500/292.png||UTRGV Fieldhouse|ESPN+||||2|0||
 G|ncaaw|401921469|2026-12-19T20Z|STATUS_SCHEDULED|13|CP|Cal Poly Mustangs|3-6|ncaa/500/13.png||3101|UTU|Utah Tech Trailblazers|5-6|ncaa/500/3101.png||Burns Arena|ESPN+||||2|0||
@@ -855,7 +855,7 @@ G|ncaaw|401929639|2026-12-20T05Z|STATUS_SCHEDULED|-2|TBD|TBD||||-1|TBD|TBD||||Av
 G|ncaaw|401929634|2026-12-20T05Z|STATUS_SCHEDULED|-2|TBD|TBD||||-1|TBD|TBD||||Bogota Savings Bank Center|||||2|1||FDU Holiday Classic
 G|ncaaw|401929633|2026-12-20T05Z|STATUS_SCHEDULED|-2|TBD|TBD||||-1|TBD|TBD||||Bogota Savings Bank Center|||||2|1||FDU Holiday Classic
 G|ncaaw|401926956|2026-12-20T14Z|STATUS_SCHEDULED|325|CLE|Cleveland State Vikings|5-5|ncaa/500/325.png||331|EWU|Eastern Washington Eagles|7-4|ncaa/500/331.png||Ruben Rodriguez Coliseum|||||2|1||Puerto Rico Clasico
-G|ncaaw|401918914|2026-12-20T16Z|STATUS_SCHEDULED|2755|GRAM|Grambling Lady Tigers|2-9|ncaa/500/2755.png||135|MINN|Minnesota Golden Gophers|12-0|ncaa/500/135.png|14|The Barn by Blue Cross and Blue Shield of Minnesota|B1G+||||2|0||
+G|ncaaw|401918914|2026-12-20T16Z|STATUS_SCHEDULED|2755|GRAM|Grambling Lady Tigers|2-10|ncaa/500/2755.png||135|MINN|Minnesota Golden Gophers|12-0|ncaa/500/135.png|14|The Barn by Blue Cross and Blue Shield of Minnesota|B1G+||||2|0||
 G|ncaaw|401929142|2026-12-20T16Z|STATUS_SCHEDULED|437|LKER|Lake Erie Storm||ncaa/500/437.png||2006|AKR|Akron Zips|3-7|ncaa/500/2006.png||James A. Rhodes Arena|||||2|0||
 G|ncaaw|401919946|2026-12-20T16Z|STATUS_SCHEDULED|2385|MERC|Mercyhurst Lakers|5-7|ncaa/500/2385.png||2523|RMU|Robert Morris Colonials|6-5|ncaa/500/2523.png||UPMC Events Center|ESPN+||||2|0||
 G|ncaaw|401918590|2026-12-20T16Z|STATUS_SCHEDULED|119|TOW|Towson Tigers|4-5|ncaa/500/119.png||2065|BCU|Bethune-Cookman Wildcats|6-4|ncaa/500/2065.png||Insight Credit Union Arena at Edmunds Center|||||2|1||Holiday Hoops
@@ -865,7 +865,7 @@ G|ncaaw|401920146|2026-12-20T17Z|STATUS_SCHEDULED|107|HC|Holy Cross Crusaders|4-
 G|ncaaw|401918792|2026-12-20T17Z|STATUS_SCHEDULED|2437|OMA|Omaha Mavericks|5-7|ncaa/500/2437.png||275|WIS|Wisconsin Badgers|8-4|ncaa/500/275.png||Kohl Center|B1G+||||2|0||
 G|ncaaw|401913925|2026-12-20T17Z|STATUS_SCHEDULED|302|UCD|UC Davis Aggies|6-6|ncaa/500/302.png||108|HARV|Harvard Crimson|8-5|ncaa/500/108.png||Lavietes Pavilion|ESPN+||||2|0||
 G|ncaaw|401913753|2026-12-20T17Z|STATUS_SCHEDULED|2184|DUQ|Duquesne Dukes|12-1|ncaa/500/2184.png||221|PITT|Pittsburgh Panthers|8-2|ncaa/500/221.png||Petersen Events Center|ACCNX||||2|0||
-G|ncaaw|401913743|2026-12-20T17Z|STATUS_SCHEDULED|2426|NAVY|Navy Midshipmen|6-5|ncaa/500/2426.png||152|NCSU|NC State Wolfpack|9-3|ncaa/500/152.png||Reynolds Coliseum|ACC Network||||2|0||
+G|ncaaw|401913743|2026-12-20T17Z|STATUS_SCHEDULED|2426|NAVY|Navy Midshipmen|6-6|ncaa/500/2426.png||152|NCSU|NC State Wolfpack|9-4|ncaa/500/152.png||Reynolds Coliseum|ACC Network||||2|0||
 G|ncaaw|401913703|2026-12-20T17Z|STATUS_SCHEDULED|257|RICH|Richmond Spiders|10-2|ncaa/500/257.png||232|COFC|Charleston Cougars|6-3|ncaa/500/232.png||TD Arena|FloSports||||2|0||
 G|ncaaw|401911752|2026-12-20T17Z|STATUS_SCHEDULED|2230|FOR|Fordham Rams|8-5|ncaa/500/2230.png||213|PSU|Penn State Lady Lions|1-11|ncaa/500/213.png||Rec Hall|B1G+||||2|0||
 G|ncaaw|401906900|2026-12-20T17Z|STATUS_SCHEDULED|2127|CHSO|Charleston Southern Buccaneers|1-11|ncaa/500/2127.png||57|FLA|Florida Gators|6-4|ncaa/500/57.png||Tower Hill Arena|SEC Network||||2|0||
@@ -892,7 +892,7 @@ G|ncaaw|401926039|2026-12-20T19Z|STATUS_SCHEDULED|2309|KENT|Kent State Golden Fl
 G|ncaaw|401923021|2026-12-20T19Z|STATUS_SCHEDULED|2752|XAV|Xavier Musketeers|7-4|ncaa/500/2752.png||46|GTWN|Georgetown Hoyas|7-6|ncaa/500/46.png||McDonough Arena|ESPN+||||2|0||
 G|ncaaw|401922859|2026-12-20T19Z|STATUS_SCHEDULED|38|COLO|Colorado Buffaloes|11-0|ncaa/500/38.png||2641|TTU|Texas Tech Lady Raiders|8-3|ncaa/500/2641.png||United Supermarkets Arena|ESPN+||||2|0||
 G|ncaaw|401922331|2026-12-20T19Z|STATUS_SCHEDULED|2344|LONG|Longwood Lancers|5-5|ncaa/500/2344.png||56|STET|Stetson Hatters|4-8|ncaa/500/56.png||Insight Credit Union Arena at Edmunds Center|ESPN+||||2|0||Holiday Hoops
-G|ncaaw|401920250|2026-12-20T19Z|STATUS_SCHEDULED|2005|AF|Air Force Falcons|5-6|ncaa/500/2005.png||2239|CSUF|Cal State Fullerton Titans|6-3|ncaa/500/2239.png||Titan Gym|ESPN+||||2|0||
+G|ncaaw|401920250|2026-12-20T19Z|STATUS_SCHEDULED|2005|AF|Air Force Falcons|5-6|ncaa/500/2005.png||2239|CSUF|Cal State Fullerton Titans|6-4|ncaa/500/2239.png||Titan Gym|ESPN+||||2|0||
 G|ncaaw|401913733|2026-12-20T19Z|STATUS_SCHEDULED|2415|MORG|Morgan State Lady Bears|2-11|ncaa/500/2415.png||2390|MIA|Miami Hurricanes|10-2|ncaa/500/2390.png||Watsco Center|ACC Network||||2|0||
 G|ncaaw|401911764|2026-12-20T19Z|STATUS_SCHEDULED|2350|LUC|Loyola Chicago Ramblers|4-7|ncaa/500/2350.png||88|USI|Southern Indiana Screaming Eagles|6-7|ncaa/500/88.png||Liberty Arena (IN)|ESPN+||||2|0||
 G|ncaaw|401903566|2026-12-20T19Z|STATUS_SCHEDULED|2335|LIB|Liberty Flames|5-6|ncaa/500/2335.png||265|WSU|Washington State Cougars|4-8|ncaa/500/265.png||Michael J. Hagan '85 Arena|||||2|1||Hawk Classic
@@ -906,21 +906,21 @@ G|ncaaw|401923019|2026-12-20T20Z|STATUS_SCHEDULED|2599|SJU|St. John's Red Storm|
 G|ncaaw|401923018|2026-12-20T20Z|STATUS_SCHEDULED|156|CREI|Creighton Bluejays|6-4|ncaa/500/156.png||305|DEP|DePaul Blue Demons|9-5|ncaa/500/305.png||Wintrust Arena|ESPN+||||2|0||
 G|ncaaw|401922860|2026-12-20T20Z|STATUS_SCHEDULED|197|OKST|Oklahoma State Cowgirls|9-4|ncaa/500/197.png||2305|KU|Kansas Jayhawks|8-4|ncaa/500/2305.png||Allen Fieldhouse|ESPN+||||2|0||
 G|ncaaw|401922356|2026-12-20T20Z|STATUS_SCHEDULED|79|SIU|Southern Illinois Salukis|7-4|ncaa/500/79.png||2181|DRKE|Drake Bulldogs|4-7|ncaa/500/2181.png||Knapp Center|ESPN+||||2|0||
-G|ncaaw|401922355|2026-12-20T20Z|STATUS_SCHEDULED|282|INST|Indiana State Sycamores|6-5|ncaa/500/282.png||82|UIC|UIC Flames|8-3|ncaa/500/82.png||Credit Union 1 Arena|ESPN+||||2|0||
+G|ncaaw|401922355|2026-12-20T20Z|STATUS_SCHEDULED|282|INST|Indiana State Sycamores|6-6|ncaa/500/282.png||82|UIC|UIC Flames|8-3|ncaa/500/82.png||Credit Union 1 Arena|ESPN+||||2|0||
 G|ncaaw|401922354|2026-12-20T20Z|STATUS_SCHEDULED|339|EVAN|Evansville Purple Aces|1-11|ncaa/500/339.png||2460|UNI|Northern Iowa Panthers|1-9|ncaa/500/2460.png||McLeod Center|ESPN+||||2|0||
 G|ncaaw|401922353|2026-12-20T20Z|STATUS_SCHEDULED|71|BRAD|Bradley Braves|6-6|ncaa/500/71.png||93|MUR|Murray State Racers|7-4|ncaa/500/93.png||CFSB Center|ESPN+||||2|0||
 G|ncaaw|401913841|2026-12-20T20Z|STATUS_SCHEDULED|2504|PV|Prairie View A&M Lady Panthers|4-5|ncaa/500/2504.png||242|RICE|Rice Owls|10-1|ncaa/500/242.png||Tudor Fieldhouse|ESPN+||||2|0||
-G|ncaaw|401916012|2026-12-20T20:30Z|STATUS_SCHEDULED|96|UK|Kentucky Wildcats|12-0|ncaa/500/96.png|11|258|UVA|Virginia Cavaliers|8-4|ncaa/500/258.png||Bridgestone Arena|ESPN2||||2|1||Sprouts Farmers Market ESPNW Invitational
+G|ncaaw|401916012|2026-12-20T20:30Z|STATUS_SCHEDULED|96|UK|Kentucky Wildcats|12-0|ncaa/500/96.png|11|258|UVA|Virginia Cavaliers|9-4|ncaa/500/258.png||Bridgestone Arena|ESPN2||||2|1||Sprouts Farmers Market ESPNW Invitational
 G|ncaaw|401915897|2026-12-20T20:30Z|STATUS_SCHEDULED|85|IUIN|IU Indianapolis Jaguars|4-7|ncaa/500/85.png||21|SDSU|San Diego State Aztecs|6-6|ncaa/500/21.png||Rubin Arena|||||2|1||West Palm Beach Classic
 G|ncaaw|401928246|2026-12-20T21Z|STATUS_SCHEDULED|27|UCR|UC Riverside Highlanders|2-7|ncaa/500/27.png||68|BOIS|Boise State Broncos|5-7|ncaa/500/68.png||ExtraMile Arena|YouTube||||2|0||
-G|ncaaw|401923192|2026-12-20T21Z|STATUS_SCHEDULED|62|HAW|Hawai'i Rainbow Wahine|2-7|ncaa/500/62.png||2492|PEPP|Pepperdine Waves|6-5|ncaa/500/2492.png||The Mountain at Mullin Park|ESPN+||||2|0||
+G|ncaaw|401923192|2026-12-20T21Z|STATUS_SCHEDULED|62|HAW|Hawai'i Rainbow Wahine|3-7|ncaa/500/62.png||2492|PEPP|Pepperdine Waves|6-5|ncaa/500/2492.png||The Mountain at Mullin Park|ESPN+||||2|0||
 G|ncaaw|401921602|2026-12-20T21Z|STATUS_SCHEDULED|109604|SUCA|Simpson (CA) Red Hawks||||16|SAC|Sacramento State Hornets|7-4|ncaa/500/16.png||Hornet Pavilion|ESPN+||||2|0||
 G|ncaaw|401920495|2026-12-20T21Z|STATUS_SCHEDULED|2585|VANG|Vanguard Lions||||2439|UNLV|UNLV Lady Rebels|5-5|ncaa/500/2439.png||The Pavilion|MW+||||2|0||
 G|ncaaw|401917764|2026-12-20T21Z|STATUS_SCHEDULED|47|HOW|Howard Bison|4-9|ncaa/500/47.png||2351|LMU|Loyola Marymount Lions|9-3|ncaa/500/2351.png||Gersten Pavilion|ESPN+||||2|0||
 G|ncaaw|401915970|2026-12-20T21Z|STATUS_SCHEDULED|2636|UTSA|UTSA Roadrunners|4-5|ncaa/500/2636.png||2567|SMU|SMU Mustangs|8-5|ncaa/500/2567.png||Moody Coliseum (Dallas)|ACC Network||||2|0||
 G|ncaaw|401915938|2026-12-20T22Z|STATUS_SCHEDULED|26|UCLA|UCLA Bruins|10-0|ncaa/500/26.png|10|251|TEX|Texas Longhorns|12-0|ncaa/500/251.png|3|Michelob ULTRA Arena|ESPN||||2|1||Players Era Showcase
 G|ncaaw|401927005|2026-12-20T22Z|STATUS_SCHEDULED|2502|PRST|Portland State Vikings|1-10|ncaa/500/2502.png||264|WASH|Washington Huskies|10-1|ncaa/500/264.png|16|Alaska Airlines Arena|B1G+||||2|0||
-G|ncaaw|401920445|2026-12-20T22Z|STATUS_SCHEDULED|357|AMCC|Texas A&M-Corpus Christi Islanders|4-4|ncaa/500/357.png||278|FRES|Fresno State Bulldogs|9-1|ncaa/500/278.png||Save Mart Center|YouTube||||2|0||
+G|ncaaw|401920445|2026-12-20T22Z|STATUS_SCHEDULED|357|AMCC|Texas A&M-Corpus Christi Islanders|4-4|ncaa/500/357.png||278|FRES|Fresno State Bulldogs|10-1|ncaa/500/278.png||Save Mart Center|YouTube||||2|0||
 G|ncaaw|401913014|2026-12-20T22Z|STATUS_SCHEDULED|322|LAF|Lafayette Leopards|1-8|ncaa/500/322.png||164|RUTG|Rutgers Scarlet Knights|12-2|ncaa/500/164.png||Jersey Mike’s Arena|B1G+||||2|0||
 G|ncaaw|401918267|2026-12-20T22:30Z|STATUS_SCHEDULED|228|CLEM|Clemson Tigers|11-2|ncaa/500/228.png||97|LOU|Louisville Cardinals|13-2|ncaa/500/97.png|5|KFC Yum! Center|ESPN2||||2|0||
 G|ncaaw|401906071|2026-12-20T23Z|STATUS_SCHEDULED|25|CAL|California Golden Bears|12-0|ncaa/500/25.png||158|NEB|Nebraska Cornhuskers|10-1|ncaa/500/158.png|25|Chase Center|BTN||||2|1||Bay Area Women's Classic
@@ -943,7 +943,7 @@ G|eng.1|401878745|2026-12-13T14Z|STATUS_FULL_TIME|368|EVE|Everton|4-6-5|soccer/5
 G|eng.1|401878741|2026-12-13T14Z|STATUS_FULL_TIME|393|NFO|Nottingham Forest|3-6-6|soccer/500/393.png||366|SUN|Sunderland|3-4-8|soccer/500/366.png||Stadium of Light|Peacock||||14308|0||
 G|eng.1|401879208|2026-12-13T16:30Z|STATUS_FULL_TIME|362|AVL|Aston Villa|5-7-3|soccer/500/362.png||388|COV|Coventry City|5-0-10|soccer/500/388.png||Coventry Building Society Arena|USA Net,Universo||||14308|0||
 G|eng.1|401879207|2026-12-13T19Z|STATUS_FULL_TIME|360|MAN|Manchester United|2-5-8|soccer/500/360.png||384|CRY|Crystal Palace|3-2-10|soccer/500/384.png||Selhurst Park|USA Net||||14308|0||
-G|eng.1|401879205|2026-12-14T20Z|STATUS_SCHEDULED|367|TOT|Tottenham Hotspur|5-5-4|soccer/500/367.png||306|HUL|Hull City|5-6-3|soccer/500/306.png||The MKM Stadium|USA Net,Universo|TOT -120|2.5||14308|0|DraftKings|
+G|eng.1|401879205|2026-12-14T20Z|STATUS_SCHEDULED|367|TOT|Tottenham Hotspur|5-5-4|soccer/500/367.png||306|HUL|Hull City|5-6-3|soccer/500/306.png||The MKM Stadium|USA Net,Universo|TOT -115|2.5||14308|0|DraftKings|
 G|eng.1|401879203|2026-12-19T12:30Z|STATUS_SCHEDULED|361|NEW|Newcastle United|6-4-5|soccer/500/361.png||337|BRE|Brentford|6-7-2|soccer/500/337.png||Gtech Community Stadium||BRE -110|3.5||14308|0|DraftKings|
 G|eng.1|401878740|2026-12-19T15Z|STATUS_SCHEDULED|388|COV|Coventry City|5-0-10|soccer/500/388.png||349|BOU|AFC Bournemouth|6-4-5|soccer/500/349.png||Vitality Stadium||BOU -260|3.5||14308|0|DraftKings|
 G|eng.1|401879201|2026-12-19T15Z|STATUS_SCHEDULED|370|FUL|Fulham|2-7-6|soccer/500/370.png||357|LEE|Leeds United|6-6-3|soccer/500/357.png||Elland Road||LEE -125|2.5||14308|0|DraftKings|
@@ -977,7 +977,7 @@ G|ger.1|401884696|2026-12-19T14:30Z|STATUS_SCHEDULED|3307|SCP|SC Paderborn 07|3-
 G|ger.1|401884695|2026-12-19T14:30Z|STATUS_SCHEDULED|122|KOE|FC Cologne|4-4-5|soccer/500/122.png||2950|M05|Mainz|5-1-7|soccer/500/2950.png||MEWA ARENA|Fandango|M05 -120|3.5||14358|0|DraftKings|
 G|ger.1|401884692|2026-12-19T14:30Z|STATUS_SCHEDULED|127|HSV|Hamburg SV|5-1-7|soccer/500/127.png||10388|ELV|SV Elversberg|6-1-6|soccer/500/10388.png||URSAPHARM-Arena an der Kaiserlinde|Fandango|ELV -125|3.5||14358|0|DraftKings|
 G|ger.1|401884699|2026-12-19T17:30Z|STATUS_SCHEDULED|124|DOR|Borussia Dortmund|9-3-1|soccer/500/124.png||11420|RBL|RB Leipzig|7-1-5|soccer/500/11420.png||Red Bull Arena|Fandango|RBL +110|3.5||14358|0|DraftKings|
-G|ger.1|401884697|2026-12-20T14:30Z|STATUS_SCHEDULED|134|VFB|VfB Stuttgart|5-2-6|soccer/500/134.png||126|SCF|SC Freiburg|8-3-2|soccer/500/126.png||Europa-Park Stadion|Fandango|SCF +105|3.5||14358|0|DraftKings|
+G|ger.1|401884697|2026-12-20T14:30Z|STATUS_SCHEDULED|134|VFB|VfB Stuttgart|5-2-6|soccer/500/134.png||126|SCF|SC Freiburg|8-3-2|soccer/500/126.png||Europa-Park Stadion|Fandango|SCF -105|3.5||14358|0|DraftKings|
 G|ger.1|401884694|2026-12-20T16:30Z|STATUS_SCHEDULED|7911|TSG|TSG Hoffenheim|5-1-7|soccer/500/7911.png||598|FCU|1. FC Union Berlin|1-4-8|soccer/500/598.png||Stadion An der Alten Försterei|Fandango|TSG -130|3.5||14358|0|DraftKings|
 G|ger.1|401884693|2026-12-20T18:30Z|STATUS_SCHEDULED|268|BMG|Borussia Mönchengladbach|1-3-9|soccer/500/268.png||133|S04|Schalke 04|2-4-7|soccer/500/133.png||Veltins Arena|Fandango|S04 +105|2.5||14358|0|DraftKings|
 G|ita.1|401875007|2026-12-13T11:30Z|STATUS_FULL_TIME|104|ROMA|AS Roma|10-3-2|soccer/500/104.png||112|LAZ|Lazio|12-3-0|soccer/500/112.png||Olimpico|Paramount+||||14240|0||

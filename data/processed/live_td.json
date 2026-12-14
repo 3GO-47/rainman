@@ -1,12 +1,11 @@
 {
- "pulled": "2026-12-14T00:06Z",
+ "pulled": "2026-12-14T05:21Z",
  "season": 2026,
  "week": 14,
  "source": "ESPN scoreboard + summary scoringPlays",
  "games": {
-  "LAC@LV": "in",
-  "LAR@SF": "in",
-  "NYG@SEA": "in",
+  "PIT@JAX": "pre",
+  "MIN@NE": "post",
   "KC@CIN": "post",
   "ATL@CLE": "post",
   "TEN@DET": "post",
@@ -16,22 +15,19 @@
   "HOU@WSH": "post",
   "NO@CAR": "post",
   "TB@BAL": "post",
-  "BUF@GB": "pre",
-  "MIN@NE": "post",
-  "PIT@JAX": "pre"
+  "LAC@LV": "post",
+  "LAR@SF": "post",
+  "NYG@SEA": "post",
+  "BUF@GB": "post"
  },
  "scores": {
-  "LAC@LV": [
-   41,
-   18
+  "PIT@JAX": [
+   0,
+   0
   ],
-  "LAR@SF": [
-   12,
-   27
-  ],
-  "NYG@SEA": [
+  "MIN@NE": [
    10,
-   38
+   9
   ],
   "KC@CIN": [
    20,
@@ -69,147 +65,31 @@
    33,
    32
   ],
-  "BUF@GB": [
-   0,
-   0
+  "LAC@LV": [
+   41,
+   18
   ],
-  "MIN@NE": [
+  "LAR@SF": [
+   12,
+   27
+  ],
+  "NYG@SEA": [
    10,
-   9
+   38
   ],
-  "PIT@JAX": [
-   0,
-   0
+  "BUF@GB": [
+   40,
+   37
   ]
  },
  "plays": [
   {
-   "game": "LAC@LV",
-   "q": 1,
-   "clock": "8:45",
-   "team": "LAC",
-   "player": "Ladd McConkey",
-   "how": "rec"
-  },
-  {
-   "game": "LAC@LV",
-   "q": 1,
-   "clock": "2:34",
-   "team": "LAC",
-   "player": "Quentin Johnston",
-   "how": "rec"
-  },
-  {
-   "game": "LAC@LV",
-   "q": 2,
-   "clock": "8:19",
-   "team": "LAC",
-   "player": "Justin Herbert",
-   "how": "rush"
-  },
-  {
-   "game": "LAC@LV",
-   "q": 4,
-   "clock": "14:55",
-   "team": "LAC",
-   "player": "Oronde Gadsden",
-   "how": "rec"
-  },
-  {
-   "game": "LAC@LV",
-   "q": 4,
-   "clock": "5:33",
-   "team": "LAC",
-   "player": "Omarion Hampton",
-   "how": "rush"
-  },
-  {
-   "game": "LAC@LV",
-   "q": 4,
-   "clock": "3:32",
-   "team": "LV",
-   "player": "Tre Tucker",
-   "how": "rec"
-  },
-  {
-   "game": "LAC@LV",
-   "q": 4,
-   "clock": "3:27",
-   "team": "LAC",
-   "player": "Troy Dye",
-   "how": "ret"
-  },
-  {
-   "game": "LAR@SF",
-   "q": 1,
-   "clock": "4:15",
-   "team": "SF",
-   "player": "George Kittle",
-   "how": "rec"
-  },
-  {
-   "game": "LAR@SF",
-   "q": 2,
-   "clock": "7:04",
-   "team": "SF",
-   "player": "Kyle Juszczyk",
-   "how": "rec"
-  },
-  {
-   "game": "LAR@SF",
+   "game": "MIN@NE",
    "q": 3,
-   "clock": "11:57",
-   "team": "SF",
-   "player": "Kaelon Black",
+   "clock": "6:09",
+   "team": "MIN",
+   "player": "Jordan Mason",
    "how": "rush"
-  },
-  {
-   "game": "NYG@SEA",
-   "q": 1,
-   "clock": "8:12",
-   "team": "SEA",
-   "player": "Zach Charbonnet",
-   "how": "rec"
-  },
-  {
-   "game": "NYG@SEA",
-   "q": 1,
-   "clock": "1:36",
-   "team": "NYG",
-   "player": "Isaiah Likely",
-   "how": "rec"
-  },
-  {
-   "game": "NYG@SEA",
-   "q": 2,
-   "clock": "0:57",
-   "team": "SEA",
-   "player": "Cooper Kupp",
-   "how": "rec"
-  },
-  {
-   "game": "NYG@SEA",
-   "q": 3,
-   "clock": "10:00",
-   "team": "SEA",
-   "player": "Jaxon Smith-Njigba",
-   "how": "rec"
-  },
-  {
-   "game": "NYG@SEA",
-   "q": 3,
-   "clock": "0:47",
-   "team": "SEA",
-   "player": "Jaxon Smith-Njigba",
-   "how": "rec"
-  },
-  {
-   "game": "NYG@SEA",
-   "q": 4,
-   "clock": "12:45",
-   "team": "SEA",
-   "player": "Jaxon Smith-Njigba",
-   "how": "rec"
   },
   {
    "game": "KC@CIN",
@@ -628,11 +508,219 @@
    "how": "rec"
   },
   {
-   "game": "MIN@NE",
+   "game": "LAC@LV",
+   "q": 1,
+   "clock": "8:45",
+   "team": "LAC",
+   "player": "Ladd McConkey",
+   "how": "rec"
+  },
+  {
+   "game": "LAC@LV",
+   "q": 1,
+   "clock": "2:34",
+   "team": "LAC",
+   "player": "Quentin Johnston",
+   "how": "rec"
+  },
+  {
+   "game": "LAC@LV",
+   "q": 2,
+   "clock": "8:19",
+   "team": "LAC",
+   "player": "Justin Herbert",
+   "how": "rush"
+  },
+  {
+   "game": "LAC@LV",
+   "q": 4,
+   "clock": "14:55",
+   "team": "LAC",
+   "player": "Oronde Gadsden",
+   "how": "rec"
+  },
+  {
+   "game": "LAC@LV",
+   "q": 4,
+   "clock": "5:33",
+   "team": "LAC",
+   "player": "Omarion Hampton",
+   "how": "rush"
+  },
+  {
+   "game": "LAC@LV",
+   "q": 4,
+   "clock": "3:32",
+   "team": "LV",
+   "player": "Tre Tucker",
+   "how": "rec"
+  },
+  {
+   "game": "LAC@LV",
+   "q": 4,
+   "clock": "3:27",
+   "team": "LAC",
+   "player": "Troy Dye",
+   "how": "ret"
+  },
+  {
+   "game": "LAR@SF",
+   "q": 1,
+   "clock": "4:15",
+   "team": "SF",
+   "player": "George Kittle",
+   "how": "rec"
+  },
+  {
+   "game": "LAR@SF",
+   "q": 2,
+   "clock": "7:04",
+   "team": "SF",
+   "player": "Kyle Juszczyk",
+   "how": "rec"
+  },
+  {
+   "game": "LAR@SF",
    "q": 3,
-   "clock": "6:09",
-   "team": "MIN",
-   "player": "Jordan Mason",
+   "clock": "11:57",
+   "team": "SF",
+   "player": "Kaelon Black",
+   "how": "rush"
+  },
+  {
+   "game": "NYG@SEA",
+   "q": 1,
+   "clock": "8:12",
+   "team": "SEA",
+   "player": "Zach Charbonnet",
+   "how": "rec"
+  },
+  {
+   "game": "NYG@SEA",
+   "q": 1,
+   "clock": "1:36",
+   "team": "NYG",
+   "player": "Isaiah Likely",
+   "how": "rec"
+  },
+  {
+   "game": "NYG@SEA",
+   "q": 2,
+   "clock": "1:04",
+   "team": "SEA",
+   "player": "Cooper Kupp",
+   "how": "rec"
+  },
+  {
+   "game": "NYG@SEA",
+   "q": 3,
+   "clock": "10:00",
+   "team": "SEA",
+   "player": "Jaxon Smith-Njigba",
+   "how": "rec"
+  },
+  {
+   "game": "NYG@SEA",
+   "q": 3,
+   "clock": "0:47",
+   "team": "SEA",
+   "player": "Jaxon Smith-Njigba",
+   "how": "rec"
+  },
+  {
+   "game": "NYG@SEA",
+   "q": 4,
+   "clock": "12:45",
+   "team": "SEA",
+   "player": "Jaxon Smith-Njigba",
+   "how": "rec"
+  },
+  {
+   "game": "BUF@GB",
+   "q": 1,
+   "clock": "10:17",
+   "team": "BUF",
+   "player": "James Cook III",
+   "how": "rec"
+  },
+  {
+   "game": "BUF@GB",
+   "q": 2,
+   "clock": "14:57",
+   "team": "GB",
+   "player": "Josh Jacobs",
+   "how": "rush"
+  },
+  {
+   "game": "BUF@GB",
+   "q": 2,
+   "clock": "7:12",
+   "team": "GB",
+   "player": "Jordan Love",
+   "how": "rush"
+  },
+  {
+   "game": "BUF@GB",
+   "q": 2,
+   "clock": "2:49",
+   "team": "GB",
+   "player": "Matthew Golden",
+   "how": "rec"
+  },
+  {
+   "game": "BUF@GB",
+   "q": 2,
+   "clock": "0:08",
+   "team": "BUF",
+   "player": "Khalil Shakir",
+   "how": "rec"
+  },
+  {
+   "game": "BUF@GB",
+   "q": 3,
+   "clock": "10:23",
+   "team": "GB",
+   "player": "Christian Watson",
+   "how": "rec"
+  },
+  {
+   "game": "BUF@GB",
+   "q": 3,
+   "clock": "6:13",
+   "team": "BUF",
+   "player": "DJ Moore",
+   "how": "rec"
+  },
+  {
+   "game": "BUF@GB",
+   "q": 3,
+   "clock": "1:25",
+   "team": "BUF",
+   "player": "James Cook III",
+   "how": "rush"
+  },
+  {
+   "game": "BUF@GB",
+   "q": 4,
+   "clock": "9:59",
+   "team": "GB",
+   "player": "Matthew Golden",
+   "how": "rec"
+  },
+  {
+   "game": "BUF@GB",
+   "q": 4,
+   "clock": "6:54",
+   "team": "BUF",
+   "player": "Tyrell Shavers",
+   "how": "rec"
+  },
+  {
+   "game": "BUF@GB",
+   "q": 4,
+   "clock": "0:21",
+   "team": "BUF",
+   "player": "Josh Allen",
    "how": "rush"
   }
  ]
