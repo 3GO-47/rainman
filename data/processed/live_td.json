@@ -1,10 +1,9 @@
 {
- "pulled": "2026-12-14T23:46Z",
+ "pulled": "2026-12-15T05:21Z",
  "season": 2026,
  "week": 14,
  "source": "ESPN scoreboard + summary scoringPlays",
  "games": {
-  "PIT@JAX": "pre",
   "MIN@NE": "post",
   "KC@CIN": "post",
   "ATL@CLE": "post",
@@ -18,13 +17,10 @@
   "LAC@LV": "post",
   "LAR@SF": "post",
   "NYG@SEA": "post",
-  "BUF@GB": "post"
+  "BUF@GB": "post",
+  "PIT@JAX": "post"
  },
  "scores": {
-  "PIT@JAX": [
-   0,
-   0
-  ],
   "MIN@NE": [
    10,
    9
@@ -80,6 +76,10 @@
   "BUF@GB": [
    40,
    37
+  ],
+  "PIT@JAX": [
+   9,
+   27
   ]
  },
  "plays": [
@@ -722,6 +722,30 @@
    "team": "BUF",
    "player": "Josh Allen",
    "how": "rush"
+  },
+  {
+   "game": "PIT@JAX",
+   "q": 2,
+   "clock": "6:53",
+   "team": "JAX",
+   "player": "J.K. Dobbins",
+   "how": "rush"
+  },
+  {
+   "game": "PIT@JAX",
+   "q": 2,
+   "clock": "1:07",
+   "team": "JAX",
+   "player": "Bhayshul Tuten",
+   "how": "rush"
+  },
+  {
+   "game": "PIT@JAX",
+   "q": 4,
+   "clock": "7:27",
+   "team": "JAX",
+   "player": "Jakobi Meyers",
+   "how": "rec"
   }
  ]
 }
