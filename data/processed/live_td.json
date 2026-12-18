@@ -1,10 +1,10 @@
 {
- "pulled": "2026-12-18T00:01Z",
+ "pulled": "2026-12-18T05:21Z",
  "season": 2026,
  "week": 15,
  "source": "ESPN scoreboard + summary scoringPlays",
  "games": {
-  "SF@LAC": "pre",
+  "SF@LAC": "post",
   "SEA@PHI": "pre",
   "CHI@BUF": "pre",
   "MIA@GB": "pre",
@@ -23,8 +23,8 @@
  },
  "scores": {
   "SF@LAC": [
-   0,
-   0
+   31,
+   21
   ],
   "SEA@PHI": [
    0,
@@ -87,5 +87,62 @@
    0
   ]
  },
- "plays": []
+ "plays": [
+  {
+   "game": "SF@LAC",
+   "q": 1,
+   "clock": "10:36",
+   "team": "SF",
+   "player": "Christian McCaffrey",
+   "how": "rec"
+  },
+  {
+   "game": "SF@LAC",
+   "q": 1,
+   "clock": "5:09",
+   "team": "LAC",
+   "player": "Charlie Kolar",
+   "how": "rec"
+  },
+  {
+   "game": "SF@LAC",
+   "q": 1,
+   "clock": "1:40",
+   "team": "SF",
+   "player": "Kaelon Black",
+   "how": "rush"
+  },
+  {
+   "game": "SF@LAC",
+   "q": 2,
+   "clock": "9:57",
+   "team": "SF",
+   "player": "George Kittle",
+   "how": "rec"
+  },
+  {
+   "game": "SF@LAC",
+   "q": 3,
+   "clock": "11:33",
+   "team": "SF",
+   "player": "Kyle Juszczyk",
+   "how": "rec"
+  },
+  {
+   "game": "SF@LAC",
+   "q": 4,
+   "clock": "1:48",
+   "team": "LAC",
+   "player": "Derius Davis",
+   "how": "rec"
+  },
+  {
+   "game": "SF@LAC",
+   "q": 4,
+   "clock": "1:18",
+   "team": "LAC",
+   "player": "Donte Jackson 54 Yd Return of Blocked Fi",
+   "how": "?"
+  }
+ ]
 }
