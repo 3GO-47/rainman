@@ -1,12 +1,12 @@
 {
- "pulled": "2026-12-18T05:21Z",
+ "pulled": "2026-12-19T23:21Z",
  "season": 2026,
  "week": 15,
  "source": "ESPN scoreboard + summary scoringPlays",
  "games": {
-  "SF@LAC": "post",
-  "SEA@PHI": "pre",
+  "SEA@PHI": "in",
   "CHI@BUF": "pre",
+  "SF@LAC": "post",
   "MIA@GB": "pre",
   "IND@TEN": "pre",
   "CLE@NYG": "pre",
@@ -22,17 +22,17 @@
   "NE@KC": "pre"
  },
  "scores": {
-  "SF@LAC": [
-   31,
-   21
-  ],
   "SEA@PHI": [
-   0,
-   0
+   6,
+   10
   ],
   "CHI@BUF": [
    0,
    0
+  ],
+  "SF@LAC": [
+   31,
+   21
   ],
   "MIA@GB": [
    0,
@@ -88,6 +88,14 @@
   ]
  },
  "plays": [
+  {
+   "game": "SEA@PHI",
+   "q": 2,
+   "clock": "11:13",
+   "team": "PHI",
+   "player": "Joe Milton III",
+   "how": "rush"
+  },
   {
    "game": "SF@LAC",
    "q": 1,
