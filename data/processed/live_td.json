@@ -1,12 +1,9 @@
 {
- "pulled": "2026-12-19T23:46Z",
+ "pulled": "2026-12-20T05:21Z",
  "season": 2026,
  "week": 15,
  "source": "ESPN scoreboard + summary scoringPlays",
  "games": {
-  "SEA@PHI": "in",
-  "CHI@BUF": "pre",
-  "SF@LAC": "post",
   "MIA@GB": "pre",
   "IND@TEN": "pre",
   "CLE@NYG": "pre",
@@ -19,21 +16,12 @@
   "DEN@LV": "pre",
   "DAL@LAR": "pre",
   "DET@MIN": "pre",
+  "SF@LAC": "post",
+  "SEA@PHI": "post",
+  "CHI@BUF": "post",
   "NE@KC": "pre"
  },
  "scores": {
-  "SEA@PHI": [
-   9,
-   17
-  ],
-  "CHI@BUF": [
-   0,
-   0
-  ],
-  "SF@LAC": [
-   31,
-   21
-  ],
   "MIA@GB": [
    0,
    0
@@ -82,28 +70,24 @@
    0,
    0
   ],
+  "SF@LAC": [
+   31,
+   21
+  ],
+  "SEA@PHI": [
+   25,
+   17
+  ],
+  "CHI@BUF": [
+   28,
+   34
+  ],
   "NE@KC": [
    0,
    0
   ]
  },
  "plays": [
-  {
-   "game": "SEA@PHI",
-   "q": 2,
-   "clock": "11:13",
-   "team": "PHI",
-   "player": "Joe Milton III",
-   "how": "rush"
-  },
-  {
-   "game": "SEA@PHI",
-   "q": 3,
-   "clock": "7:14",
-   "team": "PHI",
-   "player": "DeVonta Smith",
-   "how": "rec"
-  },
   {
    "game": "SF@LAC",
    "q": 1,
@@ -159,6 +143,102 @@
    "team": "LAC",
    "player": "Donte Jackson 54 Yd Return of Blocked Fi",
    "how": "?"
+  },
+  {
+   "game": "SEA@PHI",
+   "q": 2,
+   "clock": "11:13",
+   "team": "PHI",
+   "player": "Joe Milton III",
+   "how": "rush"
+  },
+  {
+   "game": "SEA@PHI",
+   "q": 3,
+   "clock": "7:14",
+   "team": "PHI",
+   "player": "DeVonta Smith",
+   "how": "rec"
+  },
+  {
+   "game": "SEA@PHI",
+   "q": 3,
+   "clock": "1:29",
+   "team": "SEA",
+   "player": "Jaxon Smith-Njigba",
+   "how": "rec"
+  },
+  {
+   "game": "SEA@PHI",
+   "q": 4,
+   "clock": "10:07",
+   "team": "SEA",
+   "player": "Cooper Kupp",
+   "how": "rec"
+  },
+  {
+   "game": "CHI@BUF",
+   "q": 1,
+   "clock": "11:20",
+   "team": "CHI",
+   "player": "Kyle Monangai",
+   "how": "rush"
+  },
+  {
+   "game": "CHI@BUF",
+   "q": 1,
+   "clock": "4:42",
+   "team": "CHI",
+   "player": "Caleb Williams",
+   "how": "rush"
+  },
+  {
+   "game": "CHI@BUF",
+   "q": 1,
+   "clock": "2:10",
+   "team": "BUF",
+   "player": "DJ Moore",
+   "how": "rec"
+  },
+  {
+   "game": "CHI@BUF",
+   "q": 3,
+   "clock": "1:13",
+   "team": "BUF",
+   "player": "DJ Moore",
+   "how": "rec"
+  },
+  {
+   "game": "CHI@BUF",
+   "q": 4,
+   "clock": "11:22",
+   "team": "BUF",
+   "player": "Khalil Shakir",
+   "how": "rec"
+  },
+  {
+   "game": "CHI@BUF",
+   "q": 4,
+   "clock": "7:58",
+   "team": "CHI",
+   "player": "D'Andre Swift",
+   "how": "rush"
+  },
+  {
+   "game": "CHI@BUF",
+   "q": 4,
+   "clock": "4:48",
+   "team": "BUF",
+   "player": "Keon Coleman",
+   "how": "rec"
+  },
+  {
+   "game": "CHI@BUF",
+   "q": 4,
+   "clock": "2:42",
+   "team": "CHI",
+   "player": "Luther Burden III",
+   "how": "rec"
   }
  ]
 }
